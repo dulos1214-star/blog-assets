@@ -1,0 +1,276 @@
+<style>.nc-wrap{max-width:780px;margin:0 auto;font-family:'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:#374151;font-size:16px;line-height:1.8;word-break:keep-all}.nc-h2{margin:34px 0 12px;font-size:21px;line-height:1.45;color:#0f172a;font-weight:700;border-left:5px solid #1f4e79;padding-left:12px}.nc-h3{margin:24px 0 10px;font-size:17.5px;color:#1f4e79;font-weight:700}.nc-t{width:100%;border-collapse:collapse;font-size:13.5px}.nc-ts{width:100%;border-collapse:collapse;font-size:12.5px}.nc-th{background:#1f4e79;color:#fff;padding:7px 10px;text-align:left}.nc-th.nc-nw{white-space:nowrap}.nc-td{padding:7px 10px;border-bottom:1px solid #e2e8f0}.nc-td.nc-last{border-bottom:none}.nc-td.nc-b{font-weight:700}.nc-td.nc-nw{white-space:nowrap}.nc-sc{overflow-x:auto}.nc-sc2{overflow-x:auto;margin:14px 0 18px}.nc-cap{margin:14px 0 6px;font-weight:700;color:#0f172a;font-size:14.5px}.nc-note{font-size:12.5px;color:#6b7280;margin:6px 0 18px;line-height:1.7}.nc-li{margin:4px 0}.nc-fig{margin:22px 0 26px}.nc-img{width:100%;height:auto;border:1px solid #e2e8f0;border-radius:10px;display:block}.nc-fc{margin-top:8px;font-size:13px;color:#6b7280;line-height:1.6}.nc-a{color:#1f4e79}.nc-meta{font-size:13.5px;color:#6b7280;line-height:1.7}</style>
+
+<div class="nc-wrap">
+
+<div style="background:#eef4fa;border:1px solid #d6e3f0;border-left:4px solid #1f4e79;border-radius:10px;padding:18px 22px 14px;margin:0 0 24px 0;">
+<p style="margin:0 0 8px 0;font-size:12.5px;font-weight:700;letter-spacing:0.1em;color:#1f4e79;">TL;DR — 핵심 요약</p>
+<ul style="margin:0;padding-left:20px;font-size:15px;line-height:1.75;color:#1f2937;">
+<li class="nc-li"><strong>한 줄 요약</strong>: 12월 28일(현지) 구리 선물은 5.40달러(-1.10%)로 마감해 9월 22일 52주 고점(6.83달러) 대비 -21.0%다. 그런데 12월 29일 LS는 236,500원(+4.88%)으로 고점 대비 -60.8%, 풍산은 56,200원(+3.50%)으로 -64.7%다. 금속보다 주가가 세 배 가까이 더 빠졌다.</li>
+<li class="nc-li"><strong>4%의 꼬리가 흔든 시장</strong>: S&amp;P 글로벌 기준 데이터센터는 세계 구리 수요의 4%뿐이다. 그런데 11월 AI 투자 심리가 흔들리자 LME 구리는 한 달에 14.6% 빠졌다. 반대로 칠레 로스브론세스 광산은 12월 28일 무기한 가동 중단에 들어갔다.</li>
+<li class="nc-li"><strong>공급 부족 경고</strong>: 트라피구라는 2027년 광산 공급이 약 90만t 부족할 수 있다고 했다. S&amp;P 글로벌은 2025~2030년 수요 +600만t, 광산 공급 +300만t을 본다.</li>
+<li class="nc-li"><strong>2027년 전망</strong>: JP모건은 평균 11,750달러(상반기 11,000달러 부근), 골드만삭스는 15,400달러(톤당)다. 갈림길은 미국에 쌓인 재고가 다시 나오느냐다.</li>
+</ul>
+</div>
+<p>자원 시리즈 <a href="https://aurora-stock-quant.blogspot.com/2026/12/2-60.html" style="color:#1f4e79;">1편</a>에서는 원전 2종목(한전기술·두산에너빌리티)을, <a href="https://aurora-stock-quant.blogspot.com/2026/12/2-ls.html" style="color:#1f4e79;">2편</a>에서는 희토류 2종목(LS에코에너지·유니온머티리얼)을, <a href="https://aurora-stock-quant.blogspot.com/2026/12/3-35-65-4-2027.html" style="color:#1f4e79;">3편</a>에서는 금·은 선물과 국내 ETF 3종을 봤다. 4편은 구리 단독이다. 구리는 전선·변압기·전력망·데이터센터·전기차까지 산업경제의 전선(電線)을 이루는 금속이라, 가격이 움직이는 이유도 다른 원자재보다 복잡하다. 2026년 한 해 구리 선물은 9월 사상 최고에서 12월 1년 최저까지 23% 넘게 밀린 뒤 12,000달러 선에 다시 섰다. 그런데 같은 구리로 돈을 버는 국내 주식은 가격보다 두세 배 더 빠져 있다. 12월 29일 정규장 확정 종가와 12월 28일 뉴욕 종가로 그 간격을 읽어 본다.</p>
+<p class="nc-meta">기준: 국내 종목·TIGER 구리실물 가격은 2026년 12월 29일(화) 정규장 확정 종가 · 구리 선물(HG=F)·FCX·SCCO·달러 인덱스·미 10년물은 12월 28일(뉴욕) 종가(12월 29일 뉴욕장은 마감 전) · LME 3개월물은 12월 24일 종가 12,061달러와 12월 29일 07시 10분(GMT) 보도 기준 12,017.50달러 · 외국인·기관 수급은 다음금융 투자자별 매매동향 12월 28일 마감까지 확정치 · 52주는 2025년 12월 29일~2026년 12월 29일 · 이동평균은 종가 기준 단순이동평균</p>
+<h2 class="nc-h2">1. 구리 -21%, 구리주 -61% — 같은 구리인데 왜 이렇게 갈렸나</h2>
+<p>2026년 구리는 'AI가 끌어올린 가격을 AI가 되돌린 해'다. LME 3개월물은 9월 10일 톤당 14,875달러로 사상 최고를 찍은 뒤 12월 15일 11,479.50달러까지 23% 내려 1년 최저를 기록했다(로이터). 12월 24일에는 12,061달러로 반등했고, 12월 29일 07시 10분(GMT)에는 12,017.50달러로 0.36% 내렸다. 같은 날 미국이 쿠바를 공습했다는 소식에 안전자산 달러가 21개월 고점 부근까지 오르자 구리 매수가 위축됐고, 상하이선물거래소(SHFE) 구리는 1.67% 내린 톤당 91,720위안에 마감했다(로이터).</p>
+<p class="nc-cap">표 1. 2026년 12월 29일 기준 주요 구리 자산과 1년 성적</p>
+<div class="nc-sc2">
+<table class="nc-t">
+<thead><tr><th class="nc-th nc-nw">자산</th><th class="nc-th">12/29(국내)·12/28(해외) 종가(등락)</th><th class="nc-th">52주 고점 · 저점 (일자)</th><th class="nc-th">고점 대비</th><th class="nc-th">연초 대비</th></tr></thead>
+<tbody>
+<tr><td class="nc-td nc-b nc-nw">구리 선물 (HG=F)</td><td class="nc-td">5.40달러 (-1.10%)</td><td class="nc-td">6.83 (9/22) · 5.19 (12/15)</td><td class="nc-td">-21.0%</td><td class="nc-td">-4.2%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">LME 3개월물 (참고)</td><td class="nc-td">12,017.50달러 (12/29 07:10 GMT, -0.36%)</td><td class="nc-td">14,875 (9/10) · 11,479.50 (12/15)</td><td class="nc-td">-19.2%</td><td class="nc-td">—</td></tr>
+<tr><td class="nc-td nc-b nc-nw">FCX (미국 광산주)</td><td class="nc-td">51.47달러 (+0.57%)</td><td class="nc-td">80.24 (8/26) · 45.39 (11/25)</td><td class="nc-td">-35.9%</td><td class="nc-td">+1.3%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">SCCO (페루 광산주)</td><td class="nc-td">142.80달러 (+0.08%)</td><td class="nc-td">218.59 (8/24) · 130.30 (11/25)</td><td class="nc-td">-34.7%</td><td class="nc-td">+3.6%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">TIGER 구리실물 (160580)</td><td class="nc-td">13,035원 (-0.15%)</td><td class="nc-td">17,930 (6/15) · 12,470 (12/15)</td><td class="nc-td">-27.3%</td><td class="nc-td">-15.7%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">LS (006260)</td><td class="nc-td">236,500원 (+4.88%)</td><td class="nc-td">604,000 (5/26) · 153,600 (11/27)</td><td class="nc-td">-60.8%</td><td class="nc-td">+18.3%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">풍산 (103140)</td><td class="nc-td">56,200원 (+3.50%)</td><td class="nc-td">159,200 (3/4) · 43,400 (11/23)</td><td class="nc-td">-64.7%</td><td class="nc-td">-47.2%</td></tr>
+<tr><td class="nc-td nc-b nc-last nc-nw">이구산업 (025820)</td><td class="nc-td nc-last">3,395원 (+0.59%)</td><td class="nc-td nc-last">7,170 (5/13) · 2,890 (11/23)</td><td class="nc-td nc-last">-52.6%</td><td class="nc-td nc-last">-39.0%</td></tr>
+</tbody></table></div>
+<p class="nc-note">국내 4종은 12월 29일 KRX 정규장 확정 종가, 구리 선물·FCX·SCCO·달러 인덱스는 12월 28일 뉴욕 종가다. LME 3개월물은 12월 29일 07시 10분(GMT) 보도 기준 실시간 값이고 52주 고점은 9월 10일 사상 최고치, 저점은 12월 15일 1년 최저다. 연초 대비는 국내 종목이 2025년 12월 30일, 미국 종목·구리 선물이 2025년 12월 31일 종가 기준이다.</p>
+<p>구리 가격 낙폭(-21.0%)보다 국내 주식 낙폭(-60.8%~-64.7%)이 훨씬 큰 데는 이유가 있다. 첫째, 이 회사들은 광산이 아니다. LS는 동제련(LS MnM)과 전선(LS전선)을 거느린 지주사이고, 풍산은 신동 가공과 방산, 이구산업은 동봉·구리 가공 회사다. 구리값이 내려가면 판가와 재고평가가 먼저 영향을 받는다. 둘째, 제련 마진이 무너졌다. 2026년 구리 정광 벤치마크 제련수수료(TC)는 톤당 0달러, 정련수수료(RC)는 파운드당 0센트까지 내려갔다(조선비즈). 제련사들은 금·은·황산 같은 부산물로 버티는 구조다. 셋째, 고점이 높았다. LS의 52주 고점은 5월 26일 604,000원, 풍산은 3월 4일 159,200원이었다. AI·전력기기 기대가 만든 고점이었다.</p>
+<p>실적도 엇갈린다. 풍산의 3분기 연결 매출은 1조 6,384억원으로 전년 동기 대비 39.5% 늘고 영업이익은 1,088억원으로 155.6% 늘었지만, 전 분기보다는 13.1% 줄었다. 별도 기준 방산 매출 3,316억원은 회사 목표 4,153억원에 미치지 못했다. 신동(구리 가공) 부문은 AI 데이터센터·반도체용 판매가 견조했지만 자동차용 수요 부진으로 판매량이 4만 4,000t에 그쳤다(글로벌이코노믹). 반대로 연초 대비 성적은 LS +18.3%, 풍산 -47.2%로 갈렸다. 같은 '구리주'로 묶어 한 방향으로 보기 어려운 이유다.</p>
+<h2 class="nc-h2">2. 2026년 구리를 움직인 4가지 — 4%가 흔든 시장, 줄어드는 광산</h2>
+<h3 class="nc-h3">① AI 데이터센터 — 4%의 꼬리가 몸통을 흔들다</h3>
+<p>S&amp;P 글로벌에 따르면 데이터센터가 세계 구리 수요에서 차지하는 비중은 4%에 불과하다. 골드만삭스는 데이터센터의 직접 수요를 1% 안팎으로 본다. 그런데 11월 3일 미국 중간선거에서 민주당이 승리하며 데이터센터 전력·환경 규제가 강화될 수 있다는 우려가 퍼지자, LME 구리는 11월 한 달에만 14.6% 빠졌다(글로벌이코노믹). 골드만삭스에 따르면 LME와 COMEX의 구리 선물 순매수 포지션은 9월 말 미결제약정의 약 21%에서 11월 초 9%까지 줄었다. 가격을 움직인 것은 실물 수요가 아니라 AI 관련 주식과 같은 방향으로 움직이는 투기 포지션이었다는 얘기다.</p>
+<p>중장기 수요 자체는 여전히 크다. 신한투자증권은 데이터센터와 관련 전력 인프라용 구리 수요가 2026년 143.6만t에서 2027년 192.8만t으로 34.3% 늘어 전체 소비의 6.6%, 신규 수요 증가분의 77.1%를 차지할 것으로 봤다. ANZ도 데이터센터가 2027년 구리 수요를 3만 5,000~3만 9,000t 늘릴 것으로 봤다.</p>
+<h3 class="nc-h3">② 공급 차질 — 칠레 로스브론세스와 콩고</h3>
+<p>공급 쪽은 오히려 더 조여지고 있다. 앵글로아메리칸의 칠레 로스브론세스 광산은 11월 25일 전력 장애로 음극동 공장의 용수 관리 설비가 멈추며 인근 하천으로 용액이 유출됐다. 칠레 환경감독청(SMA)이 12월 19일 10일 정지를 내렸고, 광업규제청(Sernageomin)이 12월 23일 생산 중단을 명했다. 회사는 12월 24일 15영업일 연장을 발표했다가 12월 28일 “필요한 복구 작업이 끝나고 정부 기관이 승인할 때까지 재개하지 않는다”며 무기한으로 바꿨다. 제2환경법원은 정지를 2027년 1월 15일까지 연장했다. 로스브론세스는 2025년 구리 164,600t(정광 144,100t·음극동 20,500t)을 생산했는데, 생산의 88%가 정광이라 정광 시장에 직접 영향을 준다. 제련수수료(TC)는 2024년 4월부터 계속 마이너스다.</p>
+<p>콩고민주공화국 세관은 12월 중순 구리 생산업체 45곳의 수출을 일시 제한했다. 중국 쪽 재고는 3월 43만 3,000t에서 3만 5,000t까지 줄었고, 11월 상하이 구리 현물 프리미엄은 톤당 2,615위안으로 사상 최고를 기록했다. 중국의 구리 재고가 하루치 소비에도 못 미치는 수준까지 내려갔다는 뜻이다.</p>
+<h3 class="nc-h3">③ 재고의 지리 — 미국에 쌓인 100만t</h3>
+<p>가장 큰 변수는 어디에 재고가 있느냐다. 2027년 15% 구리 관세 가능성에 밀려 트레이더들이 구리를 미국으로 앞당겨 들여보내면서, 10월 미국의 정련동 수입은 271,786t으로 사상 최대를 기록했다(로이터 인용). ANZ에 따르면 전 세계 거래소 구리 재고의 약 90%가 미국에 있고, 신한투자증권은 미국 내 재고가 100만t을 넘어섰다고 봤다. 같은 기간 중국 재고는 바닥을 드러냈다. JP모건은 2027년 미국이 비축분의 약 40만t을 줄이면 미국 밖 시장은 오히려 40만t 과잉으로 돌아선다고 본다. 골드만삭스는 미국 비축이 계속돼 미국 밖 시장이 2026년 95만t, 2027년 22만t 부족할 것으로 본다. 두 은행의 시각 차이는 62만t이다.</p>
+<h3 class="nc-h3">④ 거시 — 연준 추가 인상 경계와 강달러</h3>
+<p>연준은 9월 16일과 12월 9일 두 차례 25bp씩 올려 기준금리를 4.00~4.25%로 만들었고, 점도표 중간값으로 2027년 말 4.6%를 제시했다. 미 10년물 금리는 5.04%, 달러 인덱스는 12월 28일 106.40으로 12월 16일의 106.65(2025년 3월 이후 최고) 부근에 머물러 있다. 구리는 달러로 가격이 붙는 상품이라 강달러와 고금리는 금융 수요를 위축시킨다. 원/달러는 12월 29일 19시 44분(KST) 1,331.13원으로 전일(1,333.25원)보다 0.16% 내렸다.</p>
+<p class="nc-cap">표 2. 2026년 구리를 움직인 4가지 힘 — 현재 방향과 2027년 전환 조건</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">힘</th><th class="nc-th">2026년 12월 말 현재</th><th class="nc-th">구리값 방향</th><th class="nc-th">2027년 바뀌는 조건</th></tr></thead>
+<tbody>
+<tr><td class="nc-td nc-b nc-nw">① AI 데이터센터 수요</td><td class="nc-td">S&P 글로벌: 세계 구리 수요의 4% · 골드만삭스: 직접 수요 1% 안팎 · 순매수 포지션 미결제약정의 21%→9%</td><td class="nc-td">11월 단기 급락(월간 -14.6%)의 방아쇠, 중장기 수요는 증가</td><td class="nc-td">데이터센터·전력 인프라 수요 143.6만t(2026)→192.8만t(2027). AI 설비투자 가이던스 유지 여부</td></tr>
+<tr><td class="nc-td nc-b nc-nw">② 광산 공급 (칠레·콩고)</td><td class="nc-td">로스브론세스 무기한 중단(12/28) · 콩고 45개 업체 수출 제한 · TC 2024년 4월부터 마이너스</td><td class="nc-td">하방 경직·상방 압력</td><td class="nc-td">로스브론세스 재개(환경법원 1/15까지 정지), 콩고 수출 정상화. 트라피구라 2027년 90만t 부족 경고</td></tr>
+<tr><td class="nc-td nc-b nc-nw">③ 미국 재고·관세</td><td class="nc-td">10월 정련동 수입 271,786t 사상 최대 · 거래소 재고의 90%가 미국 · 미국 재고 100만t 이상</td><td class="nc-td">관세 유지 시 미국 밖 긴축, 관세 완화 시 환류로 하락</td><td class="nc-td">2027년 15% 관세 시행 여부. JP모건(미국 -40만t) vs 골드만삭스(미국 밖 -22만t)의 62만t 시각차</td></tr>
+<tr><td class="nc-td nc-b nc-last nc-nw">④ 연준·달러</td><td class="nc-td nc-last">기준금리 4.00~4.25% · 점도표 2027년 말 4.6% · 미 10년물 5.04% · 달러 인덱스 106.40</td><td class="nc-td nc-last">금융 수요 위축</td><td class="nc-td nc-last">1월 FOMC(인상 확률 83~85%) 이후 긴축 종료·달러 약세 전환 여부</td></tr>
+</tbody></table></div>
+<p class="nc-note">출처: S&amp;P 글로벌·글로벌이코노믹(12/22), 골드만삭스·연합인포맥스(11/19·11/25), 신한투자증권·랑펀미디어(12/11), 로이터·LME Insight(12/28), ANZ·인베스팅닷컴(12/3), 로이터·마이닝닷컴(12/18·12/29), 스킬링스(12/11), CME·연합인포맥스 POLL(12/28).</p>
+<h2 class="nc-h2">3. 구리와 한 다리로 이어진 자원들 — 연관 자원 지도</h2>
+<p>구리는 혼자 움직이지 않는다. 같은 광산에서 함께 나오고, 같은 전력망에 같이 들어가고, 가격이 오르면 다른 금속으로 대체된다. 1~3편에서 다룬 자원도 절반은 이 지도 위에 있다. 4갈래로 묶어 보면 구리와 어디서 만나는지가 보인다.</p>
+<p class="nc-cap">표 3. 구리와 한 다리로 이어진 자원 4갈래</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">갈래</th><th class="nc-th">자원</th><th class="nc-th">구리와의 연결</th><th class="nc-th">시리즈</th></tr></thead>
+<tbody>
+<tr><td class="nc-td nc-b nc-nw">부산물</td><td class="nc-td">금·은·몰리브덴·코발트 (제련 부산물로 황산·희소금속)</td><td class="nc-td">구리 광산과 제련소에서 함께 나온다. SCCO의 부산물 매출 비중은 2013~2025년 18~25%(평균 22%). 제련소는 TC가 0달러여도 금·은·황산으로 버틴다. LS MnM은 1분기에 부산물 수익으로 1,896억원을 냈고, 황산 가격은 2분기 말 톤당 300달러로 전년 동기의 약 3배가 됐다</td><td class="nc-td">3편 금·은</td></tr>
+<tr><td class="nc-td nc-b nc-nw">대체재</td><td class="nc-td">알루미늄</td><td class="nc-td">전선·케이블·모선에서 구리를 대신한다. 구리 가격이 오를수록 알루미늄 도체로 수요가 옮겨간다. LME 알루미늄 2,603.50달러(12/24), 세계 재고는 10년 최저</td><td class="nc-td">5편 예정</td></tr>
+<tr><td class="nc-td nc-b nc-nw">세트 자원</td><td class="nc-td">아연·주석·전기강판·희토류</td><td class="nc-td">전력망·변압기·모터·합금 세트로 쓰인다. 아연은 철강 도금, 주석은 솔더, 전기강판은 변압기 코어, 희토류는 영구자석. LS전선이 12월 21일 미국 버지니아주에 희토류 영구자석·동선재(구리) 생산단지 부지를 사면서 구리와 희토류가 한 부지에서 만난다</td><td class="nc-td">2편 희토류</td></tr>
+<tr><td class="nc-td nc-b nc-last nc-nw">에너지 짝꿍</td><td class="nc-td nc-last">우라늄·천연가스</td><td class="nc-td nc-last">데이터센터 전력 수요. AI 전력 병목이 구리·우라늄·가스 수요를 같이 밀어 올린다. 우라늄·원전은 1편에서 다뤘다</td><td class="nc-td nc-last">1편 원전</td></tr>
+</tbody></table></div>
+<p class="nc-note">SCCO 부산물 매출 비중과 제련 부산물 구조는 한화투자증권 「Cyclical to Critical」(6/29)·조선비즈(8/18), LS MnM 부산물 수익은 조선비즈·한국경제 보도 기준. 황산 가격은 2026년 2분기 말 동아시아 기준.</p>
+<h2 class="nc-h2">4. 구리 vs 알루미늄 vs 아연 — 비철금속을 따로 분류해야 하는 이유</h2>
+<p>셋 다 비철금속이고 전선·철강·배터리에 쓰이지만, 가격을 움직이는 스위치도, 한국에서 그걸 사고파는 종목도 완전히 다르다. 구리는 광산 정광의 공급과 제련수수료(TC), 중국 수요, 미국 관세·재고가 가격을 정한다. 알루미늄은 전해 공정의 전기요금이 원가의 큰 몫을 차지해 전력비와 인도네시아·서아시아 증설이 스위치다. 아연은 철강 도금 수요와 제련수수료, 그리고 황산·게르마늄 같은 부산물 가격이 수익성을 가른다. 그래서 4편은 구리 단독으로 깊게 보고, 알루미늄·아연은 5편에서 따로 비교한다.</p>
+<p class="nc-cap">표 4. 구리·알루미늄·아연 — 가격 스위치와 국내 대표 종목이 다르다</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">구분</th><th class="nc-th">구리</th><th class="nc-th">알루미늄</th><th class="nc-th">아연</th></tr></thead>
+<tbody>
+<tr><td class="nc-td nc-b nc-nw">가격 스위치</td><td class="nc-td">광산 정광 공급 · 제련수수료(2026년 벤치마크 0달러) · 중국 수요 · 미국 관세 재고</td><td class="nc-td">전해 공정 전력비 · 인도네시아 신증설 · LME 재고</td><td class="nc-td">철강 도금 수요 · 제련수수료 · 부산물(황산·게르마늄)</td></tr>
+<tr><td class="nc-td nc-b nc-nw">최근 가격</td><td class="nc-td">LME 3개월물 12,017.50달러 (12/29 07:10 GMT)</td><td class="nc-td">LME 2,603.50달러 (12/24) · 재고 10년 최저</td><td class="nc-td">LME 3,661달러 (12/24 야간, +1.65%) · 중국 밖 백워데이션 확대</td></tr>
+<tr><td class="nc-td nc-b nc-nw">공급 특징</td><td class="nc-td">광산 발견→생산 평균 17년(IEA) · 광석 품위 하락</td><td class="nc-td">전력 원가 비중이 절대적 · 중국 용융 알루미늄 비중 76.48%</td><td class="nc-td">중국 밖 재고 3.5만t · 네덜란드 부델 제련소 11/30 가동 중단</td></tr>
+<tr><td class="nc-td nc-b nc-nw">국내 대표 종목</td><td class="nc-td">LS · 풍산 · 이구산업 · 대한전선 · 가온전선 · LS에코에너지</td><td class="nc-td">삼아알미늄 · 조일알미늄</td><td class="nc-td">고려아연 · 영풍</td></tr>
+<tr><td class="nc-td nc-b nc-last nc-nw">지금 국내 흐름</td><td class="nc-td nc-last">LS +4.88% · 풍산 +3.50% (12/29) · LS일렉트릭 +5.5%</td><td class="nc-td nc-last">삼아알미늄: 알루미늄 압연박 → 배터리 양극집전체·포장재</td><td class="nc-td nc-last">고려아연 952,000원 (-3.5%) · 영풍 석포제련소 가동률 52.96%(1~9월)</td></tr>
+</tbody></table></div>
+<p class="nc-note">LME 알루미늄 가격은 SMM 주간 리뷰(12/24), 아연은 SMM 모닝 미팅(12/25) 기준. 고려아연 12월 29일 종가·등락은 여의도뉴스서비스 테마 시세(장중 기준), 영풍 석포제련소 가동률은 더벨(12/22), 삼아알미늄 사업 내용은 핀포인트뉴스(12/4) 기준이다.</p>
+<h2 class="nc-h2">5. 국내에서 구리에 투자하는 방법 — TIGER 구리실물 vs LS·풍산·이구산업</h2>
+<p>국내에서 구리에 노출되는 가장 단순한 수단은 구리 가격을 추종하는 TIGER 구리실물이고, 주식으로는 LS·풍산·이구산업이 대표적이다. 성격이 전혀 다르다. TIGER 구리실물은 S&amp;P GSCI Cash Copper Index를 기초지수로 구리 가격을 따라가고, 운용사는 미래에셋자산운용, 총보수는 연 0.83%다. 12월 29일 가격은 13,035원(-0.15%), NAV는 13,032.07원으로 괴리율이 사실상 0이다. 반면 LS·풍산·이구산업은 구리 가격에 제련 마진·방산 매출·환율·수급이 얹히는 개별 기업이다.</p>
+<p class="nc-cap">표 5. 국내 구리 노출 수단 4종 비교 — 2026-12-29 정규장 확정 종가</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">항목</th><th class="nc-th">TIGER 구리실물 (160580)</th><th class="nc-th">LS (006260)</th><th class="nc-th">풍산 (103140)</th><th class="nc-th">이구산업 (025820)</th></tr></thead>
+<tbody>
+<tr><td class="nc-td nc-b nc-nw">12/29 종가(등락)</td><td class="nc-td">13,035원 (-0.15%)</td><td class="nc-td">236,500원 (+4.88%)</td><td class="nc-td">56,200원 (+3.50%)</td><td class="nc-td">3,395원 (+0.59%)</td></tr>
+<tr><td class="nc-td nc-b nc-nw">52주 고점 대비</td><td class="nc-td">-27.3%</td><td class="nc-td">-60.8%</td><td class="nc-td">-64.7%</td><td class="nc-td">-52.6%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">연초 대비</td><td class="nc-td">-15.7%</td><td class="nc-td">+18.3%</td><td class="nc-td">-47.2%</td><td class="nc-td">-39.0%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">시가총액</td><td class="nc-td">—</td><td class="nc-td">7조 3,788억 원</td><td class="nc-td">1조 5,750억 원</td><td class="nc-td">1,135억 원</td></tr>
+<tr><td class="nc-td nc-b nc-nw">PER / PBR</td><td class="nc-td">—</td><td class="nc-td">13.4배 / 1.16배</td><td class="nc-td">6.75배 / 0.62배</td><td class="nc-td">2.94배 / 0.63배</td></tr>
+<tr><td class="nc-td nc-b nc-nw">12/29 거래대금</td><td class="nc-td">약 2.9억 원</td><td class="nc-td">약 179억 원</td><td class="nc-td">약 34억 원</td><td class="nc-td">약 1.0억 원</td></tr>
+<tr><td class="nc-td nc-b nc-nw">15거래일 수급 (외국인 / 기관)</td><td class="nc-td">+265 / +14,190주</td><td class="nc-td">-73,411 / +251,966주</td><td class="nc-td">+38,013 / +1,265주</td><td class="nc-td">+12,046 / +3,033주</td></tr>
+<tr><td class="nc-td nc-b nc-last nc-nw">성격</td><td class="nc-td nc-last">구리 가격 추종 ETF · 보수 연 0.83% · NAV 13,032.07원</td><td class="nc-td nc-last">동제련(LS MnM)·전선(LS전선) 지주</td><td class="nc-td nc-last">신동 가공·방산</td><td class="nc-td nc-last">동봉·구리 가공</td></tr>
+</tbody></table></div>
+<p class="nc-note">시가총액·거래대금은 이투데이 시세(장종료 12/29) 기준, PER·PBR은 네이버 증권, 수급은 다음금융 투자자별 매매동향(12/28 마감까지 확정) 기준이다. TIGER 구리실물의 NAV·보수는 네이버 증권 통합 데이터(12/29)다.</p>
+<p>낙폭이 -27.3%와 -60.8%로 갈린 것은 당연한 결과다. ETF는 구리 가격이 빠진 만큼만 빠졌고, LS·풍산은 여기에 제련수수료 0달러(마진 압박)·방산 납품 지연·5월 고점의 밸류에이션이 겹쳤다. 거래대금도 차이가 크다. 12월 29일 LS의 거래대금은 약 179억원으로 전일(480억원)의 3분의 1 수준이었고, 풍산은 34억원, 이구산업은 1억원 안팎, TIGER 구리실물은 3억원이 안 됐다. 같은 날 구리·전선 테마 전체 거래대금은 4,588억원으로 전일보다 3.6% 늘었지만, 시가총액 대비로는 여전히 한산하다.</p>
+<h2 class="nc-h2">6. 차트로 보는 1년 — 가격은 -21%, 주가는 -61~-65%</h2>
+<div style="margin:16px 0 6px;"><img src="https://raw.githubusercontent.com/dulos1214-star/blog-assets/main/aurora/2026-12-29/chart_copper_vs_stocks.png" alt="구리 선물 vs 광산주·국내 구리·전선주 1년 추이와 52주 고점 대비 낙폭" style="width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;" loading="lazy"></div>
+<p style="font-size:12.5px;color:#6b7280;margin:0 0 18px;">그림 1. 구리 선물(HG=F) vs FCX·SCCO·TIGER 구리실물·LS·풍산·이구산업 1년 수익률(2025년 마지막 거래일=100)과 52주 고점 대비 낙폭. 자료: Yahoo Finance 일봉.</p>
+<p>그림 1의 위쪽은 2025년 마지막 거래일 종가를 100으로 맞춘 1년 수익률이다. 구리 선물은 95.8, FCX 101.3, SCCO 103.6으로 연초와 비슷한 자리인데, 풍산은 52.8, 이구산업은 61.0까지 내려왔다. LS만 118.3으로 플러스인데, 이는 5월 604,000원까지 갔던 고점 대비 -60.8%를 지난 수치라는 점을 같이 봐야 한다. 아래쪽은 52주 장중 고점 대비 낙폭으로, 구리 선물 -21.0%, TIGER 구리실물 -27.3%, 이구산업 -52.6%, LS -60.8%, 풍산 -64.7% 순이다.</p>
+<div style="margin:16px 0 6px;"><img src="https://raw.githubusercontent.com/dulos1214-star/blog-assets/main/aurora/2026-12-29/chart_ls_poongsan_flow.png" alt="LS·풍산 일봉·이동평균과 최근 15거래일 외국인·기관 순매수" style="width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;" loading="lazy"></div>
+<p style="font-size:12.5px;color:#6b7280;margin:0 0 18px;">그림 2. LS·풍산 일봉과 20·60·120거래일 이동평균(최근 200거래일), 그리고 12월 7일~28일 15거래일 외국인·기관 순매수(다음금융).</p>
+<p>그림 2는 LS와 풍산의 일봉이다. LS는 12월 29일 종가 236,500원이 20일선(223,755원)을 5.70%, 60일선(213,220원)을 10.92% 웃돈다. 다만 120일선(260,118원)보다는 9.08% 아래다. 풍산도 20일선(53,475원) 위에 5.10%, 60일선(55,767원)에 0.78% 올라 있지만 120일선(65,083원)보다 13.65% 낮다. 두 종목 모두 11월 말 저점(LS 11/27 153,600원, 풍산 11/23 43,400원)에서 반등해 단기선은 회복했지만 중기 추세선은 아직 넘지 못한 모양새다.</p>
+<p>수급은 엇갈린다. LS는 15거래일(12/7~12/28) 동안 기관이 251,966주를 순매수하며 7거래일 연속 순매수로 돌아섰고, 외국인은 73,411주를 순매도했다. 다만 12월 28일 하루에 외국인이 78,223주를 순매수하며 방향을 바꿨다. 풍산은 같은 기간 외국인이 38,013주 순매수, 기관이 1,265주 순매수로 기관은 4거래일 연속 순매수다. 이구산업은 외국인 12,046주·기관 3,033주 순매수, TIGER 구리실물은 기관이 14,190주 순매수했다.</p>
+<h2 class="nc-h2">7. 2027년 전망 — JP모건 11,000달러 vs 골드만삭스 15,400달러</h2>
+<p>2027년 전망은 톤당 11,000~15,400달러로 크게 갈린다. 아래는 2026년 10~12월에 나온 주요 기관 전망을 평균·기간을 구분해 정리한 것이다. 같은 '전망'이라도 평균과 시점 목표가 섞여 있어 단순 비교는 어렵다.</p>
+<p class="nc-cap">표 6. 2027년 구리 가격 주요 기관 전망 — 평균치와 시점 목표 구분</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">기관</th><th class="nc-th">2027년 구리 전망 (톤당)</th><th class="nc-th">발표 시점 · 메모</th></tr></thead>
+<tbody>
+<tr><td class="nc-td nc-b nc-nw">JP모건</td><td class="nc-td">평균 11,750달러 · 상반기 11,000달러 부근 (분기 11,750 → 11,250 → 11,750 → 12,250달러)</td><td class="nc-td">11/25 · 기존 14,675달러에서 하향 · 미국 비축 약 40만t 감소 전제</td></tr>
+<tr><td class="nc-td nc-b nc-nw">스탠다드차타드</td><td class="nc-td">평균 12,388달러</td><td class="nc-td">12/8</td></tr>
+<tr><td class="nc-td nc-b nc-nw">세계은행</td><td class="nc-td">평균 13,000달러</td><td class="nc-td">10월 전망</td></tr>
+<tr><td class="nc-td nc-b nc-nw">ING</td><td class="nc-td">평균 13,100달러</td><td class="nc-td">12/9</td></tr>
+<tr><td class="nc-td nc-b nc-nw">코칠코 (칠레구리위원회)</td><td class="nc-td">평균 13,117달러</td><td class="nc-td">10/30</td></tr>
+<tr><td class="nc-td nc-b nc-nw">모건스탠리</td><td class="nc-td">평균 13,675달러</td><td class="nc-td">11/18</td></tr>
+<tr><td class="nc-td nc-b nc-nw">뱅크오브아메리카</td><td class="nc-td">평균 14,617달러 · 연말 목표 16,000달러</td><td class="nc-td">12/4~5 보도</td></tr>
+<tr><td class="nc-td nc-b nc-nw">UBS</td><td class="nc-td">3월 말 14,500달러 → 연말 15,500달러</td><td class="nc-td">12/7</td></tr>
+<tr><td class="nc-td nc-b nc-nw">골드만삭스</td><td class="nc-td">평균 15,400달러 · 12월 15,600달러 (11월 시나리오 14,500~14,600달러)</td><td class="nc-td">10/20 발표 · 11/12 재확인 · 포지션 리스크 경고</td></tr>
+<tr><td class="nc-td nc-b nc-last nc-nw">씨티</td><td class="nc-td nc-last">평균 13,000달러</td><td class="nc-td nc-last">12/7 · AI 주식과 상관관계 6년 최고 지적</td></tr>
+</tbody></table></div>
+<p class="nc-note">출처: 스킬링스(12/11)·FT메르카티(12/11)·어드미럴스(12/23) 정리표, 로이터·마이닝닷컴(12/18), CNBC TV18(12/10), 인베스팅뉴스(12/8). 기관 전망은 발표 시점이 서로 다르고 평균과 특정 시점 목표가 섞여 있다.</p>
+<p>두 은행의 차이는 결국 미국 재고가 어디로 가느냐다. JP모건은 2027년 미국이 비축을 풀면서(약 40만t 감소) 미국 밖 시장이 40만t 과잉이 돼 가격이 상반기 11,000달러 부근까지 내려갔다가 안정될 것으로 본다. 골드만삭스는 미국 비축이 계속돼 미국 밖이 조여지고(2026년 95만t·2027년 22만t 부족), 2027년 평균 15,400달러까지 오를 수 있다고 본다. 골드만삭스 스스로 '주요 리스크는 실물 수요가 아니라 투자자 포지션'이라고 밝혔을 정도로 AI 관련 수급 심리에 민감하다.</p>
+<p>공급 전망도 기관마다 다르다. ANZ는 큰 차질이 없으면 2027~2028년 광산 생산이 4~5% 늘어 2027년 정련동 시장이 소폭 공급 과잉으로 돌아설 수 있고, 톤당 13,000달러 회복을 제한할 것으로 봤다. 국제구리연구그룹(ICSG) 전망(신한투자증권 인용)은 2027년 광산 생산 2,422만t(+3.1%), 정련동 생산 2,967만t(+3.4%), 소비 2,931만t(+2.5%)으로 잉여가 36.8만t, 전체 소비의 1.3%에 불과하다. SMM은 2027년 소비 증가율 4.12%, 공급 증가율 4.28%로 완만한 공급 과잉에서 타이트한 균형으로 옮겨가고, 2029~2030년에는 적자로 돌아선다고 본다.</p>
+<div style="background:#fef2f2;border:1px solid #fecaca;border-left:4px solid #b91c1c;border-radius:8px;padding:16px 20px;margin:14px 0 18px;">
+<p style="margin:0 0 6px;font-weight:700;color:#7f1d1d;font-size:14.5px;">하방 리스크 — 2027년 전망을 무너뜨릴 수 있는 것</p>
+<ul style="margin:0;padding-left:20px;font-size:14.5px;line-height:1.8;color:#7f1d1d;">
+<li><strong>미국 재고 환류</strong>: 2027년 15% 관세가 시행되지 않거나 완화되면 미국에 쌓인 100만t이 시장으로 나온다(JP모건 시나리오).</li>
+<li><strong>AI 투자 둔화·규제</strong>: 11월처럼 AI 관련 주식이 흔들리면 구리가 같이 빠진다. 씨티는 구리와 AI 주식의 상관관계가 6년 최고라고 지적했다.</li>
+<li><strong>달러 강세·추가 긴축</strong>: 달러 인덱스 106.40, 미 10년물 5.04%. 1월 FOMC 인상 확률은 83~85%(CME, 12월 28일)다.</li>
+<li><strong>광산 재개</strong>: 로스브론세스가 복구되거나 콩고 수출이 정상화되면 공급 우려가 빠진다.</li>
+<li><strong>중국 부동산</strong>: SMM은 중국 건설 부문 구리 수요가 2026년 17.7% 줄고 5년간 연평균 9.57%씩 감소할 것으로 본다.</li>
+</ul>
+</div>
+<h2 class="nc-h2">8. 관망 포인트 — 뉴스 3가지·수급 3가지 체크리스트</h2>
+<p>1~3편과 같은 잣대를 구리에 맞췄다. 뉴스 3가지(누가 하는 얘기인지 · 언제 끝나는 재료인지 · 매출로 언제 잡히는지)와 수급 3가지(누가 사는지 · 며칠째 이어지는지 · 거래대금이 실렸는지)다.</p>
+<p class="nc-cap">표 7. 관망 포인트 6가지 — 뉴스 3가지·수급 3가지</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">잣대</th><th class="nc-th">질문</th><th class="nc-th">지금 확인되는 것</th></tr></thead>
+<tbody>
+<tr><td class="nc-td nc-b nc-nw">뉴스 1</td><td class="nc-td">누가 하는 얘기인지</td><td class="nc-td">트라피구라(그레임 트레인)·S&amp;P 글로벌·BHP·골드만삭스·JP모건·ICSG 같은 공급·전망 주체, 칠레 환경감독청·광업규제청과 앵글로아메리칸 같은 공급 차질 주체, 콩고 세관. 씨티·모건스탠리 같은 투자은행의 2027년 전망도 함께 움직인다</td></tr>
+<tr><td class="nc-td nc-b nc-nw">뉴스 2</td><td class="nc-td">언제 끝나는 재료인지</td><td class="nc-td">로스브론세스는 무기한 중단(환경법원은 1월 15일까지 정지 연장, 광업규제청은 종료일 없음)이고 콩고 수출 제한도 기간이 정해지지 않았다. 미국의 15% 구리 관세는 2027년 시행 여부가 걸려 있고, 12월 29일 쿠바 공습은 단기 변수다. 1월 27일 FOMC가 다음 금리 분기점이다</td></tr>
+<tr><td class="nc-td nc-b nc-nw">뉴스 3</td><td class="nc-td">매출로 언제 잡히는지</td><td class="nc-td">LS는 12월 24일 자회사 LS전선의 완도-제주 3호 HVDC 해저케이블 계약기간을 2027년 2월 28일까지 연장했다(2,632억원, 최근 매출 대비 5.72%). LS전선의 버지니아 구리선재·희토류 공장은 2027년 봄 착공 목표다. 풍산은 방산 납품 지연이 4분기~내년 1분기 순차 해소되는지가 관건이다. TIGER 구리실물은 구리 가격이 곧바로 반영된다</td></tr>
+<tr><td class="nc-td nc-b nc-nw">수급 1</td><td class="nc-td">누가 사는지</td><td class="nc-td">LS는 15거래일 기관 +251,966주·외국인 -73,411주(외국인은 12/28 +78,223주로 하루 순매수 전환). 풍산은 외국인 +38,013주·기관 +1,265주. 이구산업은 외국인 +12,046주·기관 +3,033주. TIGER 구리실물은 기관 +14,190주</td></tr>
+<tr><td class="nc-td nc-b nc-nw">수급 2</td><td class="nc-td">며칠째 이어지는지</td><td class="nc-td">LS 기관 7거래일 연속 순매수(다음금융, 12/28까지 확정), 풍산 기관 4거래일 연속 순매수·외국인 2거래일 연속 순매도, 이구산업은 외국인·기관 모두 12/28 하루 순매도. 다음금융 표기 20일 누적은 LS 외국인 -17만주·기관 +47만주, 풍산 외국인 +6만주·기관 -7,620주다</td></tr>
+<tr><td class="nc-td nc-b nc-last nc-nw">수급 3</td><td class="nc-td nc-last">거래대금이 실렸는지</td><td class="nc-td nc-last">12/29 거래대금은 LS 약 179억원(전일 480억원의 37%), 풍산 약 34억원, 이구산업 약 1.0억원, TIGER 구리실물 약 2.9억원이다. 구리·전선 테마 전체 거래대금은 4,588억원으로 전일보다 3.6% 늘었지만 5일 기준으로는 8.5% 줄었다</td></tr>
+</tbody></table></div>
+<p class="nc-note">수급은 다음금융 투자자별 매매동향(2026-12-29 19:48 KST 조회, 12/28 마감까지 확정) 기준이며 12월 29일 당일 투자자별 확정치는 아직 공개되지 않았다. 거래대금은 이투데이·네이버 증권, 테마 거래대금은 여의도뉴스서비스 기준이다.</p>
+<p>다음 분기점은 세 가지다. 첫째, 1월 27일 FOMC와 1월 15일 로스브론세스 환경법원 정지 연장이 끝나는 시점이다. 둘째, 2027년 15% 구리 관세의 향방이다. 관세가 시행되면 미국 재고는 묶이고 미국 밖은 조여지고(골드만삭스 시나리오), 완화되면 반대로 미국 재고가 쏟아진다(JP모건 시나리오). 셋째, 기관 수급이 거래대금을 동반하는지다. 12월 29일 LS의 +4.88% 반등은 거래대금이 전일의 3분의 1로 줄어든 가운데 나왔다.</p>
+<h2 class="nc-h2">오늘의 리스크</h2>
+<div style="background:#fef2f2;border:1px solid #fecaca;border-left:4px solid #b91c1c;border-radius:8px;padding:16px 20px;margin:14px 0 18px;">
+<ul style="margin:0;padding-left:20px;font-size:14.5px;line-height:1.8;color:#7f1d1d;">
+<li><strong>달러·금리 리스크</strong>: 달러 인덱스 106.40으로 21개월 고점 부근이고 미 10년물은 5.04%다. 추가 긴축이나 강달러가 오면 구리의 금융 수요가 위축된다.</li>
+<li><strong>AI 심리 리스크</strong>: 11월처럼 AI 관련 주식이 흔들리면 구리도 같이 빠진다. 데이터센터가 수요의 4%뿐이어도 투기 포지션은 AI 주식과 같은 방향으로 움직인다.</li>
+<li><strong>재고 환류 리스크</strong>: 미국에 쌓인 재고가 100만t 이상이다. 관세 기대가 꺾이면 아시아 시장으로 쏟아질 수 있다.</li>
+<li><strong>기업 고유 리스크</strong>: 풍산은 방산 납품 지연과 신동 판매 감소, LS는 제련수수료 0달러와 높은 원가율·현금 흐름 부담이 거론된다.</li>
+<li><strong>데이터 한계</strong>: 구리 선물·FCX·SCCO·달러 인덱스는 12월 28일 뉴욕 종가(12월 29일 뉴욕장 마감 전)이고, 투자자별 수급은 12월 28일 마감까지 확정치다. LME 가격은 12월 29일 07시 10분(GMT) 보도 기준이다.</li>
+</ul>
+</div>
+<details style="border:1px solid #e2e8f0;border-radius:10px;padding:14px 18px;margin:16px 0 22px;background:#f8fafc;">
+<summary style="cursor:pointer;font-size:16px;font-weight:700;color:#1f4e79;">펼치기 — 최근 15거래일 일별 종가·국내 4종 상세·수급 요약</summary>
+<p style="margin:14px 0 6px;font-weight:700;color:#0f172a;font-size:14px;">표 A. 최근 15거래일(12/08~12/29) 구리 선물·달러 인덱스·국내 4종 종가</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">일자</th><th class="nc-th">구리 선물 (HG=F)</th><th class="nc-th">달러 인덱스</th><th class="nc-th">LS</th><th class="nc-th">풍산</th><th class="nc-th">이구산업</th><th class="nc-th">TIGER 구리실물</th></tr></thead>
+<tbody>
+<tr><td class="nc-td">12/08</td><td class="nc-td">5.50달러 (+0.61%)</td><td class="nc-td">104.74</td><td class="nc-td">235,500원 (+4.43%)</td><td class="nc-td">55,200원 (+3.37%)</td><td class="nc-td">3,540원 (+2.02%)</td><td class="nc-td">13,150원 (+0.80%)</td></tr>
+<tr><td class="nc-td">12/09</td><td class="nc-td">5.58달러 (+1.38%)</td><td class="nc-td">104.65</td><td class="nc-td">232,500원 (-1.27%)</td><td class="nc-td">54,800원 (-0.72%)</td><td class="nc-td">3,500원 (-1.13%)</td><td class="nc-td">13,060원 (-0.68%)</td></tr>
+<tr><td class="nc-td">12/10</td><td class="nc-td">5.47달러 (-1.86%)</td><td class="nc-td">105.67</td><td class="nc-td">231,000원 (-0.65%)</td><td class="nc-td">55,700원 (+1.64%)</td><td class="nc-td">3,510원 (+0.29%)</td><td class="nc-td">13,210원 (+1.15%)</td></tr>
+<tr><td class="nc-td">12/11</td><td class="nc-td">5.39달러 (-1.57%)</td><td class="nc-td">105.51</td><td class="nc-td">214,500원 (-7.14%)</td><td class="nc-td">52,600원 (-5.57%)</td><td class="nc-td">3,460원 (-1.42%)</td><td class="nc-td">13,130원 (-0.61%)</td></tr>
+<tr><td class="nc-td">12/14</td><td class="nc-td">5.24달러 (-2.86%)</td><td class="nc-td">105.92</td><td class="nc-td">220,500원 (+2.80%)</td><td class="nc-td">54,400원 (+3.42%)</td><td class="nc-td">3,440원 (-0.58%)</td><td class="nc-td">12,725원 (-3.08%)</td></tr>
+<tr><td class="nc-td">12/15</td><td class="nc-td">5.24달러 (+0.16%)</td><td class="nc-td">105.72</td><td class="nc-td">220,000원 (-0.23%)</td><td class="nc-td">52,900원 (-2.76%)</td><td class="nc-td">3,420원 (-0.58%)</td><td class="nc-td">12,740원 (+0.12%)</td></tr>
+<tr><td class="nc-td">12/16</td><td class="nc-td">5.22달러 (-0.40%)</td><td class="nc-td">106.62</td><td class="nc-td">220,000원 (보합)</td><td class="nc-td">52,100원 (-1.51%)</td><td class="nc-td">3,415원 (-0.15%)</td><td class="nc-td">12,620원 (-0.94%)</td></tr>
+<tr><td class="nc-td">12/17</td><td class="nc-td">5.41달러 (+3.62%)</td><td class="nc-td">106.05</td><td class="nc-td">223,500원 (+1.59%)</td><td class="nc-td">51,900원 (-0.38%)</td><td class="nc-td">3,355원 (-1.76%)</td><td class="nc-td">13,085원 (+3.68%)</td></tr>
+<tr><td class="nc-td">12/18</td><td class="nc-td">5.38달러 (-0.53%)</td><td class="nc-td">106.29</td><td class="nc-td">222,000원 (-0.67%)</td><td class="nc-td">52,400원 (+0.96%)</td><td class="nc-td">3,405원 (+1.49%)</td><td class="nc-td">13,045원 (-0.31%)</td></tr>
+<tr><td class="nc-td">12/21</td><td class="nc-td">5.42달러 (+0.61%)</td><td class="nc-td">106.16</td><td class="nc-td">226,500원 (+2.03%)</td><td class="nc-td">53,400원 (+1.91%)</td><td class="nc-td">3,410원 (+0.15%)</td><td class="nc-td">13,100원 (+0.42%)</td></tr>
+<tr><td class="nc-td">12/22</td><td class="nc-td">5.39달러 (-0.51%)</td><td class="nc-td">106.11</td><td class="nc-td">222,500원 (-1.77%)</td><td class="nc-td">54,400원 (+1.87%)</td><td class="nc-td">3,395원 (-0.44%)</td><td class="nc-td">13,075원 (-0.19%)</td></tr>
+<tr><td class="nc-td">12/23</td><td class="nc-td">5.41달러 (+0.42%)</td><td class="nc-td">106.37</td><td class="nc-td">235,000원 (+5.62%)</td><td class="nc-td">55,100원 (+1.29%)</td><td class="nc-td">3,440원 (+1.33%)</td><td class="nc-td">12,970원 (-0.80%)</td></tr>
+<tr><td class="nc-td">12/24</td><td class="nc-td">5.46달러 (+0.81%)</td><td class="nc-td">106.06</td><td class="nc-td">235,500원 (+0.21%)</td><td class="nc-td">54,900원 (-0.36%)</td><td class="nc-td">3,405원 (-1.02%)</td><td class="nc-td">13,150원 (+1.39%)</td></tr>
+<tr><td class="nc-td">12/28</td><td class="nc-td">5.39달러 (-1.10%)</td><td class="nc-td">106.40</td><td class="nc-td">225,500원 (-4.25%)</td><td class="nc-td">54,300원 (-1.09%)</td><td class="nc-td">3,375원 (-0.88%)</td><td class="nc-td">13,055원 (-0.72%)</td></tr>
+<tr><td class="nc-td nc-last">12/29</td><td class="nc-td nc-last">—</td><td class="nc-td nc-last">—</td><td class="nc-td nc-last">236,500원 (+4.88%)</td><td class="nc-td nc-last">56,200원 (+3.50%)</td><td class="nc-td nc-last">3,395원 (+0.59%)</td><td class="nc-td nc-last">13,035원 (-0.15%)</td></tr>
+</tbody></table></div>
+<p style="margin:16px 0 6px;font-weight:700;color:#0f172a;font-size:14px;">표 B. 국내 4종 상세 지표 (2026-12-29 정규장 확정 종가)</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">항목</th><th class="nc-th">TIGER 구리실물 (160580)</th><th class="nc-th">LS (006260)</th><th class="nc-th">풍산 (103140)</th><th class="nc-th">이구산업 (025820)</th></tr></thead>
+<tbody>
+<tr><td class="nc-td">12/29 종가</td><td class="nc-td">13,035원</td><td class="nc-td">236,500원</td><td class="nc-td">56,200원</td><td class="nc-td">3,395원</td></tr>
+<tr><td class="nc-td">시가 / 고가 / 저가</td><td class="nc-td">13,055 / 13,165 / 12,965원</td><td class="nc-td">228,500 / 238,000 / 227,500원</td><td class="nc-td">54,300 / 56,500 / 53,600원</td><td class="nc-td">3,410 / 3,430 / 3,365원</td></tr>
+<tr><td class="nc-td">52주 고가 / 저가</td><td class="nc-td">17,930원(6/15) / 12,470원(12/15)</td><td class="nc-td">604,000원(5/26) / 153,600원(11/27)</td><td class="nc-td">159,200원(3/4) / 43,400원(11/23)</td><td class="nc-td">7,170원(5/13) / 2,890원(11/23)</td></tr>
+<tr><td class="nc-td">고점 대비 / 저점 대비</td><td class="nc-td">-27.3% / +4.5%</td><td class="nc-td">-60.8% / +54.0%</td><td class="nc-td">-64.7% / +29.5%</td><td class="nc-td">-52.6% / +17.5%</td></tr>
+<tr><td class="nc-td">20일선 / 이격</td><td class="nc-td">13,072원 / -0.28%</td><td class="nc-td">223,755원 / +5.70%</td><td class="nc-td">53,475원 / +5.10%</td><td class="nc-td">3,430원 / -1.03%</td></tr>
+<tr><td class="nc-td">60일선 / 이격</td><td class="nc-td">14,464원 / -9.88%</td><td class="nc-td">213,220원 / +10.92%</td><td class="nc-td">55,767원 / +0.78%</td><td class="nc-td">3,516원 / -3.43%</td></tr>
+<tr><td class="nc-td">120일선 / 이격</td><td class="nc-td">15,423원 / -15.48%</td><td class="nc-td">260,118원 / -9.08%</td><td class="nc-td">65,083원 / -13.65%</td><td class="nc-td">3,862원 / -12.10%</td></tr>
+<tr><td class="nc-td">12/29 거래량 / 거래대금</td><td class="nc-td">22,276주 / 약 2.9억 원</td><td class="nc-td">76,261주 / 약 179억 원</td><td class="nc-td">61,813주 / 약 34억 원</td><td class="nc-td">30,324주 / 약 1.0억 원</td></tr>
+<tr><td class="nc-td">시가총액</td><td class="nc-td">—</td><td class="nc-td">7조 3,788억 원</td><td class="nc-td">1조 5,750억 원</td><td class="nc-td">1,135억 원</td></tr>
+<tr><td class="nc-td">밸류에이션</td><td class="nc-td">NAV 13,032.07원 · 보수 연 0.83%</td><td class="nc-td">PER 13.4배 · PBR 1.16배</td><td class="nc-td">PER 6.75배 · PBR 0.62배</td><td class="nc-td">PER 2.94배 · PBR 0.63배</td></tr>
+<tr><td class="nc-td nc-last">외국인 지분율</td><td class="nc-td nc-last">0.03%</td><td class="nc-td nc-last">16.45%</td><td class="nc-td nc-last">13.47%</td><td class="nc-td nc-last">4.08%</td></tr>
+</tbody></table></div>
+<p style="margin:16px 0 6px;font-weight:700;color:#0f172a;font-size:14px;">표 C. 최근 15거래일 투자자별 순매수 요약 (다음금융, 12/28 마감까지 확정)</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">종목</th><th class="nc-th">15거래일 합계 (외국인 / 기관)</th><th class="nc-th">5거래일 (외국인 / 기관)</th><th class="nc-th">12/28 당일 · 연속일수</th><th class="nc-th">20일 · 60일 누적 (다음금융 표기)</th></tr></thead>
+<tbody>
+<tr><td class="nc-td">TIGER 구리실물 (160580)</td><td class="nc-td">+265주 / +14,190주</td><td class="nc-td">-327주 / +6,381주</td><td class="nc-td">외국인 +1,266주 (12/28, 1일 연속 순매수) · 기관 -3,542주 (12/28, 1일 연속 순매도)</td><td class="nc-td">외국인 -354주 · 기관 +492주 / 외국인 -1,209주 · 기관 +57만주</td></tr>
+<tr><td class="nc-td">LS (006260)</td><td class="nc-td">-73,411주 / +251,966주</td><td class="nc-td">+41,838주 / +79,149주</td><td class="nc-td">외국인 +78,223주 (12/28, 1일 연속 순매수) · 기관 +4,366주 (12/28, 7일 연속 순매수)</td><td class="nc-td">외국인 -17만주 · 기관 +47만주 / 외국인 -4만주 · 기관 -1만주</td></tr>
+<tr><td class="nc-td">풍산 (103140)</td><td class="nc-td">+38,013주 / +1,265주</td><td class="nc-td">-6,628주 / +26,305주</td><td class="nc-td">외국인 -8,076주 (12/28, 2일 연속 순매도) · 기관 +4,002주 (12/28, 4일 연속 순매수)</td><td class="nc-td">외국인 +6만주 · 기관 -7,620주 / 외국인 +22만주 · 기관 -60만주</td></tr>
+<tr><td class="nc-td nc-last">이구산업 (025820)</td><td class="nc-td nc-last">+12,046주 / +3,033주</td><td class="nc-td nc-last">+20,873주 / -925주</td><td class="nc-td nc-last">외국인 -2,887주 (12/28, 1일 연속 순매도) · 기관 -11주 (12/28, 1일 연속 순매도)</td><td class="nc-td nc-last">외국인 +2만주 · 기관 +4만주 / 외국인 +11만주 · 기관 +2만주</td></tr>
+</tbody></table></div>
+<p style="font-size:12.5px;color:#6b7280;margin:8px 0 0;line-height:1.7;">이동평균은 종가 기준 단순이동평균(20·60·120거래일). 이격은 종가÷이동평균-1. 52주 고점·저점은 장중 고가·저가 기준(2025-12-29~2026-12-29). 거래대금은 이투데이·네이버 증권. 외국인 순매수량은 장외거래를 포함한 매매수량. 12월 29일 구리 선물·달러 인덱스는 뉴욕장 마감 전이라 전일 값이다.</p>
+</details>
+<p style="margin:26px 0 8px;font-weight:700;color:#0f172a;">관련 글</p>
+<ul style="margin:0 0 20px;padding-left:20px;font-size:14.5px;line-height:1.8;">
+<li><a href="https://aurora-stock-quant.blogspot.com/2026/12/2-60.html" style="color:#1f4e79;">자원 시리즈 1편: 원전 2종목 한전기술·두산에너빌리티 — 고점 대비 -60%, 차트·수급</a></li>
+<li><a href="https://aurora-stock-quant.blogspot.com/2026/12/2-ls.html" style="color:#1f4e79;">자원 시리즈 2편: 희토류 2종목 LS에코에너지·유니온머티리얼 — 실적과 상한가의 차이</a></li>
+<li><a href="https://aurora-stock-quant.blogspot.com/2026/12/3-35-65-4-2027.html" style="color:#1f4e79;">자원 시리즈 3편: 금·은 3편 — 금 -35%·은 -65%, 4가지 톱니바퀴·2027 전망</a></li>
+<li><a href="https://aurora-stock-quant.blogspot.com/2026/12/4-qkdpqc.html" style="color:#1f4e79;">양자컴퓨터·양자암호 관련주 4종목 — QKD·PQC 실매출 비교</a></li>
+<li><a href="https://aurora-stock-quant.blogspot.com/2026/12/per-588974-3.html" style="color:#1f4e79;">PER 5.88~9.74배 반도체 장비 3종목 — 밸류에이션과 차트</a></li>
+</ul>
+<p style="margin:0 0 20px;font-size:13px;color:#6b7280;line-height:1.7;">블로그 안내: <a href="/p/about-us" style="color:#1f4e79;">About Us</a> · <a href="/p/privacy-policy" style="color:#1f4e79;">개인정보처리방침</a> · <a href="/p/contact-us" style="color:#1f4e79;">연락처</a> · <a href="/p/disclaimer" style="color:#1f4e79;">투자 면책</a> · <a href="/p/terms-of-service" style="color:#1f4e79;">이용약관</a></p>
+<div style="border-top:1px solid #e2e8f0;padding-top:14px;margin-top:10px;">
+<p style="font-weight:700;color:#0f172a;margin:0 0 8px;">출처</p>
+<ul style="margin:0 0 18px;padding-left:20px;font-size:13.5px;line-height:1.75;color:#475569;">
+<li>Yahoo Finance 일봉 (2026-12-28 뉴욕 종가, 국내는 KRX 정규장 종가) — <a href="https://finance.yahoo.com/quote/HG=F/">구리 선물 HG=F</a>, <a href="https://finance.yahoo.com/quote/FCX/">FCX</a>, <a href="https://finance.yahoo.com/quote/SCCO/">SCCO</a>, <a href="https://finance.yahoo.com/quote/DX-Y.NYB/">달러 인덱스 DX-Y.NYB</a>, <a href="https://finance.yahoo.com/quote/KRW=X/">원/달러 KRW=X</a>, <a href="https://finance.yahoo.com/quote/%5ETNX/">미 10년물 ^TNX</a></li>
+<li>Yahoo Finance 일봉 (국내 4종, KRX 정규장 종가) — <a href="https://finance.yahoo.com/quote/006260.KS/">LS 006260.KS</a>, <a href="https://finance.yahoo.com/quote/103140.KS/">풍산 103140.KS</a>, <a href="https://finance.yahoo.com/quote/025820.KS/">이구산업 025820.KS</a>, <a href="https://finance.yahoo.com/quote/160580.KS/">TIGER 구리실물 160580.KS</a></li>
+<li>이투데이 시세 — 장종료 2026-12-29 정규장 종가·거래대금·시가총액 — <a href="https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=006260">LS</a>, <a href="https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=103140">풍산</a>, <a href="https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=025820">이구산업</a></li>
+<li>다음금융 투자자별 매매동향 (2026-12-29 19:48 KST 조회, 12/28 마감까지 확정) — <a href="https://m.finance.daum.net/domestic/stocks/006260/flow">LS</a>, <a href="https://m.finance.daum.net/domestic/stocks/103140/flow">풍산</a>, <a href="https://m.finance.daum.net/domestic/stocks/025820/flow">이구산업</a>, <a href="https://m.finance.daum.net/domestic/stocks/160580/flow">TIGER 구리실물</a></li>
+<li>네이버 증권 종목 시세·NAV·보수·투자자별 매매동향 (2026-12-29) — <a href="https://finance.naver.com/item/main.naver?code=006260">LS</a>, <a href="https://finance.naver.com/item/main.naver?code=103140">풍산</a>, <a href="https://finance.naver.com/item/main.naver?code=025820">이구산업</a>, <a href="https://finance.naver.com/item/main.naver?code=160580">TIGER 구리실물</a></li>
+<li>로이터·마이닝닷컴 2026-12-29 — 달러 강세·쿠바 공습에 구리 하락 (LME 12,017.50달러, SHFE 91,720위안) — <a href="https://mining.com.au/copper-falls-as-us-dollar-stays-high-after-cuba-strikes/">기사</a></li>
+<li>로이터·마이닝닷컴 2026-12-18 — AI가 만든 왕복 여정 뒤 방향이 갈린 2027년 (LME 12/15 11,479.5달러, 9월 고점 14,875달러, JP모건 11,000 vs 골드만삭스 15,400) — <a href="https://mining.com.au/copper-price-set-for-uncertain-2027-after-ai-fuelled-round-trip/">기사</a></li>
+<li>CNBC TV18 2026-12-10 — 골드만삭스 2027년 15,400달러 vs JP모건 11,000달러 — <a href="https://www.cnbctv18.com/market/commodities/copper-prices-outlook-2027-global-demand-supply-surplus-goldman-sachs-jpmorgan-world-bank-alpha-article-20051954.htm">기사</a></li>
+<li>Investing News 2026-12-08 — 2027년 구리 전망 (JP모건 11,000달러, 골드만삭스 15,400달러) — <a href="https://investingnews.com/daily/resource-investing/base-metals-investing/copper-investing/copper-forecast/">기사</a></li>
+<li>스킬링스 2026-12-11 — 2027년 구리 전망 JP모건 vs 골드만삭스 (2027년 평균 전망표, 62만t 시각차) — <a href="https://www.skillings.net/jp-morgan-goldman-2027-copper-forecast-gap/">기사</a></li>
+<li>FT메르카티 2026-12-11 — 2027년 구리 전망 11,750~15,400달러 (JP모건 분기 전망, 골드만삭스·UBS·BofA·씨티, 10월 정련동 수입 271,786t) — <a href="https://www.ftmercati.com/en/copper-2027-forecasts-span-11-750-to-15-400-a-tonne-as-us-stockpiles-split-the-b-222453.html">기사</a></li>
+<li>어드미럴스 2026-12-23 — 구리 2027년 전망 표 (기관별 평균, 시점 목표) — <a href="https://admiralmarkets.com/analytics/traders-blog/copper-price-forecast-2027-bank-targets">자료</a></li>
+<li>글로벌이코노믹 2026-12-22 — AI 충격을 뚫고 버티는 구리 (데이터센터 수요 4%, 11월 -14.6%, 트라피구라 2027년 90만t 부족, S&P 글로벌 600만t vs 300만t) — <a href="https://www.g-enews.com/article/World/2026/12/202612221752406550c8c1c064d_1">기사</a></li>
+<li>연합인포맥스 2026-11-25 — 구리, AI 테마 대리자산으로 변질 (데이터센터 수요 약 1%·골드만삭스) — <a href="https://news.einfomax.co.kr/news/articleView.html?idxno=4446514">기사</a></li>
+<li>연합인포맥스 2026-11-19 — 골드만삭스: 구리, AI주처럼 움직여 (순매수 포지션 21%→9%) — <a href="https://news.einfomax.co.kr/news/articleView.html?idxno=4445494">기사</a></li>
+<li>더구루 2026-11-09 — 트라피구라 중국 구리 물량 확보전 (현물 프리미엄 2,615위안, SHFE 재고 33,848t) — <a href="https://www.theguru.co.kr/news/article.html?no=109426">기사</a></li>
+<li>랑펀미디어 2026-12-11 — 신한투자증권 구리 디커플링 (데이터센터·전력 인프라 143.6만t→192.8만t, ICSG 2027년 수급, 미국 재고 100만t) — <a href="https://www.langfunmedia.com/articles/803898">기사</a></li>
+<li>인베스팅닷컴 2026-12-03 — ANZ: 구리 반등해도 공급 증가에 상승폭 제한 (거래소 재고 90% 미국, 중국 재고 3.5만t) — <a href="https://kr.investing.com/news/stock-market-news/article-2197524">기사</a></li>
+<li>LME Insight 2026-12-28 — 앵글로아메리칸 로스브론세스 무기한 가동 중단 (2025년 생산 164,600t, TC 2024년 4월부터 마이너스) — <a href="https://www.lmeinsight.com/anglo-american-extends-los-bronces-shutdown-indefinitely/">기사</a></li>
+<li>Investegate 2026-12-28 — Anglo American: Los Bronces update (회사 발표문) — <a href="https://www.investegate.co.uk/announcement/rns/anglo-american--aal/anglo-american-los-bronces-update/9944670">발표문</a></li>
+<li>BNamericas 2026-12-28 — 칠레 로스브론세스 중단 유지 (환경법원 1/15까지 정지 연장, Sernageomin 종료일 없음) — <a href="https://www.bnamericas.com/en/features/chile-anglo-american-readies-urgent-aid-as-los-bronces-copper-mine-remains-halted">기사</a></li>
+<li>E&MJ 2026-12-28 — Los Bronces 중단 연장 (11월 25일 사고 경위) — <a href="https://www.e-mj.com/breaking-news/los-bronces-extends-shutdown-following-mapocho-river-discharges/">기사</a></li>
+<li>키드 2026-12-17 — 콩고 45개 광산업체 수출 제한에 구리 반등 — <a href="https://kidd.co.kr/news/248526">기사</a></li>
+<li>GMT8 2026-12 — 칠레 광산 중단에 LME 구리 주간 최고 수익률 (12/24 12,061달러, 주간 +0.9%) — <a href="https://www.gmt8press.com/flash/detail/1676867">기사</a></li>
+<li>연합뉴스 2026-12-29 — 배당락일임에도 선방…코스피 1.93%, 코스닥 3.27% 상승 (5,238.44) — <a href="https://www.yna.co.kr/view/AKR20261229134051008">기사</a></li>
+<li>IT조선 2026-12-29 — [마감] 코스피 1.9% 상승… 전력기기·2차전지·방산 강세 (LS일렉트릭 +5.5%, HD현대일렉트릭 +6.8%) — <a href="https://it.chosun.com/news/articleView.html?idxno=3000000004399">기사</a></li>
+<li>LS그룹 2026-12-21 — LS전선, 미국 희토류 영구자석·동 소재 공장 부지 매입 (버지니아 34.8만㎡) — <a href="https://www.lsholdings.com/ko/media/news/426c4b3730455075367a65776e48327056386e6361544136756b6f6b4934434d69676753316c4c596b35513d">보도자료</a></li>
+<li>연합뉴스 2026-12-21 — LS전선, 미국 희토류 영구자석·구리 생산부지 매입…내년 착공 — <a href="https://www.yna.co.kr/view/AKR20261221030700003">기사</a></li>
+<li>공시팩토리 — LS [기재정정]단일판매·공급계약체결 (2026-12-24, 완도-제주 3호 HVDC, 2,632억원, 계약기간 2027-02-28 연장) — <a href="https://www.gongsifactory.com/filings/20261224800608/">공시</a></li>
+<li>글로벌이코노믹 2026-12-28 — 풍산, 방산·구리 호재에도 주가 반토막 (3분기 실적·방산 매출 3,316억원·신동 4.4만t) — <a href="https://m.g-enews.com/article/Economy/2026/12/20261228130246844153ddfb15a_1">기사</a></li>
+<li>조선비즈 2026-08-18 — 구릿값 사상 최고인데 제련수수료는 0원 (2026년 벤치마크 TC 0달러, LS MnM 1분기 1,896억원) — <a href="https://biz.chosun.com/industry/company/2026/08/18/UXGORAQAK5FPLHZVHFUHZ2252Q/">기사</a></li>
+<li>한국경제 2026-02-04 — 구리 폭등했는데 0원 계약 (제련 부산물 금·은 수익) — <a href="https://www.hankyung.com/article/202602043544i">기사</a></li>
+<li>한화투자증권 2026-06-29 — Cyclical to Critical (SCCO 부산물 매출 비중 18~25%, 제련 부산물 구조) — <a href="https://file.alphasquare.co.kr/media/pdfs/market-report/%EC%B2%A0%EA%B0%95%EA%B8%88%EC%86%8DCyclical20260629%ED%95%9C%ED%99%94%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C.pdf">리포트</a></li>
+<li>SMM 2026-12-24 — 알루미늄 주간 리뷰 (LME 알루미늄 2,603.50달러, 용융 알루미늄 비중 76.48%) — <a href="https://news.metal.com/ko/newscontent/QCTBSTQ3MWHAOYVKHP65WNIFIY5XG3AHDQDTEHA-%EC%95%BD%EC%84%B8-%EC%8B%AC%EB%A6%AC%EA%B0%80-%EC%8B%9C%EC%9E%A5%EC%9D%84-%EC%A7%80%EB%B0%B0%ED%95%98%EA%B3%A0-%EC%9E%88%EC%9C%BC%EB%A9%B0-%EC%9E%A5%EA%B8%B0%EC%A0%81%EC%9D%B8-%EC%99%84%ED%99%94%EC%99%80-%ED%95%9C%EA%B3%84-%EC%88%98%EC%9A%94-%EC%95%BD%ED%99%94%EA%B0%80-%EA%B0%80%EA%B2%A9-%EA%B2%B0%EC%A0%95%EC%9C%BC%EB%A1%9C-%EC%9D%B4%EC%96%B4%EC%A7%80%EA%B3%A0-%EC%9E%88%EB%8B%A4-smm-%EC%95%8C%EB%A3%A8%EB%AF%B8%EB%8A%84-%EA%B0%80%EA%B2%A9-%EC%A3%BC%EA%B0%84-%EB%A6%AC%EB%B7%B0">리포트</a></li>
+<li>SMM 2026-12-25 — LME 아연 가격 상승 지속 (아연 3,661달러 +1.65%, LME 재고 139,225t) — <a href="https://news.metal.com/ko/newscontent/KWBA746MNZ623JM7BKGK6FI22AL5KDSHOBEDDTQ-%EC%A4%91%EA%B5%AD-%EC%97%AD%EC%99%B8-%EB%B0%B1%EC%9B%8C%EB%8D%B0%EC%9D%B4%EC%85%98-%ED%99%95%EB%8C%80-lme-%EC%95%84%EC%97%B0-%EA%B0%80%EA%B2%A9-%EC%83%81%EC%8A%B9-%EC%A7%80%EC%86%8D-smm-%EB%AA%A8%EB%8B%9D-%EB%AF%B8%ED%8C%85-%EC%9A%94%EC%95%BD">리포트</a></li>
+<li>글로벌이코노믹 2026-12-15 — 세계 알루미늄 재고 10년 최저 (중기 2,900~3,000달러 전망, 아연 3,496달러) — <a href="https://m.g-enews.com/article/World/2026/12/202612151947328280fbbec65dfb_1">기사</a></li>
+<li>더벨 2026-12-22 — 2027 영풍·고려아연 프리뷰 (석포제련소 가동률 52.96%) — <a href="https://www.thebell.co.kr/front/newsview.asp?key=202612211633288120107672">기사</a></li>
+<li>핀포인트뉴스 2026-12-04 — AI 데이터센터가 부른 원자재 수요 (삼아알미늄 알루미늄 압연박) — <a href="https://www.pinpointnews.co.kr/news/articleView.html?idxno=511154">기사</a></li>
+<li>여의도뉴스서비스 — 구리 테마 시세 (12/29 테마 거래대금 4,588억원, 고려아연 952,000원 -3.5%) — <a href="https://yeouidonews.com/theme/121">페이지</a></li>
+</ul>
+</div>
+<p style="font-size:13px;color:#6b7280;line-height:1.7;margin:0 0 14px;">작성 방식: 공개 시세·거래소·기관 전망 보도를 바탕으로 AI가 정리하고 수치를 교차 확인했습니다. 기준 시각은 2026-12-29 19시 50분(KST)입니다.</p>
+<div style="background:#f1f5f9;border:1px solid #cbd5e1;border-radius:10px;padding:16px 20px;margin:18px 0 6px;">
+<p style="margin:0;font-size:13.5px;color:#475569;line-height:1.75;">본 글은 정보 제공 목적으로 자동 수집 데이터와 AI 초안을 바탕으로 작성되었으며, 특정 종목의 매수·매도 추천이나 투자 자문이 아닙니다. 투자 판단과 손익의 책임은 투자자 본인에게 있습니다.</p>
+</div>
+</div>
