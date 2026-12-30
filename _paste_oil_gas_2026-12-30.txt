@@ -1,0 +1,318 @@
+<style>.nc-wrap{max-width:780px;margin:0 auto;font-family:'Pretendard','Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:#374151;font-size:16px;line-height:1.8;word-break:keep-all}.nc-h2{margin:34px 0 12px;font-size:21px;line-height:1.45;color:#0f172a;font-weight:700;border-left:5px solid #1f4e79;padding-left:12px}.nc-h3{margin:24px 0 10px;font-size:17.5px;color:#1f4e79;font-weight:700}.nc-t{width:100%;border-collapse:collapse;font-size:13.5px}.nc-ts{width:100%;border-collapse:collapse;font-size:12.5px}.nc-th{background:#1f4e79;color:#fff;padding:7px 10px;text-align:left}.nc-th.nc-nw{white-space:nowrap}.nc-td{padding:7px 10px;border-bottom:1px solid #e2e8f0}.nc-td.nc-last{border-bottom:none}.nc-td.nc-b{font-weight:700}.nc-td.nc-nw{white-space:nowrap}.nc-sc{overflow-x:auto}.nc-sc2{overflow-x:auto;margin:14px 0 18px}.nc-cap{margin:14px 0 6px;font-weight:700;color:#0f172a;font-size:14.5px}.nc-note{font-size:12.5px;color:#6b7280;margin:6px 0 18px;line-height:1.7}.nc-li{margin:4px 0}.nc-fig{margin:22px 0 26px}.nc-img{width:100%;height:auto;border:1px solid #e2e8f0;border-radius:10px;display:block}.nc-fc{margin-top:8px;font-size:13px;color:#6b7280;line-height:1.6}.nc-a{color:#1f4e79}.nc-meta{font-size:13.5px;color:#6b7280;line-height:1.7}</style>
+
+<div class="nc-wrap">
+
+<div style="background:#eef4fa;border:1px solid #d6e3f0;border-left:4px solid #1f4e79;border-radius:10px;padding:18px 22px 14px;margin:0 0 24px 0;">
+<p style="margin:0 0 8px 0;font-size:12.5px;font-weight:700;letter-spacing:0.1em;color:#1f4e79;">TL;DR — 핵심 요약</p>
+<ul style="margin:0;padding-left:20px;font-size:15px;line-height:1.75;color:#1f2937;">
+<li class="nc-li"><strong>한 줄 요약</strong>: 12월 29일(뉴욕) WTI는 78.93달러(-1.20%), 브렌트유는 89.37달러(-0.87%), 헨리허브 천연가스는 3.08달러(+3.11%)로 마감했다. 52주 고점 대비로는 WTI 33.9%, 브렌트유 29.1%, 헨리허브 60.6% 낮다. 12월 30일 19시 30분(KST) 현재 WTI는 77.06달러로 더 내렸다.</li>
+<li class="nc-li"><strong>국내는 정유가 오르고 가스가 빠졌다</strong>: 12월 30일 정규장에서 S-Oil은 99,500원(+1.12%), SK이노베이션은 99,700원(+2.78%), 한국가스공사는 36,000원(-1.91%)으로 마감했다. 같은 날 코스피는 5,177.80(-1.16%)으로 폐장했다.</li>
+<li class="nc-li"><strong>2027년은 유가 상고하저·정제마진 19달러</strong>: 인포맥스가 모은 14개 기관은 WTI가 1분기 82.50달러에서 4분기 74.73달러로 내려갈 것으로 봤고, EIA는 2027년 브렌트유 연평균을 85달러로 잡았다. 신영증권은 2027년 복합정제마진을 배럴당 19달러(10년 평균 9.3달러의 두 배)로 본다. 그런데 12월 29일 실제 싱가포르 복합정제마진은 1.66달러로 손익분기(4~5달러) 아래다.</li>
+<li class="nc-li"><strong>천연가스는 생산과 LNG가 맞붙는다</strong>: EIA는 2027년 헨리허브 연평균을 2.91달러로 본다. 미국 건식가스 생산 118.68 Bcf/d에 LNG 수출 19.2 Bcf/d가 맞물린다. AI 데이터센터 전력 수요는 두산에너빌리티의 가스터빈으로 이어지고, S-Oil의 9조 원대 샤힌 프로젝트는 12월 30일 정정공시로 상업가동이 2027년 3분기로 옮겨졌다.</li>
+</ul>
+</div>
+<p>자원 시리즈 <a href="https://aurora-stock-quant.blogspot.com/2026/12/2-60.html" style="color:#1f4e79;">1편</a>에서 원전 2종목(한전기술·두산에너빌리티)을, <a href="https://aurora-stock-quant.blogspot.com/2026/12/2-ls.html" style="color:#1f4e79;">2편</a>에서 희토류 2종목(LS에코에너지·유니온머티리얼)을, <a href="https://aurora-stock-quant.blogspot.com/2026/12/3-35-65-4-2027.html" style="color:#1f4e79;">3편</a>에서 금·은을, <a href="https://aurora-stock-quant.blogspot.com/2026/12/4-21-61-2027.html" style="color:#1f4e79;">4편</a>에서 구리를 봤다. 5편(알루미늄·아연)은 다음 차례로 미뤄 두고, 6편은 2026년 한국 증시와 물가를 가장 크게 흔든 원유·정유·천연가스다. 2026년 유가는 2월 28일 터진 이란 전쟁과 호르무즈 해협 봉쇄로 4월 브렌트유 126달러까지 치솟았다가, 중동 원유가 우회로로 다시 흐르고 공급 과잉 전망이 자리 잡으면서 89달러로 돌아왔다. 같은 기간 정유사들은 호황을 누렸지만, 그 호황을 만든 정제마진은 12월에 손익분기 아래로 떨어졌다. 유가·정제마진·천연가스가 2027년에 어디로 가는지, 그 돈이 국내 어느 회사를 거쳐 남는지를 읽어 본다. 이어지는 번외편에서는 석유화학 대표 기업과 2027년 업황을 따로 다룬다.</p>
+<p class="nc-meta">기준: 국내 종목 가격은 2026년 12월 30일(수) KRX 정규장 확정 종가 · WTI·브렌트유·헨리허브 천연가스·달러 인덱스는 12월 29일(뉴욕) 정산 종가(12월 30일 뉴욕장은 마감 전)이고, 12월 30일 19시 30분(KST) 장중 가격은 본문에 따로 표기 · 원/달러는 12월 30일 19시 30분(KST) 1,333.02원 · 외국인·기관 수급은 다음금융 투자자별 매매동향 12월 29일 마감까지 확정치 · 52주는 2025년 12월 30일~2026년 12월 30일 장중 고·저 · 이동평균은 종가 기준 단순이동평균</p>
+<h2 class="nc-h2">1. 2026년 유가는 전쟁 프리미엄을 품었다가 반납했다 — 브렌트 $126 → $89</h2>
+<p>2026년 2월 28일 미국과 이스라엘의 이란 공격으로 시작된 전쟁은 호르무즈 해협을 막았다. 세계 원유의 약 20%가 지나던 길이다. 브렌트유는 4월 30일 배럴당 126.10달러, WTI는 3월 9일 119.48달러까지 올랐다. 천연가스는 더 먼저 움직였다. 미국의 1월 한파로 헨리허브 현물가는 1월 한 달 평균 7.72달러까지 치솟았고, 선물은 1월 28일 7.83달러를 찍었다. 52주 고점은 셋 다 상반기에 나왔다.</p>
+<p>그 뒤는 반납의 연속이었다. 6월 미국과 이란의 종전 양해각서(MOU) 뒤 유가는 배럴당 63달러까지 내려갔고, 중동 산유국들이 송유관과 선박 간 환적 같은 우회로로 수출을 늘리면서 가격은 조금씩 고점을 낮췄다. 12월 23일에는 도널드 트럼프 미국 대통령이 이란에 대한 즉각적인 공격 계획은 없다고 말하자 브렌트유가 하루 3% 넘게 빠졌다. 12월 29일 브렌트유는 89.37달러, WTI는 78.93달러로 마감했다. 2025년 마지막 거래일보다는 각각 46.9%, 37.5% 높지만, 52주 고점 대비로는 29.1%, 33.9% 낮다.</p>
+<p>천연가스는 겨울이 따뜻하게 끝나며 반대로 움직였다. 12월 27일 미국 국립기상청(NWS) 전망이 1월 초 이상 고온을 가리키자, 12월 28일 뉴욕상업거래소 천연가스 1월물은 하루 13.3% 떨어진 2.99달러로 마감했다(10개월 만의 최대 낙폭). 12월 18일 주간 저장량은 3,655 Bcf로 5년 평균보다 227 Bcf 많았다. 12월 29일 헨리허브는 3.08달러로 반등했지만, 1월 28일 고점 대비로는 60.6% 낮다.</p>
+<p class="nc-cap">표 1. 2026년 12월 29일(해외)·30일(국내) 기준 주요 원유·가스·국내 종목 1년 성적</p>
+<div class="nc-sc2">
+<table class="nc-t">
+<thead><tr><th class="nc-th nc-nw">자산</th><th class="nc-th">종가 (등락률)</th><th class="nc-th">52주 고점 · 저점 (일자)</th><th class="nc-th">고점 대비</th><th class="nc-th">연초 대비</th></tr></thead>
+<tbody>
+<tr><td class="nc-td nc-b nc-nw">WTI (CL=F, 2월물)</td><td class="nc-td">78.93달러 (-1.20%)</td><td class="nc-td">119.48 (3/9) · 55.76 (1/7)</td><td class="nc-td">-33.9%</td><td class="nc-td">+37.5%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">브렌트유 (BZ=F)</td><td class="nc-td">89.37달러 (-0.87%)</td><td class="nc-td">126.10 (4/30) · 59.45 (1/7)</td><td class="nc-td">-29.1%</td><td class="nc-td">+46.9%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">헨리허브 천연가스 (NG=F)</td><td class="nc-td">3.08달러 (+3.11%)</td><td class="nc-td">7.83 (1/28) · 2.48 (4/28)</td><td class="nc-td">-60.6%</td><td class="nc-td">-16.4%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">달러 인덱스 (DX-Y.NYB)</td><td class="nc-td">106.81 (+0.39%)</td><td class="nc-td">106.83 (12/29) · 95.55 (1/27)</td><td class="nc-td">—</td><td class="nc-td">+8.7%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">원/달러 (KRW=X)</td><td class="nc-td">1,333.02원 (-0.31%, 12/30 19:30 KST)</td><td class="nc-td">1,587.70 (7/9) · 1,308.56 (12/7)</td><td class="nc-td">-15.8%</td><td class="nc-td">-7.0%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">S-Oil (010950)</td><td class="nc-td">99,500원 (+1.12%)</td><td class="nc-td">177,100 (3/4) · 79,500 (1/2)</td><td class="nc-td">-43.8%</td><td class="nc-td">+19.9%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">SK이노베이션 (096770)</td><td class="nc-td">99,700원 (+2.78%)</td><td class="nc-td">165,400 (10/12) · 87,700 (6/26)</td><td class="nc-td">-39.7%</td><td class="nc-td">-1.5%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">한국가스공사 (036460)</td><td class="nc-td">36,000원 (-1.91%)</td><td class="nc-td">45,700 (2/20) · 31,150 (6/26)</td><td class="nc-td">-21.2%</td><td class="nc-td">-8.4%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">두산에너빌리티 (034020)</td><td class="nc-td">55,800원 (-0.18%)</td><td class="nc-td">139,200 (5/7) · 38,400 (11/23)</td><td class="nc-td">-59.9%</td><td class="nc-td">-25.9%</td></tr>
+<tr><td class="nc-td nc-b nc-last nc-nw">흥구석유 (024060)</td><td class="nc-td nc-last">10,180원 (+0.30%)</td><td class="nc-td nc-last">36,200 (3/5) · 8,920 (7/6)</td><td class="nc-td nc-last">-71.9%</td><td class="nc-td nc-last">-14.2%</td></tr>
+</tbody></table></div>
+<p class="nc-note">국내 5종은 12월 30일 KRX 정규장 확정 종가, 원유·가스·달러 인덱스는 12월 29일 뉴욕 정산 종가다. 52주 고점·저점은 2025년 12월 30일~2026년 12월 30일 장중 고가·저가 기준이다. 연초 대비는 국내 종목이 2025년 12월 30일, 원유·가스·달러 인덱스가 2025년 12월 31일 종가 기준이다. 원/달러는 12월 30일 19시 30분(KST) 값이고 등락률은 12월 29일 종가(1,337.14원) 대비다. 달러 인덱스는 12월 29일이 52주 고점이고, 12월 30일 19시 30분(KST)에는 106.90까지 올라 다시 고점을 갈아치웠다.</p>
+<p>유가가 1년 전보다 높은데도 정유 주식이 유가보다 더 빠진 것은, 주가가 유가가 아니라 정제마진과 이익 전망을 따라가기 때문이다. S-Oil의 2026년 영업이익 컨센서스 4조 7,766억 원은 2027년에 3조 8,619억 원으로 19.1% 줄 것으로 본다. SK이노베이션은 11조 6,904억 원에서 6조 9,007억 원으로 41% 줄어드는 것으로 본다(에프앤가이드, 이투데이 12월 30일). 2026년 3분기까지 정유 4사(SK에너지·GS칼텍스·S-Oil·HD현대오일뱅크)가 거둔 영업이익이 15조 7,335억 원으로 전년 연간 실적의 11배가 넘었는데, 시장은 그 꼭짓점을 지나고 있다고 본다.</p>
+<h2 class="nc-h2">2. 2026년 원유·가스를 움직인 4가지 힘 — 호르무즈, OPEC+, 정제 병목, AI 전력</h2>
+<h3 class="nc-h3">① 이란 전쟁과 호르무즈 — 통항량은 아직 전쟁 전의 69%</h3>
+<p>2026년 유가의 출발점은 2월 28일이었다. 미국과 이스라엘이 이란을 공격하자 이란은 호르무즈 해협을 막았고, 브렌트유는 4월 30일 126.10달러까지 올랐다. 이후 우회 송유관과 오만 연안 선박 간 환적(STS)으로 물량이 돌기 시작했고, 6월 종전 MOU 뒤에는 63달러까지 내려왔다. 그런데 완전한 정상화는 아니다. Kpler에 따르면 12월 27일까지 일주일간 호르무즈 통항량은 하루 1,170만 배럴로 전쟁 전(1,710만 배럴)의 69%다. 12월에도 예멘 후티의 사우디 나즈란·지잔 에너지 시설과 얀부 송유시설 공격 주장, 자잔 정유소 유조선 피격, 호르무즈 유조선 공격이 이어졌다. 그런데도 12월 30일 유가는 내렸다. 시장이 공격 헤드라인에 익숙해졌고, 재고 증가가 더 큰 재료였다는 뜻이다.</p>
+<h3 class="nc-h3">② OPEC+ — 2027년 쿼터 결정을 6월로 미뤘다</h3>
+<p>OPEC+는 11월 29일 각료회의에서 2027년 생산 기준선을 정하지 못했다. 회원국 최대 생산능력 평가를 두고 이라크와 카자흐스탄이 반발했고, 회의는 2027년 1분기까지 현행 쿼터를 유지하면서 생산능력 검토를 3월 말에 마치고 6월 6일 회의(시장 상황에 따라 그 전)에서 새 기준을 정하기로 했다. UAE는 2026년 5월 1일 OPEC에서 탈퇴했다. 산유국 간 점유율 경쟁으로 사우디의 11월 아시아향 공식판매가격(OSP)은 배럴당 마이너스 5달러까지 내려갔다. 원유 도입가는 낮아지고 있다는 뜻이지만, 동시에 유가를 누르는 압력이다.</p>
+<h3 class="nc-h3">③ 정제 병목 — 원유는 오는데 제품이 안 온다</h3>
+<p>2026년 정유사 이익을 만든 것은 유가가 아니라 정제마진이다. 중동·러시아 정유시설이 타격을 받아 원유는 돌아도 휘발유·경유·항공유는 부족했다. 신영증권에 따르면 중동 원유 수출은 전쟁 전의 80~90%까지 회복됐지만, 11월 기준 중동 석유제품 수출은 68%에 그쳤다. 러시아도 정제능력의 54%가 피격됐다. 그 결과 싱가포르 복합정제마진은 3분기 평균 18달러에서 11월 4.42달러, 12월 넷째 주 3.1달러, 12월 29일에는 1.66달러까지 내려앉았다(유안타증권). 손익분기점 4~5달러를 크게 밑도는 수준이다. 2027년 2분기에는 이연된 정기보수가 하루 340만 배럴로 몰려 평년의 2.5배에 달한다 — 다시 마진이 튈 수 있는 자리다.</p>
+<h3 class="nc-h3">④ AI 데이터센터와 천연가스 — 가스터빈까지 이어지는 사슬</h3>
+<p>AI 데이터센터의 전력 수요는 원유보다 천연가스에 직접 붙는다. EIA는 2027년 미국 LNG 수출을 하루 19.2 Bcf/d로 2026년(17.7 Bcf/d)보다 8% 늘려 잡았고, 리오그란데(2분기)·CP2(7월)·포트아서(연말) 등 3개 액화 프로젝트가 가동을 앞두고 있다. 그러나 미국 건식가스 생산도 2027년 118.68 Bcf/d로 늘어 생산이 수출보다 빨리 는다. 발전 설비 쪽에서는 가스터빈이 병목이다. 두산에너빌리티는 올해 9월 말까지 가스터빈 13기(국내 6기·해외 7기)를 수주해 전년(7기)을 넘어섰고, 누적 수주는 25기·11.2GW다. 미국 빅테크에서 380MW급 대형 가스터빈 12기(2025년 5기, 2026년 7기)를 수주한 것으로 알려졌고, 2031년 출하분까지 예약이 들어왔다. 다만 IEA는 고온부품·로터 단조품 같은 핵심 부품의 공급망 병목을 지적했고, 블룸버그NEF는 AI 전력 수요가 둔화하면 지금의 공급 부족이 공급 과잉으로 돌아설 수 있다고 봤다.</p>
+<p class="nc-cap">표 2. 2026년 원유·가스를 움직인 4가지 힘 — 현재 방향과 2027년 전환 조건</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">힘</th><th class="nc-th">2026년 12월 말 현재</th><th class="nc-th">가격 방향</th><th class="nc-th">2027년 바뀌는 조건</th></tr></thead>
+<tbody>
+<tr><td class="nc-td nc-b nc-nw">① 이란 전쟁·호르무즈</td><td class="nc-td">호르무즈 통항량 하루 1,170만 배럴(전쟁 전의 69%, 12/27 기준) · 후티·이란 공격 지속 · 12/30에도 유가는 재고 앞에 하락</td><td class="nc-td">지정학 프리미엄은 줄고 공급 회복이 크면 하락</td><td class="nc-td">이란 전쟁 종결 협상, 호르무즈 정상화 속도. 골드만삭스 시나리오(걸프 생산 회복 지연)는 브렌트 130~140달러</td></tr>
+<tr><td class="nc-td nc-b nc-nw">② OPEC+·공급 과잉</td><td class="nc-td">11/29 회의에서 2027년 쿼터 결정을 6/6로 연기 · UAE 5/1 탈퇴 · 사우디 아시아향 OSP -5달러 · API 12/25 주간 미국 원유 재고 +850만 배럴</td><td class="nc-td">하방 압력</td><td class="nc-td">6/6 OPEC+ 회의. EIA 2027년 공급이 수요를 하루 250만 배럴 상회, 골드만삭스 200만·Rystad 최대 500만 배럴</td></tr>
+<tr><td class="nc-td nc-b nc-nw">③ 정제 병목</td><td class="nc-td">3분기 복합정제마진 평균 18달러 → 12/29 1.66달러(손익분기 4~5달러 아래) · 2027년 2분기 정기보수 하루 340만 배럴(평년 2.5배)</td><td class="nc-td">유가와 탈동조화 — 유가가 내려도 제품이 모자라면 상승, 지금은 급락</td><td class="nc-td">중동·러시아 정제설비 복구 속도, 2분기 정기보수. 신영증권 2027년 평균 19달러 전망</td></tr>
+<tr><td class="nc-td nc-b nc-last nc-nw">④ AI 전력·가스터빈</td><td class="nc-td nc-last">EIA 2027년 LNG 수출 19.2 Bcf/d · 미국 건식가스 생산 118.68 Bcf/d · 12/28 헨리허브 -13.3% · 두산에너빌 가스터빈 누적 25기</td><td class="nc-td nc-last">천연가스는 공급 우위로 하락, 가스터빈은 수주 잔고가 떠받침</td><td class="nc-td nc-last">미국 3개 LNG 프로젝트 가동, 1월 추위, 제12차 전력수급계획(1월)의 LNG 발전 비중</td></tr>
+</tbody></table></div>
+<p class="nc-note">출처: 신영증권(12/3)·헤럴드경제(12/12), 이투데이(12/30), EIA STEO(12/8), 연합인포맥스 POLL(12/28), OGJ·연합뉴스(11/30), 로이터·인베스팅닷컴(12/30), The National(12/30), 전기신문(12/23), 이투데이(12/28), 뉴데일리(12/23), 무역보험공사(12/24), Energy Intelligence·Rigzone·FXEmpire(12/28).</p>
+<h2 class="nc-h2">3. 원유 한 통이 거치는 5단계 — 밸류체인 지도</h2>
+<p>원유·가스는 한 단계마다 돈을 버는 방식이 다르다. 캐서 파는 회사는 유가와 가스가, 정제하는 회사는 원유와 제품의 차이(정제마진), 들여와 파는 회사는 도입단가와 요금·미수금, 발전하는 회사는 전력 수요와 수주 잔고다. 같은 에너지주라도 유가가 내려갈 때 이익이 늘고 주는 쪽이 갈리는 이유다.</p>
+<p class="nc-cap">표 3. 원유·천연가스 밸류체인 5단계 — 하는 일과 수익 결정 변수</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">단계</th><th class="nc-th">하는 일</th><th class="nc-th">수익을 결정하는 변수</th><th class="nc-th">국내 대표 기업</th><th class="nc-th">지금 위치 (12/30 기준)</th></tr></thead>
+<tbody>
+<tr><td class="nc-td nc-b nc-nw">업스트림 (E&P)</td><td class="nc-td">원유·천연가스를 직접 캐내 판다</td><td class="nc-td">유가·가스가, 생산량, 운송·운임. 유가가 오르면 좋아지지만 생산량이 없으면 무관</td><td class="nc-td">한국가스공사(호주·캐나다·모잠비크 등 6개 해외 사업장) · 포스코인터내셔널(미얀마 가스전)</td><td class="nc-td">가스공사 해외 6개 사업장 3분기 영업이익 7,408억 원(전년 동기 2,968억 원)</td></tr>
+<tr><td class="nc-td nc-b nc-nw">정제 (Refining)</td><td class="nc-td">원유를 휘발유·경유·항공유로 바꾼다</td><td class="nc-td">복합정제마진(제품가−원유가), OSP, 운임, 재고 평가손익, 최고가격제</td><td class="nc-td">S-Oil · SK이노베이션(SK에너지) · GS(GS칼텍스) · HD현대(HD현대오일뱅크)</td><td class="nc-td">3분기 정제마진 18달러 → 12/29 1.66달러. 정유 4사 3분기 누적 영업이익 15조 7,335억 원</td></tr>
+<tr><td class="nc-td nc-b nc-nw">석유화학</td><td class="nc-td">납사·원유에서 에틸렌·폴리에틸렌을 만든다</td><td class="nc-td">납사-에틸렌 스프레드, 중국 공급</td><td class="nc-td">LG화학 · 롯데케미칼 · 금호석유화학 · 한화솔루션</td><td class="nc-td">12/30 화학·정유 테마는 평균 상승 마감. 번외편에서 따로 다룬다</td></tr>
+<tr><td class="nc-td nc-b nc-nw">가스 도입·유통</td><td class="nc-td">LNG·LPG를 들여와 도시가스·발전용으로 판다</td><td class="nc-td">JKM·헨리허브, 환율, 원료비 연동 요금, 미수금</td><td class="nc-td">한국가스공사 · SK가스 · E1 · (유통) 중앙에너비스 · 흥구석유</td><td class="nc-td">가스공사 미수금 14조 6,451억 원, 3분기 도입단가 781.4달러/톤</td></tr>
+<tr><td class="nc-td nc-b nc-last nc-nw">가스발전·가스터빈</td><td class="nc-td nc-last">가스를 태워 전기를 만들고, 그 설비(터빈)를 만든다</td><td class="nc-td nc-last">데이터센터 전력 수요, 수주 잔고, 납기·생산능력</td><td class="nc-td nc-last">두산에너빌리티 · 한국전력</td><td class="nc-td nc-last">두산에너빌리티 3분기 누적 수주 9조 9,990억 원, 수주잔고 26조 8,892억 원</td></tr>
+</tbody></table></div>
+<p class="nc-note">출처: S-Oil·SK이노베이션 3분기 실적(투데이에너지 11/12), 한국가스공사 3분기 실적(연합뉴스 11/12·현대차증권 11/27), 두산에너빌리티 분기보고서·전기신문(12/23)·이투데이(12/28), 글로벌이코노믹(12/29), 앤트위키 정유·석유가스 테마 분류.</p>
+<h2 class="nc-h2">4. 테마 급등주와 실적 수혜주 — 흥구석유 vs S-Oil·SK이노베이션·한국가스공사</h2>
+<p>유가가 뉴스에 나오면 가장 먼저 움직이는 것은 소형 테마주다. 흥구석유는 GS칼텍스 기름을 유통하는 대구·경북 기반 LPG·주유소 회사로, 시가총액이 1,527억 원에 불과하다. 12월 28일 미국의 쿠바 공습과 호르무즈 긴장에 호르무즈 봉쇄 테마가 들썩이자 하루 거래량이 516만 주로 평소(10만~20만 주)의 30배 넘게 불어났고, 다음 날인 12월 29일에는 외국인이 104,231주를 순매도했다. 12월 30일 흥구석유는 10,180원(+0.30%)으로 마감했고, 52주 고점(36,200원) 대비 71.9% 낮다. PER은 307.58배다. 반면 S-Oil과 SK이노베이션은 정제마진과 도입단가라는 실제 이익이 들어오는 회사다.</p>
+<p class="nc-cap">표 4. 테마주 흥구석유와 실적주 3종 비교 — 2026-12-30 정규장 확정 종가</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">항목</th><th class="nc-th">S-Oil (010950)</th><th class="nc-th">SK이노베이션 (096770)</th><th class="nc-th">한국가스공사 (036460)</th><th class="nc-th">흥구석유 (024060)</th></tr></thead>
+<tbody>
+<tr><td class="nc-td nc-b nc-nw">12/30 종가 (등락률)</td><td class="nc-td">99,500원 (+1.12%)</td><td class="nc-td">99,700원 (+2.78%)</td><td class="nc-td">36,000원 (-1.91%)</td><td class="nc-td">10,180원 (+0.30%)</td></tr>
+<tr><td class="nc-td nc-b nc-nw">52주 고점 대비</td><td class="nc-td">43.8%</td><td class="nc-td">39.7%</td><td class="nc-td">21.2%</td><td class="nc-td">71.9%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">연초 대비</td><td class="nc-td">+19.9%</td><td class="nc-td">-1.5%</td><td class="nc-td">-8.4%</td><td class="nc-td">-14.2%</td></tr>
+<tr><td class="nc-td nc-b nc-nw">시가총액</td><td class="nc-td">11조 2,020억 원</td><td class="nc-td">16조 8,546억 원</td><td class="nc-td">3조 3,233억 원</td><td class="nc-td">1,527억 원</td></tr>
+<tr><td class="nc-td nc-b nc-nw">12/30 거래대금</td><td class="nc-td">149.6억 원</td><td class="nc-td">309.2억 원</td><td class="nc-td">42.5억 원</td><td class="nc-td">41.3억 원</td></tr>
+<tr><td class="nc-td nc-b nc-nw">PER / 추정 PER / PBR</td><td class="nc-td">3.99배 / 3.29배 / 1.01배</td><td class="nc-td">11.11배 / 3.80배 / 0.66배</td><td class="nc-td">4.46배 / 2.28배 / 0.27배</td><td class="nc-td">307.58배 / — / 1.84배</td></tr>
+<tr><td class="nc-td nc-b nc-nw">15거래일 수급 (외국인 / 기관)</td><td class="nc-td">-372,390주 / +281,190주</td><td class="nc-td">-280,330주 / -442,936주</td><td class="nc-td">+598,596주 / +443,072주</td><td class="nc-td">-202,094주 / +3,295주</td></tr>
+<tr><td class="nc-td nc-b nc-nw">2026년 3분기 영업이익</td><td class="nc-td">1조 4,067억 원</td><td class="nc-td">3조 7,043억 원</td><td class="nc-td">5,878억 원</td><td class="nc-td">—</td></tr>
+<tr><td class="nc-td nc-b nc-last nc-nw">성격</td><td class="nc-td nc-last">정유·윤활·석유화학(샤힌)</td><td class="nc-td nc-last">정유·윤활(SK엔무브)·배터리</td><td class="nc-td nc-last">LNG 도입·판매 + 해외 광구</td><td class="nc-td nc-last">LPG·주유소 유통 (테마)</td></tr>
+</tbody></table></div>
+<p class="nc-note">시가총액·거래대금은 이투데이 시세(장종료 12/30) 기준, PER·PBR·추정 PER은 네이버 증권(2026년 9월 기준 실적), 3분기 영업이익은 각사 실적 공시(SK이노베이션은 연결 기준), 수급은 다음금융 투자자별 매매동향(12/29 마감까지 확정) 기준이다. 52주 고점 대비·연초 대비는 표 1과 같은 기준이다.</p>
+<p>차이는 세 군데서 갈린다. 첫째 규모다. 시가총액 1,527억 원짜리 회사가 유가 뉴스로 하루 거래량이 30배 넘게 뛰어도, 여기서 버는 돈은 유통 마진이다. 둘째 이익의 원천이다. S-Oil과 SK이노베이션은 원유를 사서 제품으로 바꾸는 사이의 스프레드(정제마진)와 윤활유 스프레드로 돈을 번다. 셋째 수급의 주체다. 흥구석유는 12월 29일 외국인이 104,231주를 순매도하며 3거래일 연속 순매도였고, 기관은 15거래일 연속 순매수지만 대부분 하루 6~9주에 그쳐 합계가 3,295주다. 반면 한국가스공사는 15거래일 동안 외국인 +598,596주·기관 +443,072주, 두산에너빌리티는 기관 +2,100,430주로 기관이 11거래일 연속 사들이고 있다. 12월 30일 거래대금도 흥구석유 41.3억 원으로 S-Oil(149.6억 원)의 3분의 1에도 못 미친다.</p>
+<h2 class="nc-h2">5. 국내 수혜 3종목 — S-Oil, SK이노베이션, 한국가스공사</h2>
+<h3 class="nc-h3">S-Oil — 정유·윤활·석유화학, 그리고 12월 30일 정정공시</h3>
+<p>S-Oil은 12월 30일 99,500원(+1.12%)으로 마감했다. 3분기 연결 매출은 11조 9,687억 원으로 전년 동기보다 42.2% 늘고 영업이익은 1조 4,067억 원으로 513.7% 늘어 분기 최대를 새로 썼다. 부문별로는 정유 6,904억 원, 윤활유 7,427억 원(영업이익률 48.1%), 석유화학은 264억 원 적자였다. 중동 원료 공급 차질로 그룹3 윤활기유 스프레드가 2분기 배럴당 139.7달러에서 3분기 166.8달러로 벌어진 덕이 컸다. 시가총액 11조 2,020억 원, PER 3.99배·PBR 1.01배다.</p>
+<p>12월 30일에는 샤힌 프로젝트 정정공시가 나왔다. 투자기간 종료일을 기존 2026년 12월 31일에서 2027년 9월 30일로 늦추고, 투자기간 종료 기준을 기존 시운전 완료에서 상업가동 개시로 바꿨다. 상업가동 목표 시점은 2027년 3분기다(진행 상황에 따라 앞당겨질 수 있음). 총 투자금 9조 2,580억 원은 그대로다. 에틸렌 기준 연 180만 t 스팀크래커와 연 132만 t 폴리에틸렌 설비가 대상이다. 3분기까지 기계적 완공 검증은 마쳤지만, 설비 성능을 확인하는 시운전에 시간이 더 걸렸다는 것이 회사 설명이다.</p>
+<h3 class="nc-h3">SK이노베이션 — 정유·윤활에서 배터리까지</h3>
+<p>SK이노베이션은 12월 30일 99,700원(+2.78%)으로 마감했다. 3분기 매출은 28조 7,738억 원, 영업이익은 3조 7,043억 원으로 1년 전보다 532.5% 늘었다. 정유를 담당하는 SK에너지가 1조 2,058억 원, 윤활유 SK엔무브가 1조 906억 원을 냈다. 시가총액 16조 8,546억 원, PER 11.11배·추정 PER 3.80배·PBR 0.66배다. 52주 고점은 10월 12일 165,400원이었고, 지금은 그보다 39.7% 낮다. 12월 28일과 29일 이틀 연속 외국인이 33,415주, 86,704주를 순매수하며 돌아선 점이 눈에 띈다.</p>
+<h3 class="nc-h3">한국가스공사 — LNG 도입·판매, 그리고 14조 원의 미수금</h3>
+<p>한국가스공사는 12월 30일 36,000원(-1.91%)으로 마감했다. 3분기 매출 7조 5,059억 원, 영업이익 5,878억 원으로 51.1% 늘었고, 1~3분기 누적 영업이익은 2조 1,731억 원이다. 해외 6개 사업장이 7,408억 원(전년 동기 2,968억 원)을 냈고, 캐나다 LNG가 3,822억 원 늘었다. 다만 국내 사업은 부담이 커지고 있다. 3분기 LNG 도입단가가 톤당 781.4달러로 전년 동기보다 40.4% 올랐고, 원료비 미수금은 총 14조 6,451억 원(민수용 13조 8,277억 원)으로 불었다. 2026년 영업이익 전망은 2조 9,060억 원, 2027년은 2조 4,810억 원이다(현대차증권). PBR 0.27배·배당수익률 3.14%로 밸류에이션은 낮다. 52주 고점(2월 20일 45,700원) 대비 21.2% 낮은데, 다섯 종목 가운데 낙폭은 가장 작다.</p>
+<h3 class="nc-h3">두산에너빌리티 — 가스터빈이 원전 공백을 메운다</h3>
+<p>두산에너빌리티는 12월 30일 55,800원(-0.18%)으로 마감했다. 52주 고점(5월 7일 139,200원) 대비 59.9% 낮다. 3분기 누적 에너지 신규 수주는 9조 9,990억 원으로 1년 전보다 85.5% 늘었고, 수주잔고는 26조 8,892억 원이다. 가스·수소 3조 8,000억 원, 복합발전 3조 4,000억 원으로 이미 연간 목표를 넘겼다. 3월 미국 기업과 380MW급 가스터빈 7기 공급 계약을 맺었고(계약 상대는 xAI로 알려졌다), 2029년 5월부터 납품한다. 내년 1월에는 용인복합 3·4호기 가스터빈 본계약(3,000억 원대)을 앞두고 있다. 다만 2028년까지 생산능력을 연 12기로 늘리겠다는 목표는 최근 IR 자료에서 사라졌다. 업계는 내년 연결 영업이익을 1조 4,694억 원으로 본다.</p>
+<h2 class="nc-h2">6. 차트로 보는 1년 — 유가는 고점대로, 주가는 더 빠졌다</h2>
+<div style="margin:16px 0 6px;"><img src="https://raw.githubusercontent.com/dulos1214-star/blog-assets/main/aurora/2026-12-30/chart_oil_gas_1y.png" alt="WTI·브렌트유·헨리허브 1년 추이와 52주 고점 대비 낙폭" style="width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;" loading="lazy"></div>
+<p style="font-size:12.5px;color:#6b7280;margin:0 0 18px;">그림 1. WTI·브렌트유·헨리허브 천연가스 1년 추이(2025년 마지막 거래일=100)와 52주 고점 대비 낙폭(국내 5종 포함). 자료: Yahoo Finance 일봉.</p>
+<p>그림 1 위쪽은 2025년 마지막 거래일 종가를 100으로 맞춘 1년 수익률이다. 브렌트유는 146.9, WTI는 137.5, 헨리허브는 83.6으로 끝났다. 아래쪽 52주 고점 대비 낙폭은 WTI 33.9%, 브렌트 29.1%, 헨리허브 60.6%이고, 주식은 S-Oil 43.8%, SK이노베이션 39.7%, 한국가스공사 21.2%, 두산에너빌리티 59.9%, 흥구석유 71.9%다. 유가가 1년 전보다 높은데 정유 주식이 더 빠진 이유는 1장에서 본 이익 전망이다.</p>
+<div style="margin:16px 0 6px;"><img src="https://raw.githubusercontent.com/dulos1214-star/blog-assets/main/aurora/2026-12-30/chart_soil_skinn_kogas_flow.png" alt="S-Oil·SK이노베이션·한국가스공사 일봉·이동평균과 최근 15거래일 외국인·기관 순매수" style="width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px;" loading="lazy"></div>
+<p style="font-size:12.5px;color:#6b7280;margin:0 0 18px;">그림 2. S-Oil·SK이노베이션·한국가스공사 일봉과 20·60·120거래일 이동평균(최근 200거래일), 그리고 12월 8일~29일 15거래일 외국인·기관 순매수(다음금융).</p>
+<p>그림 2는 세 종목의 일봉과 20·60·120일선이다. S-Oil은 12월 30일 종가 99,500원이 20일선(97,630원)을 웃돌지만 60일선(114,867원)보다 13.4%, 120일선(129,528원)보다 23.2% 낮다. SK이노베이션은 20일선(95,075원) 위 4.9%, 60일선(114,753원)보다 13.1% 아래다. 한국가스공사는 20일선(36,328원)과 60일선(36,593원)에 걸쳐 있고 120일선(35,898원)만 조금 웃돈다. 셋 다 11월 말~12월 초 저점에서 반등했지만 중기 추세선은 아직 아래다.</p>
+<p>수급도 갈린다. 한국가스공사는 15거래일(12/8~12/29) 동안 외국인 +598,596주·기관 +443,072주로 셋 중 가장 깔끔하게 사졌고, 기관은 4거래일 연속 순매수(12/29 +2,273주)다. SK이노베이션은 외국인이 12월 28~29일 이틀 연속 순매수(+33,415주, +86,704주)로 돌아섰지만 15거래일 합계는 외국인 280,330주·기관 442,936주 순매도다. S-Oil은 15거래일 기관 +281,190주·외국인 -372,390주인데, 기관 합계는 대부분 12월 15일(+771,682주, 외국인 -693,996주) 하루의 대량 거래다. 그 하루를 빼면 기관은 490,492주 순매도, 외국인은 321,606주 순매수로 방향이 뒤집힌다.</p>
+<h2 class="nc-h2">7. 2027년 전망 — 유가 상고하저, 정제마진 19달러, 천연가스 2.91달러</h2>
+<h3 class="nc-h3">원유 — 상고하저, 연말로 갈수록 낮다</h3>
+<p>2027년 원유 전망의 공통 키워드는 상고하저다. 중동 공급이 돌아오고 재고가 쌓이면서 유가가 하반기로 갈수록 내려간다는 그림이다.</p>
+<p class="nc-cap">표 5. 2027년 원유 가격 주요 기관 전망 — 평균치와 분기 경로 구분</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">기관</th><th class="nc-th">2027년 원유 전망 (달러/배럴)</th><th class="nc-th">발표 시점 · 메모</th></tr></thead>
+<tbody>
+<tr><td class="nc-td nc-b nc-nw">EIA (STEO 12/8)</td><td class="nc-td">브렌트 연평균 85.00 · WTI 78.85. 분기로는 브렌트 1Q 91.95 → 2Q 88.66 → 3Q 83.03 → 4Q 76.94, WTI 1Q 85.32 → 4Q 70.94</td><td class="nc-td">2026년 추정(브렌트 96.44·WTI 87.00)보다 12%·9% 낮음. 2027년 공급이 수요를 하루 250만 배럴 웃돌 것</td></tr>
+<tr><td class="nc-td nc-b nc-nw">연합인포맥스 POLL 14개 기관 (12/28)</td><td class="nc-td">WTI 1Q 82.50 → 2Q 80.05 → 3Q 77.05 → 4Q 74.73. 브렌트 1Q 88.33(12개 기관)</td><td class="nc-td">12/16~24 집계. 예외는 대신증권(최진영)으로 WTI 1Q 85 → 4Q 120</td></tr>
+<tr><td class="nc-td nc-b nc-nw">골드만삭스 (11/22~23)</td><td class="nc-td">브렌트 평균 88 · 12월 78. WTI 평균 78 · 연말 70</td><td class="nc-td">공급 과잉 하루 200만 배럴. 미국 도매 경유 150달러 전망</td></tr>
+<tr><td class="nc-td nc-b nc-nw">JP모건 (12/18 보도)</td><td class="nc-td">상반기 70달러 후반 → 하반기 60달러 후반</td><td class="nc-td">이란을 제외한 중동 공급이 2027년 3월께 2025년 평균을 회복한다는 전제</td></tr>
+<tr><td class="nc-td nc-b nc-nw">모건스탠리 (12/8)</td><td class="nc-td">브렌트 1Q 95 → 2Q 88 → 3Q 82 → 4Q 75</td><td class="nc-td">공급 과잉 약 280만 배럴</td></tr>
+<tr><td class="nc-td nc-b nc-nw">ING</td><td class="nc-td">브렌트 평균 77 · 연말 70 부근</td><td class="nc-td">2027년 공급 과잉 하루 300만 배럴 이상</td></tr>
+<tr><td class="nc-td nc-b nc-nw">바클레이즈 (12/10)</td><td class="nc-td">브렌트 평균 88</td><td class="nc-td">기존 85달러에서 상향. 공급 부족 시나리오</td></tr>
+<tr><td class="nc-td nc-b nc-nw">씨티 (10/30)</td><td class="nc-td">브렌트 평균 66</td><td class="nc-td">하향 쪽 맨 끝. 전쟁 확대 시나리오는 120달러</td></tr>
+<tr><td class="nc-td nc-b nc-last nc-nw">WSJ 설문 (12/17)</td><td class="nc-td nc-last">브렌트 평균 80.75 · WTI 74</td><td class="nc-td nc-last">골드만삭스·JP모건·모건스탠리 등 포함. 1분기 브렌트 88.13</td></tr>
+</tbody></table></div>
+<p class="nc-note">출처: EIA STEO(12/8)·PetroEyes(12/9), 연합인포맥스 POLL(12/28)·KB의 생각(12/21), 골드만삭스·연합인포맥스(11/23), thecompanychronicle(12/23), 파이낸셜뉴스(12/24), oilbulletin(12/28), TipRanks(12/17). 기관 전망은 발표 시점이 서로 다르고 평균과 특정 시점 목표가 섞여 있다.</p>
+<p>EIA의 2027년 브렌트유 연평균 85달러는 2026년 추정치 96.44달러보다 11.9% 낮다. EIA는 2026년 4분기에도 세계 재고가 하루 100만 배럴 이상 늘고 있고, 중동 생산이 회복되면서 내년까지 이어질 것이라고 했다. 세계 액체연료 수요는 2026년 230만 배럴 줄었다가 2027년 190만 배럴 늘어날 전망이다. IEA는 2027년 공급 106.9 mb/d, 수요 104.4 mb/d로 하루 250만 배럴 과잉을 봤다. 리스타드에너지는 2027년이 아주 큰 공급 과잉이 될 것이라고 표현했다.</p>
+<p>반대편도 있다. 대신증권 최진영 애널리스트는 G7 전략비축유 방출이 2027년 1월까지만 예정돼 있고, 페르시아만 원유의 실질 수출이 아직 회복하지 못했다며 WTI가 1분기 85달러에서 4분기 120달러까지 오를 수 있다고 봤다. 골드만삭스도 걸프 지역 생산이 2025년 평균보다 하루 350만 배럴 적은 상태가 이어지면 브렌트유가 평균 130달러, 최고 140달러까지 갈 수 있다고 본다(11월 초 시나리오).</p>
+<h3 class="nc-h3">정제마진 — 2027년 19달러 전망, 그런데 지금은 1.66달러</h3>
+<p>정유 쪽 전망은 유가와 반대다. 신영증권은 12월 3일 보고서(2027년 에너지·화학 전망 — 회복의 시차, 헤럴드경제 12월 12일 보도)에서 OSP를 반영한 2027년 연평균 복합정제마진을 배럴당 19달러로 잡았다. 2026년 23달러보다 4달러 낮지만, 직전 10년 평균 9.3달러의 두 배가 넘는다. 분기 저점(2분기 17달러)도 2022년 호황기 고점(17.5달러)에 준하는 수준이다. 근거는 공급의 시차다. 중동·러시아 정제설비 피격의 복구가 늦고, 2027년 2분기 정기보수가 하루 340만 배럴로 몰린다. 원유 도입가는 사우디의 OSP 인하로 낮아진다.</p>
+<p>그런데 그 전망과 지금의 숫자는 정반대다. 12월 29일 싱가포르 복합정제마진은 배럴당 1.66달러로 손익분기점(4~5달러)을 크게 밑돈다(유안타증권, 이투데이 12월 30일). 3분기 평균 18달러에서 11월 4.42달러, 12월 넷째 주 3.1달러, 12월 29일 1.66달러로 석 달 만에 90% 넘게 줄었다. 유안타증권은 내년에 중동·러시아 설비 복구와 신규 설비 가동으로 석유제품 공급이 늘 수 있다고 봤다. 전망대로 19달러가 되려면 이 흐름이 1분기를 지나며 뒤집혀야 한다.</p>
+<p>국내 변수는 셋이다. 첫째, S-Oil 샤힌 프로젝트다. 12월 30일 정정공시로 상업가동이 2027년 3분기로 옮겨졌다. 상반기 호황이 3분기로 밀린 셈이다. 둘째, 석유제품 최고가격제다. 정부는 3월 13일 도입한 최고가격제의 손실보전금을 2~3분기 총 2조 752억 원(5개사)으로 확정했고, 2027년 경제정책방향(12월 22일)에서 유종별 단계적 해제 방침을 밝혔다. 수출 한도도 휘발유 110%, 경유 120%로 넓혔다. 셋째, 이익 전망이다. 에프앤가이드 컨센서스는 S-Oil 영업이익이 2026년 4조 7,766억 원에서 2027년 3조 8,619억 원으로 19.1% 줄고, SK이노베이션은 11조 6,904억 원에서 6조 9,007억 원으로 41% 줄어든다고 본다.</p>
+<h3 class="nc-h3">천연가스 — 2027년 2.91달러, 생산과 LNG가 맞붙는다</h3>
+<p>EIA는 2027년 헨리허브 연평균을 2.91달러/MMBtu로 본다(2026년 3.42달러). 분기로는 1분기 3.00, 2분기 2.42, 3분기 2.79, 4분기 3.43달러다. 미국 건식가스 생산이 2026년 113.21 Bcf/d에서 2027년 118.68 Bcf/d로 늘고, LNG 수출은 17.7에서 19.2 Bcf/d로 늘어난다. 수출 증가 속도(연 8%대)보다 생산 증가가 더 크게 잡힌 것이다.</p>
+<p class="nc-cap">표 6. 2027년 헨리허브 천연가스 주요 기관 전망</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">기관</th><th class="nc-th">2027년 헨리허브 전망 (달러/MMBtu)</th><th class="nc-th">메모</th></tr></thead>
+<tbody>
+<tr><td class="nc-td nc-b nc-nw">EIA (12/8)</td><td class="nc-td">연평균 2.91 (1Q 3.00 → 2Q 2.42 → 3Q 2.79 → 4Q 3.43)</td><td class="nc-td">2026년 3.42보다 낮춤. LNG 수출 19.2 Bcf/d, 건식가스 생산 118.68 Bcf/d</td></tr>
+<tr><td class="nc-td nc-b nc-nw">연합인포맥스 POLL 3개 기관 (12/28)</td><td class="nc-td">1Q 3.18 → 2Q 2.70 → 4Q 3.83</td><td class="nc-td">난방 시즌 한파 변동성은 열어 둠. 3달러 위에서는 시추·투자가 늘어 장기 상승은 어렵다는 시각</td></tr>
+<tr><td class="nc-td nc-b nc-nw">JP모건 (12/29)</td><td class="nc-td">연평균 3.19 (1Q 3.13 · 2Q 2.58 · 3Q 3.25 · 4Q 3.80) · 2028년 4.03</td><td class="nc-td">단기 약세 후 반등. 2027년 봄부터 새 수요로 타이트해질 것</td></tr>
+<tr><td class="nc-td nc-b nc-nw">모건스탠리 (12/9)</td><td class="nc-td">2027년 상반기는 선물보다 약 10% 낮게</td><td class="nc-td">3월 말 저장량 약 2.1 Tcf(5년 평균 +14%). CP2 2027년 중·포트아서 3분기 가동</td></tr>
+<tr><td class="nc-td nc-b nc-nw">NH투자증권 (12/7)</td><td class="nc-td">2027년 범위 2.5~5.0달러 · 의견 중립</td><td class="nc-td">북극 소용돌이 약화 시 단기 급등 리스크</td></tr>
+<tr><td class="nc-td nc-b nc-last nc-nw">현물 (12/29)</td><td class="nc-td nc-last">3.08달러 (+3.11%)</td><td class="nc-td nc-last">12/28 1월물 하루 13.3% 급락(2.99달러). 12/18 주간 저장 3,655 Bcf(5년 평균 +227 Bcf)</td></tr>
+</tbody></table></div>
+<p class="nc-note">출처: EIA STEO(12/8), 연합인포맥스 POLL(12/28), Rigzone(12/29 JP모건), 모건스탠리 리포트(12/9), NH투자증권(12/7), FXEmpire(12/26), Energy Intelligence·Rigzone(12/28).</p>
+<p>12월 28일의 급락이 2027년 전망의 요약이다. 미국 기상청이 1월 초 이상 고온을 예보하며 난방 수요 기대가 꺾였고, 여기에 전월물 롤오버 매물이 겹쳤다. 12월 18일 기준 저장량은 3,655 Bcf로 5년 평균보다 227 Bcf 많고, 생산은 하루 1,170억 ft³ 부근으로 사상 최대권이다. 모건스탠리는 지난달이 10년 만에 가장 따뜻한 11월이었다고 지적했다. 반대로 1~2월 북극 소용돌이가 약화해 한파가 오면 저장량과 생산이 받쳐 주더라도 단기 급등이 나올 수 있다 — NH투자증권이 2027년 범위를 2.5~5.0달러로 넓게 잡은 이유다.</p>
+<div style="background:#fef2f2;border:1px solid #fecaca;border-left:4px solid #b91c1c;border-radius:8px;padding:16px 20px;margin:14px 0 18px;">
+<p style="margin:0 0 6px;font-weight:700;color:#7f1d1d;font-size:14.5px;">전망을 흔들 조건 — 위로 튈 때와 아래로 꺾일 때</p>
+<ul style="margin:0;padding-left:20px;font-size:14.5px;line-height:1.8;color:#7f1d1d;">
+<li><strong>위로 — 호르무즈·홍해 공격 확대</strong>: 유조선·에너지 시설 공격이 다시 커지면 전쟁 프리미엄이 붙는다. 골드만삭스 130~140달러, 대신증권 120달러 시나리오다.</li>
+<li><strong>위로 — 한파</strong>: 1~2월 북극 소용돌이 약화로 한파가 오면 헨리허브가 단기 급등할 수 있다.</li>
+<li><strong>위로 — 2027년 2분기 정기보수</strong>: 하루 340만 배럴(평년 2.5배)이 몰리면 정제마진이 다시 튈 수 있다. OPEC+가 6월 6일 회의에서 증산에 이견을 보이는 것도 상방 변수다.</li>
+<li><strong>아래로 — 공급 과잉 현실화</strong>: EIA·IEA 250만, 골드만삭스 200만, Rystad 최대 500만 배럴. 중동 원유 수출이 정상화될수록 유가는 내려간다.</li>
+<li><strong>아래로 — 정제설비 복구</strong>: 중동·러시아 설비가 복구되고 신규 설비가 가동되면 정제마진은 1.66달러에서 더 내려갈 수 있다.</li>
+<li><strong>아래로 — 강달러</strong>: 달러 인덱스가 12월 30일 장중 106.90으로 52주 고점이다. 달러가 더 오르면 원유·가스의 금융 수요가 위축된다.</li>
+<li><strong>아래로 — AI 투자 둔화</strong>: 블룸버그NEF는 AI 전력 수요 증가세가 꺾이면 가스터빈 공급 부족이 공급 과잉으로 돌아설 수 있다고 봤다.</li>
+</ul>
+</div>
+<h2 class="nc-h2">8. 관망 포인트 — 뉴스 3가지·수급 3가지 체크리스트</h2>
+<p>1~4편과 같은 잣대를 원유·정유·천연가스에 맞췄다. 뉴스 3가지(누가 하는 얘기인지 · 언제 끝나는 재료인지 · 매출로 언제 잡히는지)와 수급 3가지(누가 사는지 · 며칠째 이어지는지 · 거래대금이 실렸는지)다.</p>
+<p class="nc-cap">표 7. 관망 포인트 6가지 — 뉴스 3가지·수급 3가지</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">잣대</th><th class="nc-th">질문</th><th class="nc-th">지금 확인되는 것</th></tr></thead>
+<tbody>
+<tr><td class="nc-td nc-b nc-nw">뉴스 1</td><td class="nc-td">누가 하는 얘기인지</td><td class="nc-td">EIA(월간 STEO 12/8, 다음 1/12) · 연합인포맥스 POLL(14개 기관, 12/28) · 골드만삭스·JP모건·모건스탠리·ING(12월 전망) · 신영증권(12/3, 정제마진 19달러) · 유안타증권(12/30, 정제마진 1.66달러) · OPEC+(다음 회의 6/6) · 사우디·후티·이란·미국(트럼프) · 산업통상부(최고가격제) · S-Oil(12/30 정정공시)</td></tr>
+<tr><td class="nc-td nc-b nc-nw">뉴스 2</td><td class="nc-td">언제 끝나는 재료인지</td><td class="nc-td">이란 전쟁과 호르무즈 긴장은 미·이란 MOU 뒤에도 교착으로 끝나는 시점이 보이지 않는다. OPEC+ 새 생산 기준선은 6월 6일 회의(또는 그 전)다. 정제마진의 다음 시험대는 2027년 2분기 정기보수(하루 340만 배럴)다. S-Oil 샤힌은 2027년 3분기 상업가동이 목표다. 최고가격제는 2027년 중 유종별 단계적 해제가 검토되고 있다. EIA 다음 STEO는 1월 12일이다</td></tr>
+<tr><td class="nc-td nc-b nc-nw">뉴스 3</td><td class="nc-td">매출로 언제 잡히는지</td><td class="nc-td">정제마진은 원유 도입 뒤 1~2개월 시차(래깅)로 실적에 들어온다. S-Oil은 3분기 래깅 효과가 2,680억 원이었다. 샤힌 매출은 상업가동 뒤인 2027년 하반기부터다. 가스공사 도입단가는 약 6개월 시차로 요금·미수금에 반영된다. 두산에너빌리티의 xAI 가스터빈은 2029년 5월부터 납품이고, 용인복합 본계약은 2027년 1월이다</td></tr>
+<tr><td class="nc-td nc-b nc-nw">수급 1</td><td class="nc-td">누가 사는지</td><td class="nc-td">15거래일(12/8~12/29) 합계: 한국가스공사 외국인 +598,596주·기관 +443,072주, 두산에너빌리티 기관 +2,100,430주·외국인 -641,694주, S-Oil 기관 +281,190주·외국인 -372,390주(기관 합계의 대부분은 12/15 +771,682주 하루), SK이노베이션 외국인 -280,330주·기관 -442,936주, 흥구석유 외국인 -202,094주·기관 +3,295주</td></tr>
+<tr><td class="nc-td nc-b nc-nw">수급 2</td><td class="nc-td">며칠째 이어지는지</td><td class="nc-td">두산에너빌리티 기관 11거래일 연속 순매수(12/29 +252,991주), 한국가스공사 기관 4거래일 연속(12/29 +2,273주), S-Oil 기관 2거래일 연속, SK이노베이션 외국인 2거래일 연속 순매수(12/28 +33,415주, 12/29 +86,704주), 흥구석유 외국인 3거래일 연속 순매도(12/29 -104,231주)</td></tr>
+<tr><td class="nc-td nc-b nc-last nc-nw">수급 3</td><td class="nc-td nc-last">거래대금이 실렸는지</td><td class="nc-td nc-last">12/30 거래대금: 두산에너빌리티 759.4억 원, SK이노베이션 309.2억 원, S-Oil 149.6억 원, 한국가스공사 42.5억 원, 흥구석유 41.3억 원. SK이노베이션·S-Oil은 시가총액 대비 거래대금이 0.2% 안팎으로 낮고, 두산에너빌리티만 759억 원으로 활발했다</td></tr>
+</tbody></table></div>
+<p class="nc-note">수급은 다음금융 투자자별 매매동향(2026-12-30 19:35 KST 조회, 12/29 마감까지 확정) 기준이며 12월 30일 당일 투자자별 확정치는 아직 공개되지 않았다. 거래대금은 이투데이 시세(장종료 12/30) 기준이다.</p>
+<p>다음 분기점은 세 가지다. 첫째, 1월 12일 EIA STEO와 1월 첫 주 미국 주간 재고다. 12월 30일 미국석유협회(API)가 보고한 850만 배럴 증가가 EIA 공식 통계에서 확인되면 2027년 공급 과잉 시나리오가 힘을 받는다. 둘째, 6월 6일 OPEC+ 회의다. 셋째, 1월 4일 개장과 함께 공개될 12월 30일 수급 확정치, 그리고 정제마진이 1.66달러에서 반등하는지다. 호르무즈 헤드라인만으로 오르는 종목은 거래대금이 실려야 이어지고, 정유 실적은 정제마진이 돌아서야 뒤따른다.</p>
+<h2 class="nc-h2">오늘의 리스크</h2>
+<div style="background:#fef2f2;border:1px solid #fecaca;border-left:4px solid #b91c1c;border-radius:8px;padding:16px 20px;margin:14px 0 18px;">
+<ul style="margin:0;padding-left:20px;font-size:14.5px;line-height:1.8;color:#7f1d1d;">
+<li><strong>유가 하락 → 재고평가손실</strong>: 12월 30일에도 WTI는 77달러 초반으로 내렸다. 정유사는 원유 재고를 들고 있어 유가가 급락하면 재고 평가손이 난다(3분기 S-Oil은 294억 원 손실).</li>
+<li><strong>정제마진 급락</strong>: 12월 29일 1.66달러로 손익분기(4~5달러) 아래다. 2027년 19달러 전망이 어긋나면 정유사 이익 컨센서스도 더 내려간다.</li>
+<li><strong>정책 변수</strong>: 최고가격제 손실보전금은 2조 752억 원으로 확정됐지만 보전 범위를 둘러싼 정부와 업계의 견해차가 남아 있고, 유종별 해제 시점도 정해지지 않았다.</li>
+<li><strong>가스공사 미수금</strong>: 14조 6,451억 원으로 늘고 있다. 도시가스 요금이 동결된 상태에서 도입단가가 오르면 미수금이 더 불어난다.</li>
+<li><strong>샤힌 지연</strong>: 상업가동이 2027년 3분기로 밀렸다. 시운전이 더 길어지면 2027년 이익 기여가 2028년으로 넘어간다.</li>
+<li><strong>강달러</strong>: 달러 인덱스 106.90으로 52주 고점이다. 달러 강세는 원자재 가격의 하방 압력이다.</li>
+<li><strong>데이터 한계</strong>: 원유·가스·달러 인덱스는 12월 29일 뉴욕 종가이고 12월 30일 뉴욕장은 마감 전이다. 투자자별 수급은 12월 29일 마감까지 확정치다.</li>
+</ul>
+</div>
+<details style="border:1px solid #e2e8f0;border-radius:10px;padding:14px 18px;margin:16px 0 22px;background:#f8fafc;">
+<summary style="cursor:pointer;font-size:16px;font-weight:700;color:#1f4e79;">펼치기 — 최근 15거래일 일별 종가·국내 5종 상세·수급 요약</summary>
+<p style="margin:14px 0 6px;font-weight:700;color:#0f172a;font-size:14px;">표 A. 최근 15거래일(12/09~12/30) WTI·브렌트유·헨리허브·달러 인덱스·국내 3종 종가</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">일자</th><th class="nc-th">WTI (CL=F)</th><th class="nc-th">브렌트유 (BZ=F)</th><th class="nc-th">헨리허브 (NG=F)</th><th class="nc-th">달러 인덱스</th><th class="nc-th">S-Oil</th><th class="nc-th">SK이노베이션</th><th class="nc-th">한국가스공사</th></tr></thead>
+<tbody>
+<tr><td class="nc-td">12/09</td><td class="nc-td">82.01달러 (-0.34%)</td><td class="nc-td">89.70달러 (-1.16%)</td><td class="nc-td">3.65달러 (+1.14%)</td><td class="nc-td">104.65 (-0.09%)</td><td class="nc-td">103,600원 (+2.78%)</td><td class="nc-td">99,600원 (+0.50%)</td><td class="nc-td">36,800원 (+0.55%)</td></tr>
+<tr><td class="nc-td">12/10</td><td class="nc-td">81.91달러 (-0.12%)</td><td class="nc-td">90.18달러 (+0.54%)</td><td class="nc-td">3.97달러 (+8.94%)</td><td class="nc-td">105.67 (+0.97%)</td><td class="nc-td">103,300원 (-0.29%)</td><td class="nc-td">98,800원 (-0.80%)</td><td class="nc-td">36,550원 (-0.68%)</td></tr>
+<tr><td class="nc-td">12/11</td><td class="nc-td">77.20달러 (-5.75%)</td><td class="nc-td">84.77달러 (-6.00%)</td><td class="nc-td">3.97달러 (-0.08%)</td><td class="nc-td">105.51 (-0.15%)</td><td class="nc-td">99,100원 (-4.07%)</td><td class="nc-td">94,500원 (-4.35%)</td><td class="nc-td">36,700원 (+0.41%)</td></tr>
+<tr><td class="nc-td">12/14</td><td class="nc-td">77.52달러 (+0.41%)</td><td class="nc-td">84.78달러 (+0.01%)</td><td class="nc-td">3.94달러 (-0.81%)</td><td class="nc-td">105.92 (+0.39%)</td><td class="nc-td">96,200원 (-2.93%)</td><td class="nc-td">94,200원 (-0.32%)</td><td class="nc-td">36,600원 (-0.27%)</td></tr>
+<tr><td class="nc-td">12/15</td><td class="nc-td">76.08달러 (-1.86%)</td><td class="nc-td">83.17달러 (-1.90%)</td><td class="nc-td">3.85달러 (-2.21%)</td><td class="nc-td">105.72 (-0.19%)</td><td class="nc-td">97,100원 (+0.94%)</td><td class="nc-td">92,500원 (-1.80%)</td><td class="nc-td">36,400원 (-0.55%)</td></tr>
+<tr><td class="nc-td">12/16</td><td class="nc-td">78.34달러 (+2.97%)</td><td class="nc-td">86.18달러 (+3.62%)</td><td class="nc-td">3.90달러 (+1.17%)</td><td class="nc-td">106.62 (+0.85%)</td><td class="nc-td">90,100원 (-7.21%)</td><td class="nc-td">90,900원 (-1.73%)</td><td class="nc-td">35,800원 (-1.65%)</td></tr>
+<tr><td class="nc-td">12/17</td><td class="nc-td">81.51달러 (+4.05%)</td><td class="nc-td">89.66달러 (+4.04%)</td><td class="nc-td">3.61달러 (-7.44%)</td><td class="nc-td">106.05 (-0.53%)</td><td class="nc-td">91,400원 (+1.44%)</td><td class="nc-td">91,600원 (+0.77%)</td><td class="nc-td">36,250원 (+1.26%)</td></tr>
+<tr><td class="nc-td">12/18</td><td class="nc-td">81.25달러 (-0.32%)</td><td class="nc-td">90.02달러 (+0.40%)</td><td class="nc-td">3.57달러 (-1.00%)</td><td class="nc-td">106.29 (+0.23%)</td><td class="nc-td">93,200원 (+1.97%)</td><td class="nc-td">92,000원 (+0.44%)</td><td class="nc-td">35,050원 (-3.31%)</td></tr>
+<tr><td class="nc-td">12/21</td><td class="nc-td">81.94달러 (+0.85%)</td><td class="nc-td">90.61달러 (+0.66%)</td><td class="nc-td">3.50달러 (-2.02%)</td><td class="nc-td">106.16 (-0.12%)</td><td class="nc-td">94,500원 (+1.39%)</td><td class="nc-td">93,400원 (+1.52%)</td><td class="nc-td">36,150원 (+3.14%)</td></tr>
+<tr><td class="nc-td">12/22</td><td class="nc-td">84.34달러 (+2.93%)</td><td class="nc-td">93.90달러 (+3.63%)</td><td class="nc-td">3.58달러 (+2.29%)</td><td class="nc-td">106.11 (-0.05%)</td><td class="nc-td">93,500원 (-1.06%)</td><td class="nc-td">92,400원 (-1.07%)</td><td class="nc-td">36,900원 (+2.07%)</td></tr>
+<tr><td class="nc-td">12/23</td><td class="nc-td">81.29달러 (-3.62%)</td><td class="nc-td">90.65달러 (-3.46%)</td><td class="nc-td">3.54달러 (-1.01%)</td><td class="nc-td">106.37 (+0.25%)</td><td class="nc-td">96,600원 (+3.32%)</td><td class="nc-td">93,700원 (+1.41%)</td><td class="nc-td">37,500원 (+1.63%)</td></tr>
+<tr><td class="nc-td">12/24</td><td class="nc-td">80.93달러 (-0.44%)</td><td class="nc-td">90.80달러 (+0.17%)</td><td class="nc-td">3.44달러 (-2.79%)</td><td class="nc-td">106.06 (-0.29%)</td><td class="nc-td">95,300원 (-1.35%)</td><td class="nc-td">92,300원 (-1.49%)</td><td class="nc-td">37,600원 (+0.27%)</td></tr>
+<tr><td class="nc-td">12/28</td><td class="nc-td">79.89달러 (-1.29%)</td><td class="nc-td">90.15달러 (-0.72%)</td><td class="nc-td">2.99달러 (-13.27%)</td><td class="nc-td">106.40 (+0.32%)</td><td class="nc-td">96,300원 (+1.05%)</td><td class="nc-td">91,900원 (-0.43%)</td><td class="nc-td">37,150원 (-1.20%)</td></tr>
+<tr><td class="nc-td">12/29</td><td class="nc-td">78.93달러 (-1.20%)</td><td class="nc-td">89.37달러 (-0.87%)</td><td class="nc-td">3.08달러 (+3.11%)</td><td class="nc-td">106.81 (+0.39%)</td><td class="nc-td">98,400원 (+2.18%)</td><td class="nc-td">97,000원 (+5.55%)</td><td class="nc-td">36,700원 (-1.21%)</td></tr>
+<tr><td class="nc-td nc-last">12/30</td><td class="nc-td nc-last">78.93달러 (-1.20%)</td><td class="nc-td nc-last">89.37달러 (-0.87%)</td><td class="nc-td nc-last">3.08달러 (+3.11%)</td><td class="nc-td nc-last">106.81 (+0.39%)</td><td class="nc-td nc-last">99,500원 (+1.12%)</td><td class="nc-td nc-last">99,700원 (+2.78%)</td><td class="nc-td nc-last">36,000원 (-1.91%)</td></tr>
+</tbody></table></div>
+<p style="margin:16px 0 6px;font-weight:700;color:#0f172a;font-size:14px;">표 B. 국내 5종 상세 지표 (2026-12-30 정규장 확정 종가)</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">항목</th><th class="nc-th">S-Oil (010950)</th><th class="nc-th">SK이노베이션 (096770)</th><th class="nc-th">한국가스공사 (036460)</th><th class="nc-th">두산에너빌리티 (034020)</th><th class="nc-th">흥구석유 (024060)</th></tr></thead>
+<tbody>
+<tr><td class="nc-td">12/30 종가</td><td class="nc-td">99,500원</td><td class="nc-td">99,700원</td><td class="nc-td">36,000원</td><td class="nc-td">55,800원</td><td class="nc-td">10,180원</td></tr>
+<tr><td class="nc-td">시가 / 고가 / 저가</td><td class="nc-td">98,400 / 100,400 / 98,100원</td><td class="nc-td">96,600 / 100,000 / 96,400원</td><td class="nc-td">36,400 / 36,900 / 35,850원</td><td class="nc-td">55,300 / 56,100 / 54,800원</td><td class="nc-td">9,960 / 10,250 / 9,930원</td></tr>
+<tr><td class="nc-td">52주 고가 / 저가</td><td class="nc-td">177,100원(3/4) / 79,500원(1/2)</td><td class="nc-td">165,400원(10/12) / 87,700원(6/26)</td><td class="nc-td">45,700원(2/20) / 31,150원(6/26)</td><td class="nc-td">139,200원(5/7) / 38,400원(11/23)</td><td class="nc-td">36,200원(3/5) / 8,920원(7/6)</td></tr>
+<tr><td class="nc-td">고점 대비 / 저점 대비</td><td class="nc-td">-43.8% / +25.2%</td><td class="nc-td">-39.7% / +13.7%</td><td class="nc-td">-21.2% / +15.6%</td><td class="nc-td">-59.9% / +45.3%</td><td class="nc-td">-71.9% / +14.1%</td></tr>
+<tr><td class="nc-td">20일선 / 이격</td><td class="nc-td">97,630원 / +1.92%</td><td class="nc-td">95,075원 / +4.86%</td><td class="nc-td">36,328원 / -0.90%</td><td class="nc-td">51,160원 / +9.07%</td><td class="nc-td">9,731원 / +4.62%</td></tr>
+<tr><td class="nc-td">60일선 / 이격</td><td class="nc-td">114,867원 / -13.38%</td><td class="nc-td">114,753원 / -13.12%</td><td class="nc-td">36,593원 / -1.62%</td><td class="nc-td">53,486원 / +4.33%</td><td class="nc-td">10,434원 / -2.43%</td></tr>
+<tr><td class="nc-td">120일선 / 이격</td><td class="nc-td">129,528원 / -23.18%</td><td class="nc-td">120,550원 / -17.30%</td><td class="nc-td">35,898원 / +0.28%</td><td class="nc-td">65,820원 / -15.22%</td><td class="nc-td">11,014원 / -7.57%</td></tr>
+<tr><td class="nc-td">12/30 거래량 / 거래대금</td><td class="nc-td">150,517주 / 약 149.6억 원</td><td class="nc-td">312,233주 / 약 309.2억 원</td><td class="nc-td">117,528주 / 약 42.5억 원</td><td class="nc-td">1,367,458주 / 약 759.4억 원</td><td class="nc-td">406,754주 / 약 41.3억 원</td></tr>
+<tr><td class="nc-td">시가총액</td><td class="nc-td">11조 2,020억 원</td><td class="nc-td">16조 8,546억 원</td><td class="nc-td">3조 3,233억 원</td><td class="nc-td">35조 7,433억 원</td><td class="nc-td">1,527억 원</td></tr>
+<tr><td class="nc-td">밸류에이션</td><td class="nc-td">PER 3.99배 · 추정 3.29배 · PBR 1.01배 · 배당 1.15%</td><td class="nc-td">PER 11.11배 · 추정 3.80배 · PBR 0.66배</td><td class="nc-td">PER 4.46배 · 추정 2.28배 · PBR 0.27배 · 배당 3.14%</td><td class="nc-td">PER 165.19배 · PBR 4.81배</td><td class="nc-td">PER 307.58배 · PBR 1.84배</td></tr>
+<tr><td class="nc-td nc-last">외국인 지분율</td><td class="nc-td nc-last">81.02%</td><td class="nc-td nc-last">16.68%</td><td class="nc-td nc-last">14.86%</td><td class="nc-td nc-last">21.53%</td><td class="nc-td nc-last">5.42%</td></tr>
+</tbody></table></div>
+<p style="margin:16px 0 6px;font-weight:700;color:#0f172a;font-size:14px;">표 C. 최근 15거래일 투자자별 순매수 요약 (다음금융, 12/29 마감까지 확정)</p>
+<div class="nc-sc2">
+<table class="nc-ts">
+<thead><tr><th class="nc-th nc-nw">종목</th><th class="nc-th">15거래일 합계 (외국인 / 기관)</th><th class="nc-th">5거래일 (외국인 / 기관)</th><th class="nc-th">12/29 당일 · 연속일수</th></tr></thead>
+<tbody>
+<tr><td class="nc-td">S-Oil (010950)</td><td class="nc-td">-372,390주 / +281,190주</td><td class="nc-td">+614주 / +29,445주</td><td class="nc-td">외국인 +1,891주 (12/29, 1일 연속 순매수) · 기관 +17,872주 (12/29, 2일 연속 순매수)</td></tr>
+<tr><td class="nc-td">SK이노베이션 (096770)</td><td class="nc-td">-280,330주 / -442,936주</td><td class="nc-td">+75,318주 / -14,177주</td><td class="nc-td">외국인 +86,704주 (12/29, 2일 연속 순매수) · 기관 +91,170주 (12/29, 1일 연속 순매수)</td></tr>
+<tr><td class="nc-td">한국가스공사 (036460)</td><td class="nc-td">+598,596주 / +443,072주</td><td class="nc-td">+477,109주 / +357,824주</td><td class="nc-td">외국인 -12,046주 (12/29, 1일 연속 순매도) · 기관 +2,273주 (12/29, 4일 연속 순매수)</td></tr>
+<tr><td class="nc-td">두산에너빌리티 (034020)</td><td class="nc-td">-641,694주 / +2,100,430주</td><td class="nc-td">+257,807주 / +1,400,998주</td><td class="nc-td">외국인 +174,068주 (12/29, 2일 연속 순매수) · 기관 +252,991주 (12/29, 11일 연속 순매수)</td></tr>
+<tr><td class="nc-td nc-last">흥구석유 (024060)</td><td class="nc-td nc-last">-202,094주 / +3,295주</td><td class="nc-td nc-last">-216,388주 / +1,170주</td><td class="nc-td nc-last">외국인 -104,231주 (12/29, 3일 연속 순매도) · 기관 +8주 (12/29, 15일 연속 순매수)</td></tr>
+</tbody></table></div>
+<p style="font-size:12.5px;color:#6b7280;margin:8px 0 0;line-height:1.7;">이동평균은 종가 기준 단순이동평균(20·60·120거래일). 이격은 종가÷이동평균-1. 52주 고점·저점은 장중 고가·저가 기준(2025-12-30~2026-12-30). 거래대금은 이투데이 시세(장종료 12/30). 외국인 순매수량은 장외거래를 포함한 매매수량. 표 A의 12/30 행에 있는 원유·가스·달러 인덱스는 12/29(뉴욕) 종가(마지막 확정치)다. S-Oil의 15거래일 기관 합계는 12/15 하루(+771,682주)가 대부분이고, 흥구석유 12/30 거래량은 이투데이 기준으로 표기했다.</p>
+</details>
+<p style="margin:26px 0 8px;font-weight:700;color:#0f172a;">관련 글</p>
+<ul style="margin:0 0 20px;padding-left:20px;font-size:14.5px;line-height:1.8;">
+<li><a href="https://aurora-stock-quant.blogspot.com/2026/12/2-60.html" style="color:#1f4e79;">자원 시리즈 1편: 원전 2종목 한전기술·두산에너빌리티 — 고점 대비 -60%, 차트·수급</a></li>
+<li><a href="https://aurora-stock-quant.blogspot.com/2026/12/2-ls.html" style="color:#1f4e79;">자원 시리즈 2편: 희토류 2종목 LS에코에너지·유니온머티리얼 — 실적과 상한가의 차이</a></li>
+<li><a href="https://aurora-stock-quant.blogspot.com/2026/12/3-35-65-4-2027.html" style="color:#1f4e79;">자원 시리즈 3편: 금·은 3편 — 금 -35%·은 -65%, 4가지 톱니바퀴·2027 전망</a></li>
+<li><a href="https://aurora-stock-quant.blogspot.com/2026/12/4-21-61-2027.html" style="color:#1f4e79;">자원 시리즈 4편: 구리 4편 — 구리 -21%·구리주 -61%, 연관 자원·2027 전망</a></li>
+<li><a href="https://aurora-stock-quant.blogspot.com/2026/12/571.html" style="color:#1f4e79;">한화에어로스페이스 +5.71%, 변동성·거래량 점검</a></li>
+<li><a href="https://aurora-stock-quant.blogspot.com/2026/12/4-qkdpqc.html" style="color:#1f4e79;">양자컴퓨터·양자암호 관련주 4종목 — QKD·PQC 실매출 비교</a></li>
+</ul>
+<p style="margin:0 0 20px;font-size:13px;color:#6b7280;line-height:1.7;">블로그 안내: <a href="/p/about-us" style="color:#1f4e79;">About Us</a> · <a href="/p/privacy-policy" style="color:#1f4e79;">개인정보처리방침</a> · <a href="/p/contact-us" style="color:#1f4e79;">연락처</a> · <a href="/p/disclaimer" style="color:#1f4e79;">투자 면책</a> · <a href="/p/terms-of-service" style="color:#1f4e79;">이용약관</a></p>
+<div style="border-top:1px solid #e2e8f0;padding-top:14px;margin-top:10px;">
+<p style="font-weight:700;color:#0f172a;margin:0 0 8px;">출처</p>
+<ul style="margin:0 0 18px;padding-left:20px;font-size:13.5px;line-height:1.75;color:#475569;">
+<li>Yahoo Finance 일봉 (2026-12-29 뉴욕 종가, 국내는 KRX 정규장 종가) — <a href="https://finance.yahoo.com/quote/CL=F/">WTI CL=F</a>, <a href="https://finance.yahoo.com/quote/BZ=F/">브렌트유 BZ=F</a>, <a href="https://finance.yahoo.com/quote/NG=F/">헨리허브 NG=F</a>, <a href="https://finance.yahoo.com/quote/DX-Y.NYB/">달러 인덱스 DX-Y.NYB</a>, <a href="https://finance.yahoo.com/quote/KRW=X/">원/달러 KRW=X</a></li>
+<li>Yahoo Finance 일봉 (국내 5종, KRX 정규장 종가) — <a href="https://finance.yahoo.com/quote/010950.KS/">S-Oil 010950.KS</a>, <a href="https://finance.yahoo.com/quote/096770.KS/">SK이노베이션 096770.KS</a>, <a href="https://finance.yahoo.com/quote/036460.KS/">한국가스공사 036460.KS</a>, <a href="https://finance.yahoo.com/quote/034020.KS/">두산에너빌리티 034020.KS</a></li>
+<li>Yahoo Finance Chart API 일봉 (흥구석유 024060.KQ) — <a href="https://query1.finance.yahoo.com/v8/finance/chart/024060.KQ?range=1y&interval=1d">차트 API</a></li>
+<li>이투데이 시세 — 장종료 2026-12-30 정규장 종가·거래대금·시가총액 — <a href="https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=010950">S-Oil</a>, <a href="https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=096770">SK이노베이션</a>, <a href="https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=036460">한국가스공사</a>, <a href="https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=034020">두산에너빌리티</a>, <a href="https://www.etoday.co.kr/market/mkt_stkinfo?varIssCd=024060">흥구석유</a></li>
+<li>다음금융 투자자별 매매동향 (2026-12-30 19:35~19:37 KST 조회, 12/29 마감까지 확정) — <a href="https://m.finance.daum.net/domestic/stocks/010950/flow">S-Oil</a>, <a href="https://m.finance.daum.net/domestic/stocks/096770/flow">SK이노베이션</a>, <a href="https://m.finance.daum.net/domestic/stocks/036460/flow">한국가스공사</a>, <a href="https://m.finance.daum.net/domestic/stocks/034020/flow">두산에너빌리티</a>, <a href="https://m.finance.daum.net/domestic/stocks/024060/flow">흥구석유</a></li>
+<li>네이버 증권 종목 시세·밸류에이션·52주 고저 (2026-12-30) — <a href="https://finance.naver.com/item/main.naver?code=010950">S-Oil</a>, <a href="https://finance.naver.com/item/main.naver?code=096770">SK이노베이션</a>, <a href="https://finance.naver.com/item/main.naver?code=036460">한국가스공사</a>, <a href="https://finance.naver.com/item/main.naver?code=034020">두산에너빌리티</a>, <a href="https://finance.naver.com/item/main.naver?code=024060">흥구석유</a></li>
+<li>연합인포맥스 POLL 2026-12-28 — 호르무즈 위험에 내년 1Q 유가 80달러↑ (WTI 14개 기관 1Q 82.50 → 4Q 74.73, 브렌트 1Q 88.33, 천연가스 3개 기관 1Q 3.18 → 2Q 2.70 → 4Q 3.83, 대신증권 120달러) — <a href="https://kbthink.com/news-list/view.html?newsId=20261228080342291">기사</a></li>
+<li>EIA Short-Term Energy Outlook 2026-12-08 — Brent $85 in 2027 (STEO 본문·보도자료) — <a href="https://www.eia.gov/outlooks/steo/">STEO</a>, <a href="https://www.eia.gov/pressroom/releases/press595.php">보도자료</a>, <a href="https://www.eia.gov/outlooks/steo/tables/pdf/2tab.pdf">에너지 가격표</a></li>
+<li>PetroEyes 2026-12-09 — EIA December 2026 Outlook (브렌트 4Q27 76.94, WTI 2027 78.85, 헨리허브 2.91) — <a href="https://petroeyes.com/deep-dives/eia-december-2026-short-term-energy-outlook/">기사</a></li>
+<li>KB의 생각 2026-12-21 — 2027년 글로벌 원자재 전망 (EIA 공급 과잉 250만 배럴, 골드만삭스·JP모건·ING·맥쿼리·모건스탠리·바클레이즈 전망) — <a href="https://kbthink.com/news-list/view.html?newsId=20261221100008144">기사</a></li>
+<li>The Company Chronicle 2026-12-23 — 골드만삭스 브렌트 78달러, JP모건 60달러 후반, 모건스탠리 1Q 95달러 — <a href="https://thecompanychronicle.com/story/oil-2027-forecasts-goldman-jpmorgan-morgan-stanley-eia-december-23-2026">기사</a></li>
+<li>파이낸셜뉴스 2026-12-24 — 월가 투자은행 내년 브렌트유 70달러 중후반 (FT 12/23 보도, 모건스탠리 4Q 75달러, 바클레이즈·ING 88·77달러) — <a href="https://www.fnnews.com/news/202612240218580819">기사</a></li>
+<li>연합인포맥스 2026-11-23 — 골드만삭스: 내년 원유 공급 과잉, 브렌트 평균 88달러·연말 78달러 — <a href="https://news.einfomax.co.kr/news/articleView.html?idxno=4446085">기사</a></li>
+<li>Seoul Economic Daily 2026-12-25 — Wall Street sees oil falling to $75~$88 as Hormuz reopens — <a href="https://en.sedaily.com/world/2026/12/25/wall-street-sees-oil-falling-to-75-88-as-hormuz-reopens-in">기사</a></li>
+<li>Oil Bulletin 2026-12-28 — Oil Price Forecast 2027 (기관별 평균, IEA 2027 공급 106.9 vs 수요 104.4 mb/d, 씨티 66달러) — <a href="https://www.oilbulletin.io/insights/oil-price-forecast">기사</a></li>
+<li>TipRanks 2026-12-17 — WSJ 설문 (1Q27 브렌트 88.13, WTI 80.29, 2027 평균 80.75·74) — <a href="https://www.tipranks.com/news/the-fly-commod/bank-forecasters-inch-up-near-term-crude-estimates">기사</a></li>
+<li>로이터·야후 2026-12-30 — 유가 1%대 하락, API 원유 재고 850만 배럴 증가(후티 공격 무시) — <a href="https://finance.yahoo.com/markets/commodities/articles/oil-falls-more-1-us-044059177.html">기사</a></li>
+<li>인베스팅닷컴 2026-12-30 — 미국 원유 재고 급증 전망에 국제유가 하락 (브렌트 88.15달러, WTI 78.01달러, 호르무즈 유조선 피격, 연간 약 50%·40% 상승) — <a href="https://kr.investing.com/news/commodities-news/article-2220654">기사</a></li>
+<li>The National 2026-12-30 — Oil prices drop more than 1% as US inventories increase (호르무즈 통항량 1,170만 b/d, 전쟁 전의 69%) — <a href="https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/">기사</a></li>
+<li>Invezz 2026-12-30 — Brent and WTI fall after large US crude stock build (자잔 정유소 피격, 브렌트 2월물 전일 종가 89.37) — <a href="https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/">기사</a></li>
+<li>Bloomberg·Energy Connects 2026-12-30 — Oil Retreats as Stockpile Surge Helps Counter Mideast Tensions (Rystad 2027 큰 공급 과잉) — <a href="https://www.energyconnects.com/news/oil/2026/december/oil-retreats-as-stockpile-surge-helps-counter-mideast-tensions/">기사</a></li>
+<li>신영증권 2026-12-03 — 2027년 에너지/화학 전망: 회복의 시차 (복합정제마진 19달러, 10년 평균 9.3달러, 2분기 정기보수 340만 b/d) — <a href="https://openreport.kr/openReportDisk/issue/2026/12/03/7ced0860d5f69082d8c4f5ffad6e729e5f63ece5.pdf">리포트</a></li>
+<li>헤럴드경제 2026-12-12 — 내년 정제마진 강세 전망에도 정유업계 웃지 못할 호황 (신영증권 19달러, 최고가격제) — <a href="https://biz.heraldcorp.com/article/10966874">기사</a></li>
+<li>주식100억노트 2026-12-03 — 신영증권 2027 정유·화학 전망 (UAE 탈퇴, 사우디 아시아향 OSP 마이너스 5달러) — <a href="https://stock100note.com/p/energy_chem_20261203/">기사</a></li>
+<li>이투데이 2026-12-30 — 가격 풀리는데 업황 내리막… 정유업계 수익성 촉각 (싱가포르 복합정제마진 1.66달러, 손실보전 2조 752억 원, 2027년 컨센서스) — <a href="https://www.etoday.co.kr/news/view/2666848">기사</a></li>
+<li>뉴시스 2026-12-30 — 에쓰오일, 샤힌 투자기간 내년 9월로 연장 (상업가동 2027년 3분기) — <a href="https://www.newsis.com/view/NISX20261230_0003930023">기사</a></li>
+<li>메가경제 2026-12-30 — S-OIL 샤힌 프로젝트 상업가동 가시권, 내년 3분기 목표 — <a href="https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597763826837">기사</a></li>
+<li>S-OIL 2026-11-25 — 창립 50주년 및 샤힌 프로젝트 준공 기념행사 (투자 9조 2,580억 원, 석유화학 비중 12%→25%) — <a href="https://www.s-oil.com/m/relation/NewsView.aspx?BoardDataIndex=15646">보도자료</a></li>
+<li>한국경제 2026-12-29 — 원유로 화학제품 직접 생산… 9조 베팅한 에쓰오일 승부수 — <a href="https://www.hankyung.com/article/202612298905i">기사</a></li>
+<li>연합뉴스 2026-11-30 — OPEC+, 원유 생산량·생산능력 결정 내년 3월 이후로 연기 (내년 1분기 쿼터 동결) — <a href="https://www.yna.co.kr/view/AKR20261130013400009">기사</a></li>
+<li>Oil & Gas Journal 2026-11-30 — OPEC+ defers 2027 output decision (UAE 5/1 탈퇴, 이라크 생산능력 4.9 mb/d 이견) — <a href="https://www.ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes">기사</a></li>
+<li>Rigzone 2026-12-29 — JPM launches USA natural gas coverage (2027년 3.19달러, 4분기 3.80달러, 2028년 4.03달러) — <a href="https://www.rigzone.com/news/jpm_launches_usa_natural_gas_coverage-29-dec-2026-185423-article/">기사</a></li>
+<li>FXEmpire 2026-12-26 — Natural Gas Price Forecast 2027 (EIA 2.91달러, 생산 118.68 Bcf/d, LNG 19.2 Bcf/d, 3개 프로젝트) — <a href="https://www.fxempire.com/forecasts/article/natural-gas-price-forecast-2027-storage-surplus-keeps-sellers-in-control-1655224">기사</a></li>
+<li>FXEmpire 2026-12-28 — Henry Hub Drops 8% as Warm January Forecast Hits Gas Outlook — <a href="https://www.fxempire.com/forecasts/article/henry-hub-drops-8-as-warm-january-forecast-hits-gas-outlook-1655729">기사</a></li>
+<li>Energy Intelligence 2026-12-28 — Nymex Plunges 13%, Settles Below $3/MMBtu (1월물 2.99달러, 13.3% 하락) — <a href="https://www.energyintel.com/000001a2-bd26-d558-a7f2-fd6629630000">기사</a></li>
+<li>Rigzone 2026-12-28 — Analysts explain USA natural gas price drop (저장 3,655 Bcf, 5년 평균 +227 Bcf) — <a href="https://www.rigzone.com/news/analysts_explain_usa_natural_gas_price_drop-28-dec-2026-185410-article/">기사</a></li>
+<li>NH투자증권 2026-12-07 — 겨울철에만 주목되는 미 천연가스(HH) 시장 (2027년 2.5~5.0달러, 중립, 2027년 1~2월 북극 소용돌이 약화 가능성) — <a href="http://www.bondweb.co.kr/_research/downloadPage.asp?gn=1&number=929442">리포트</a></li>
+<li>에너지데일리 2026-11-16 — EIA, 미국 겨울 가스값 전망 16% 낮춰 (LNG 수출 2025년 150억 ft³ → 2027년 190억 ft³) — <a href="https://www.energydaily.co.kr/news/articleView.html?idxno=205138">기사</a></li>
+<li>전기신문 2026-12-23 — 두산에너빌, 용인복합 가스터빈 6기 싹쓸이 하나 (국내 누적 15기, 점유율 92.5%) — <a href="https://www.electimes.com/news/articleView.html?idxno=376502">기사</a></li>
+<li>이투데이 2026-12-28 — 가스터빈 2031년 물량까지 예약… 두산에너빌리티, 원전 수주 공백 메운다 (3Q 누적 수주 9조 9,990억 원, xAI 380MW 7기) — <a href="https://www.etoday.co.kr/news/view/2662782">기사</a></li>
+<li>뉴데일리 2026-12-23 — 두산에너빌, 2028년 가스터빈 연 12기 목표 삭제 (IEA 부품 병목, 블룸버그NEF 공급 과잉 가능성) — <a href="https://biz.newdaily.co.kr/site/data/html/2026/12/23/2026122350165.html">기사</a></li>
+<li>한국무역보험공사 2026-12-24 — 두산에너빌리티 창원 가스터빈 공장 AI 팩토리 전환 지원 (미국 빅테크 380MW 가스터빈 12기 수주) — <a href="https://www.ksure.or.kr/rh-kr/bbs/i-414/detail.do?ntt_sn=38450">보도자료</a></li>
+<li>연합뉴스 2026-11-12 — 한국가스공사 3분기 영업이익 5,878억 원 (51.1% 증가, 미수금 14조 6,451억 원) — <a href="https://www.yna.co.kr/view/AKR20261112107651527">기사</a></li>
+<li>뉴스핌 2026-11-27 — 한국가스공사, LNG 가격 상승에 해외사업 이익 증가 (도입단가 781.4달러, 2027년 영업이익 2조 4,810억 원) — <a href="https://newspim.com/news/view/20261127000086">기사</a></li>
+<li>LS증권 2026-11-13 — 한국가스공사 3Q26 Review (캐나다 LNG, 2027년 영업이익 2,487십억 원) — <a href="https://file.alphasquare.co.kr/media/pdfs/company-report/%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC_3Q26%20Review_261113.pdf">리포트</a></li>
+<li>토요경제 2026-11-03 — S-OIL 3분기 영업이익 1조 4,067억 원 (정유 6,904억·윤활 7,427억·석화 -264억) — <a href="https://www.sateconomy.co.kr/news/view/1065576253907495">기사</a></li>
+<li>투데이에너지 2026-11-12 — 3분기 실적, 정유사 견고·석유화학 부진 (SK이노베이션 영업이익 3조 7,043억 원, SK에너지 1조 2,058억·SK엔무브 1조 906억) — <a href="http://www.todayenergy.kr/news/articleView.html?idxno=305439">기사</a></li>
+<li>유진투자증권 2026-11-03 — S-Oil 3Q26 Review (정유 6,904억·석화 -264억·윤활 7,427억, 2027E 영업이익 3조 939억 원 추정) — <a href="https://stock.pstatic.net/stock-research/company/63/20261103_company_759679000.pdf">리포트</a></li>
+<li>글로벌이코노믹 2026-12-29 — 2026 연말결산: 원유 조달난 딛고 호실적 거둔 K정유 (정유 4사 3분기 누적 영업이익 15조 7,335억 원, 최고가격제 손실보전 2조 752억 원) — <a href="https://www.g-enews.com/article/Economy/2026/12/20261229142652100724debea800_1">기사</a></li>
+<li>뉴시스 2026-12-30 — 2026년 증시 폐장일, 코스피는 하락 마감 (5,177.80, -1.16%, 코스닥 779.11 +2.27%) — <a href="https://www.newsis.com/view/NISI20261230_0002337088">기사</a></li>
+<li>연합뉴스 2026-12-30 — 올해 코스피 5,177.80으로 정규장 마감 (지난해 말 대비 22.9% 상승) — <a href="https://www.yna.co.kr/view/PYH20261230168700013">기사</a></li>
+<li>파이낸셜뉴스 2026-12-30 — 코스피 5177.8로 올해 마감 (12/31 휴장, 내년 1월 4일 거래 재개) — <a href="https://www.fnnews.com/news/202612301815459274">기사</a></li>
+<li>머니투데이 2026-12-29 — 여의도 투자본부 2부 (흥구석유, 지정학 긴장에 따른 유가 상승 변수) — <a href="https://www.mt.co.kr/stock/2026/12/29/2026122823417084367">기사</a></li>
+<li>뉴스핌 2026-12-28 — 12월 28일 애프터마켓 상승 종목 (미국 쿠바 공습에 에너지·LPG·주유소 관련주 강세, 흥구석유) — <a href="https://newspim.com/news/view/20261228001094">기사</a></li>
+<li>앤트위키 — 정유·석유가스 테마 (구성 종목, 흥구석유·중앙에너비스·극동유화 등 소형주 성격) — <a href="https://www.ant.wiki/themes/resource-materials/%EC%A0%95%EC%9C%A0-%EC%84%9D%EC%9C%A0%EA%B0%80%EC%8A%A4">페이지</a></li>
+<li>Hydrocarbon Processing 2026-12-07 — 아시아 정유사 마진 (싱가포르 정제마진 12/4 2.54달러, 4/3 60.32달러, 운임 29.08달러) — <a href="https://hydrocarbonprocessing.com/news/2026/12/asias-refiners-battle-for-profits-as-high-fuel-prices-cant-offset-costs/">기사</a></li>
+</ul>
+</div>
+<p style="font-size:13px;color:#6b7280;line-height:1.7;margin:0 0 14px;">작성 방식: 공개 시세·거래소·기관 전망 보도를 바탕으로 AI가 정리하고 수치를 교차 확인했습니다. 기준 시각은 2026-12-30 19시 40분(KST)입니다.</p>
+<div style="background:#f1f5f9;border:1px solid #cbd5e1;border-radius:10px;padding:16px 20px;margin:18px 0 6px;">
+<p style="margin:0;font-size:13.5px;color:#475569;line-height:1.75;">본 글은 정보 제공 목적으로 자동 수집 데이터와 AI 초안을 바탕으로 작성되었으며, 특정 종목의 매수·매도 추천이나 투자 자문이 아닙니다. 투자 판단과 손익의 책임은 투자자 본인에게 있습니다.</p>
+</div>
+</div>
