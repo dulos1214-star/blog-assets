@@ -1,8 +1,5 @@
 <div class="aurora-blog-article" style="font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Noto Sans KR', sans-serif; font-size: 16px; line-height: 1.85; color: #334155; letter-spacing: -0.25px; max-width: 820px; margin: 0 auto; padding: 10px 0 40px 0; word-break: keep-all;">
 <!-- [Aurora AI Global Navigation Header] -->
-
-<!-- [Google AdSense 상단 반응형 광고 슬롯] -->
-
 <h2>[2026-09-03] 🌅 오로라 AI 모닝 퀀트 리서치 | 글로벌 매크로 심층 분석 &amp; 오늘장 핵심 주도주 전략</h2>
 <h2>💡 오늘의 3줄 핵심 퀀트 인사이트 (Executive Summary)</h2>
 <ol style="margin:10px 0 16px 0;padding-left:22px;line-height:1.8;"><li><strong>글로벌 매크로 환경</strong>: 미국 증시의 견조한 상승에도 불구하고, 국내 증시는 대형주(삼성전자·SK하이닉스)의 수급 이탈로 인한 극심한 디커플링 현상을 보이고 있습니다.</li><li><strong>외인·기관 스마트 머니 수급</strong>: 시장 전반의 하락세 속에서도 '반도체 후공정/HBM' 및 '신재생 에너지' 섹터로 단기 유동성이 집중되는 '선택적 강세' 흐름이 포착됩니다.</li><li><strong>포트폴리오 실전 대응 가이드</strong>: 지수 하락에 따른 공포 매도를 지양하고, 이동평균선 지지가 확인된 주도주 위주의 '분할 매수-기계적 손절' 전략을 통해 리스크를 관리하십시오.</li></ol>

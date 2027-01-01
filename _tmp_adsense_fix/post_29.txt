@@ -1,8 +1,5 @@
 <div class="aurora-blog-article" style="font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Noto Sans KR', sans-serif; font-size: 16px; line-height: 1.85; color: #334155; letter-spacing: -0.25px; max-width: 820px; margin: 0 auto; padding: 10px 0 40px 0; word-break: keep-all;">
 <!-- [Aurora AI Global Navigation Header] -->
-
-<!-- [Google AdSense 상단 반응형 광고 슬롯] -->
-
 <h2>[2026-09-04] 🌅 오로라 AI 모닝 퀀트 리서치 | 글로벌 매크로 심층 분석 &amp; 오늘장 핵심 주도주 전략</h2>
 <h2>💡 오늘의 3줄 핵심 퀀트 인사이트 (Executive Summary)</h2>
 <ol style="margin:10px 0 16px 0;padding-left:22px;line-height:1.8;"><li><strong>글로벌 매크로 환경</strong>: 미국 증시의 기술적 반등에도 불구하고, 국내 증시는 반도체 업황 둔화 우려와 수급 공백으로 인해 극심한 변동성 장세(Bear Market)를 지속하고 있습니다.</li><li><strong>외인·기관 스마트 머니 수급</strong>: 시장 전반의 매수세는 부재하나, 원자재 가격 상승에 따른 철강/비철금속 섹터와 HBM 후공정 핵심 종목으로 단기 유동성이 집중되는 '선별적 쏠림' 현상이 뚜렷합니다.</li><li><strong>포트폴리오 실전 대응 가이드</strong>: 과매수 구간의 추격 매수를 철저히 배제하고, 볼린저밴드 하단 지지가 확인된 종목 위주의 보수적 분할 접근 및 ATR(Average True Range) 기반의 기계적 손절을 준수하십시오.</li></ol>
