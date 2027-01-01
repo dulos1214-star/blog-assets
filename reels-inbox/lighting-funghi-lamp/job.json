@@ -1,0 +1,46 @@
+{
+  "theme": "lighting",
+  "slug": "lighting-funghi-lamp",
+  "region_tag": "",
+  "title": "밤 분위기 바꾸는 무선 버섯 무드등 — 펀기 휴대용 램프",
+  "text_mode": "clean",
+  "pacing": "fast",
+  "bgm_mode": "soft",
+  "hook_badge": "무드등 · 9만 원대",
+  "save_line": "USB-C 충전 · 3단계 색온도 · 터치 디밍",
+  "images": [
+    "funghi-01-living.jpg",
+    "funghi-02-bedside.jpg",
+    "funghi-03-product.jpg",
+    "funghi-04-glow.jpg",
+    "funghi-05-table.jpg",
+    "funghi-06-desk.jpg"
+  ],
+  "cuts": [
+    ["밤 분위기 바꾸는 버섯 무드등"],
+    ["2700K~6500K 3단계 색온도", "터치로 밝기까지 조절"],
+    ["USB-C 충전 · 1800mAh로 최대 12시간"],
+    ["저장해 두고 셀프 인테리어 때 꺼내 보세요"]
+  ],
+  "spec_card": [
+    {"label": "가격대", "value": "99,000원 (2027년 1월 공식몰 기준)"},
+    {"label": "색온도", "value": "2700K · 4000K · 6500K 3단계"},
+    {"label": "전원", "value": "USB-C 충전식 · 1800mAh 내장 (최저 밝기 최대 12시간)"},
+    {"label": "설치 방식", "value": "별도 시공 없음 · 무선 테이블 거치형"}
+  ],
+  "cta": [
+    "저장하고 셀프 인테리어 때 보기",
+    "스펙은 캡션에서 확인"
+  ],
+  "hashtags": [
+    "#조명인테리어",
+    "#무드등",
+    "#버섯무드등",
+    "#펀기램프",
+    "#셀프인테리어",
+    "#집꾸미기",
+    "#홈스타일링"
+  ],
+  "coupang_url": "",
+  "affiliate_url": ""
+}
