@@ -1,0 +1,248 @@
+<div class="aurora-blog-article" style="font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Noto Sans KR', sans-serif; font-size: 16px; line-height: 1.85; color: #334155; letter-spacing: -0.25px; max-width: 820px; margin: 0 auto; padding: 10px 0 40px 0; word-break: keep-all;">
+<!-- [Aurora AI Global Navigation Header] -->
+<div style="background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%); border: 1.5px solid #bae6fd; border-left: 6px solid #0284c7; padding: 24px 26px; border-radius: 14px; margin: 28px 0; box-shadow: 0 4px 16px rgba(2, 132, 199, 0.08);">
+<h3 style="margin: 0 0 18px 0; color: #0369a1; font-size: 18.5px; font-weight: 800; display: flex; align-items: center; gap: 8px;">💡 오늘의 3줄 핵심 퀀트 인사이트</h3>
+<div style="display: flex; align-items: flex-start; gap: 14px; margin-bottom: 14px; line-height: 1.8; font-size: 15.5px; color: #1e293b;">
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; background-color: #0284c7; color: #ffffff; font-weight: 800; font-size: 13.5px; border-radius: 50%; margin-top: 2px; box-shadow: 0 2px 6px rgba(2, 132, 199, 0.3);">1</span>
+<div style="flex: 1; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">글로벌 매크로 환경</strong>: 미국 증시의 기술주 혼조세와 국채 금리 상승 압력 속에서 국내 증시는 대형주 중심의 기술적 반등을 시도 중입니다. 특히 필라델피아 반도체 지수의 견조한 상승은 국내 반도체 밸류체인에 강력한 하방 지지력을 제공합니다.</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 14px; margin-bottom: 14px; line-height: 1.8; font-size: 15.5px; color: #1e293b;">
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; background-color: #0284c7; color: #ffffff; font-weight: 800; font-size: 13.5px; border-radius: 50%; margin-top: 2px; box-shadow: 0 2px 6px rgba(2, 132, 199, 0.3);">2</span>
+<div style="flex: 1; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">외인·기관 스마트 머니 수급</strong>: 구리 및 원유 가격 상승에 따른 전력 인프라, 변압기, 정유/에너지 섹터로의 수급 집중 현상이 뚜렷합니다. 금융/지주/밸류업 섹터는 안정적인 정배열 흐름을 보이며 시장 방어주 역할을 수행하고 있습니다.</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 14px; margin-bottom: 14px; line-height: 1.8; font-size: 15.5px; color: #1e293b;">
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; background-color: #0284c7; color: #ffffff; font-weight: 800; font-size: 13.5px; border-radius: 50%; margin-top: 2px; box-shadow: 0 2px 6px rgba(2, 132, 199, 0.3);">3</span>
+<div style="flex: 1; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">포트폴리오 실전 대응 가이드</strong>: 과매수 구간에 진입한 급등주 추격 매수보다는 이동평균선 지지가 확인된 우량주 중심의 눌림목 매매가 유효합니다. 1차 목표가 +5% 도달 시 기계적 분할 익절과 ATR 손절가 준수를 통한 리스크 관리를 최우선으로 합니다.</div>
+</div>
+</div><nav class="aurora-global-nav" style="background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); padding: 12px 18px; border-radius: 10px; margin: 0 0 22px 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; border: 1px solid #334155; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15); font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Noto Sans KR', sans-serif;">
+<div style="display: flex; align-items: center; gap: 8px;">
+<span style="color: #38bdf8; font-weight: 800; font-size: 14px; letter-spacing: -0.3px;">AURORA QUANT</span>
+<span style="color: #64748b; font-size: 11px;">|</span>
+<span style="color: #94a3b8; font-size: 12px; font-weight: 500;">공식 안내 &amp; 정책</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; font-size: 12.5px; font-weight: 600;">
+<a href="https://aurora-stock-quant.blogspot.com/" style="color: #f8fafc; text-decoration: none; padding: 4px 6px;">🏠 홈</a>
+<a href="https://aurora-stock-quant.blogspot.com/p/about-us.html" style="color: #cbd5e1; text-decoration: none; padding: 4px 6px;">소개(About)</a>
+<a href="https://aurora-stock-quant.blogspot.com/p/privacy-policy.html" style="color: #cbd5e1; text-decoration: none; padding: 4px 6px;">개인정보처리방침</a>
+<a href="https://aurora-stock-quant.blogspot.com/p/terms-of-service.html" style="color: #cbd5e1; text-decoration: none; padding: 4px 6px;">이용약관</a>
+<a href="https://aurora-stock-quant.blogspot.com/p/disclaimer.html" style="color: #cbd5e1; text-decoration: none; padding: 4px 6px;">투자유의사항</a>
+<a href="https://aurora-stock-quant.blogspot.com/p/contact-us.html" style="color: #cbd5e1; text-decoration: none; padding: 4px 6px;">문의안내</a>
+</div>
+</nav><hr/>
+<h2 style="font-size: 20px; font-weight: 800; color: #0f172a; border-left: 6px solid #0284c7; background: linear-gradient(90deg, rgba(2, 132, 199, 0.08) 0%, rgba(2, 132, 199, 0) 100%); padding: 12px 16px; margin: 38px 0 18px 0; border-radius: 0 10px 10px 0; letter-spacing: -0.4px; word-break: keep-all;">🌐 1. 글로벌 핵심 매크로 대시보드 &amp; 국내 증시 파급력 심층 진단</h2>
+<div style="overflow-x: auto; margin: 24px 0; border: 1.5px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.04); background-color: #ffffff;">
+<table style="width: 100%; border-collapse: collapse; table-layout: auto; font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans KR', 'Segoe UI', sans-serif; font-size: 13px; letter-spacing: -0.45px; word-break: keep-all;">
+<thead style="background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); color: #ffffff;">
+<tr>
+<th style="width: 24%; padding: 12px 10px; font-weight: 700; color: #ffffff; text-align: left; white-space: nowrap; font-size: 13.5px; border-bottom: 2px solid #334155;">주요 지표</th>
+<th style="width: 18%; padding: 12px 8px; font-weight: 700; color: #ffffff; text-align: right; white-space: nowrap; font-size: 13.5px; border-bottom: 2px solid #334155;">최신 수치</th>
+<th style="width: 16%; padding: 12px 8px; font-weight: 700; color: #fef08a; text-align: right; white-space: nowrap; font-size: 13.5px; border-bottom: 2px solid #334155;">전일 대비 등락률</th>
+<th style="width: 42%; padding: 12px 12px 12px 8px; font-weight: 700; color: #ffffff; text-align: left; white-space: nowrap; font-size: 13.5px; border-bottom: 2px solid #334155;">국내 증시 영향 및 시사점</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 11px 10px; border-bottom: 1px solid #f1f5f9; text-align: left; font-weight: 700; color: #0f172a; white-space: nowrap; font-size: 13.5px; vertical-align: middle;">S&amp;P500</td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; font-weight: 600; color: #0f172a; white-space: nowrap; font-size: 13.5px; font-variant-numeric: tabular-nums; vertical-align: middle;">7710.82</td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; white-space: nowrap; vertical-align: middle;"><span style="font-weight: 700; color: #2563eb; font-size: 13px;">-0.48% 🔻</span></td>
+<td style="padding: 11px 12px 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: left; color: #475569; font-size: 13px; line-height: 1.45; word-break: keep-all; vertical-align: middle;">중립 (기술적 조정)</td>
+</tr>
+<tr>
+<td style="padding: 11px 10px; border-bottom: 1px solid #f1f5f9; text-align: left; font-weight: 700; color: #0f172a; white-space: nowrap; font-size: 13.5px; vertical-align: middle;">Nasdaq</td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; font-weight: 600; color: #0f172a; white-space: nowrap; font-size: 13.5px; font-variant-numeric: tabular-nums; vertical-align: middle;">26467.35</td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; white-space: nowrap; vertical-align: middle;"><span style="font-weight: 700; color: #2563eb; font-size: 13px;">-0.44% 🔻</span></td>
+<td style="padding: 11px 12px 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: left; color: #475569; font-size: 13px; line-height: 1.45; word-break: keep-all; vertical-align: middle;">중립 (기술주 혼조)</td>
+</tr>
+<tr>
+<td style="padding: 11px 10px; border-bottom: 1px solid #f1f5f9; text-align: left; font-weight: 700; color: #0f172a; white-space: nowrap; font-size: 13.5px; vertical-align: middle;">SOX_Index</td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; font-weight: 600; color: #0f172a; white-space: nowrap; font-size: 13.5px; font-variant-numeric: tabular-nums; vertical-align: middle;">11687.68</td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; white-space: nowrap; vertical-align: middle;"><span style="font-weight: 700; color: #e11d48; font-size: 13px;">+2.96% 🔺</span></td>
+<td style="padding: 11px 12px 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: left; color: #475569; font-size: 13px; line-height: 1.45; word-break: keep-all; vertical-align: middle;">긍정 (반도체 강세)</td>
+</tr>
+<tr>
+<td style="padding: 11px 10px; border-bottom: 1px solid #f1f5f9; text-align: left; font-weight: 700; color: #0f172a; white-space: nowrap; font-size: 13.5px; vertical-align: middle;">USD/KRW</td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; font-weight: 600; color: #0f172a; white-space: nowrap; font-size: 13.5px; font-variant-numeric: tabular-nums; vertical-align: middle;">1346.54</td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; white-space: nowrap; vertical-align: middle;"><span style="font-weight: 700; color: #2563eb; font-size: 13px;">-0.87% 🔻</span></td>
+<td style="padding: 11px 12px 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: left; color: #475569; font-size: 13px; line-height: 1.45; word-break: keep-all; vertical-align: middle;">긍정 (환율 안정)</td>
+</tr>
+<tr>
+<td style="padding: 11px 10px; border-bottom: 1px solid #f1f5f9; text-align: left; font-weight: 700; color: #0f172a; white-space: nowrap; font-size: 13.5px; vertical-align: middle;">US10Y_Yield</td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; font-weight: 600; color: #0f172a; white-space: nowrap; font-size: 13.5px; font-variant-numeric: tabular-nums; vertical-align: middle;">4.778</td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; white-space: nowrap; vertical-align: middle;"><span style="font-weight: 700; color: #e11d48; font-size: 13px;">+0.34% 🔺</span></td>
+<td style="padding: 11px 12px 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: left; color: #475569; font-size: 13px; line-height: 1.45; word-break: keep-all; vertical-align: middle;">부정 (금리 상승 압력)</td>
+</tr>
+<tr>
+<td style="padding: 11px 10px; border-bottom: 1px solid #f1f5f9; text-align: left; font-weight: 700; color: #0f172a; white-space: nowrap; font-size: 13.5px; vertical-align: middle;">WTI_Crude</td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; font-weight: 600; color: #0f172a; white-space: nowrap; font-size: 13.5px; font-variant-numeric: tabular-nums; vertical-align: middle;">90.84</td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; white-space: nowrap; vertical-align: middle;"><span style="font-weight: 700; color: #2563eb; font-size: 13px;">-0.5% 🔻</span></td>
+<td style="padding: 11px 12px 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: left; color: #475569; font-size: 13px; line-height: 1.45; word-break: keep-all; vertical-align: middle;">중립 (에너지 섹터 변동성)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="background: #ffffff; border: 1.5px solid #e2e8f0; border-left: 6px solid #2563eb; padding: 22px 24px; border-radius: 12px; margin: 24px 0; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);">
+<h3 style="margin: 0 0 16px 0; color: #0f172a; font-size: 18px; font-weight: 800; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; display: flex; align-items: center; gap: 6px;">📌 글로벌 매크로 3대 핵심 인과관계 분석</h3>
+<div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; line-height: 1.75; font-size: 15px; color: #334155;">
+<span style="color: #0284c7; font-weight: 800; margin-top: 1px;">•</span>
+<div style="flex: 1; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">1) 반도체(SOX) 지수의 국내 전이</strong>: 필라델피아 반도체 지수의 +2.96% 급등은 마이크론(+4.24%)과 엔비디아(+1.62%)의 동반 상승에 기인합니다. 이는 국내 삼성전자와 SK하이닉스의 기술적 반등을 견인하는 핵심 동력으로 작용합니다.</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; line-height: 1.75; font-size: 15px; color: #334155;">
+<span style="color: #0284c7; font-weight: 800; margin-top: 1px;">•</span>
+<div style="flex: 1; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">2) 환율(USD/KRW)과 외국인 수급</strong>: 환율이 0.87% 하락하며 원화 강세 기조를 보이고 있습니다. 이는 외국인 투자자의 환차익 기대감을 높여 국내 대형주 중심의 패시브 자금 유입을 유도할 것으로 분석됩니다.</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; line-height: 1.75; font-size: 15px; color: #334155;">
+<span style="color: #0284c7; font-weight: 800; margin-top: 1px;">•</span>
+<div style="flex: 1; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">3) 원자재 가격과 섹터 로테이션</strong>: 구리(+1.49%) 가격 상승은 전력 인프라 및 철강 섹터의 실적 개선 기대감을 자극합니다. 이는 포스코인터내셔널, 현대제철 등 관련 종목의 수급 강화를 뒷받침합니다.</div>
+</div>
+</div>
+<hr/>
+<h2 style="font-size: 20px; font-weight: 800; color: #0f172a; border-left: 6px solid #0284c7; background: linear-gradient(90deg, rgba(2, 132, 199, 0.08) 0%, rgba(2, 132, 199, 0) 100%); padding: 12px 16px; margin: 38px 0 18px 0; border-radius: 0 10px 10px 0; letter-spacing: -0.4px; word-break: keep-all;">🎯 2. 오늘 장 AI 퀀트 엄선 핵심 주도주</h2>
+<div style="overflow-x: auto; margin: 24px 0; border: 1.5px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.04); background-color: #ffffff;">
+<table style="width: 100%; border-collapse: collapse; table-layout: auto; font-family: -apple-system, BlinkMacSystemFont, 'Noto Sans KR', 'Segoe UI', sans-serif; font-size: 13px; letter-spacing: -0.45px; word-break: keep-all;">
+<thead style="background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); color: #ffffff;">
+<tr>
+<th style="width: 20%; padding: 12px 10px; font-weight: 700; color: #ffffff; text-align: left; white-space: nowrap; font-size: 13.5px; border-bottom: 2px solid #334155;">종목명(코드)</th>
+<th style="width: 14%; padding: 12px 8px; font-weight: 700; color: #ffffff; text-align: right; white-space: nowrap; font-size: 13.5px; border-bottom: 2px solid #334155;">현재가</th>
+<th style="width: 12%; padding: 12px 8px; font-weight: 700; color: #fef08a; text-align: right; white-space: nowrap; font-size: 13.5px; border-bottom: 2px solid #334155;">전일 등락</th>
+<th style="width: 15%; padding: 12px 8px; font-weight: 700; color: #fda4af; text-align: right; white-space: nowrap; font-size: 13.5px; border-bottom: 2px solid #334155;">1차 목표가(+5%)</th>
+<th style="width: 14%; padding: 12px 8px; font-weight: 700; color: #93c5fd; text-align: right; white-space: nowrap; font-size: 13.5px; border-bottom: 2px solid #334155;">ATR 손절가</th>
+<th style="width: 25%; padding: 12px 12px 12px 8px; font-weight: 700; color: #ffffff; text-align: left; white-space: nowrap; font-size: 13.5px; border-bottom: 2px solid #334155;">핵심 상승 모멘텀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="padding: 11px 10px; border-bottom: 1px solid #f1f5f9; text-align: left; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 700; color: #0f172a; white-space: nowrap; font-size: 14px; letter-spacing: -0.4px;">포스코인터내셔널</span> <span style="color: #64748b; font-size: 12px; font-weight: 500; white-space: nowrap;">(047050)</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 600; color: #334155; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 13.5px;">55,500원</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 700; color: #e11d48; font-size: 13px;">+4.32%</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 700; color: #e11d48; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 13.5px;">58,275원</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 600; color: #2563eb; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 13.5px;">49,214원</span></td>
+<td style="padding: 11px 12px 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: left; color: #475569; font-size: 13px; line-height: 1.45; word-break: keep-all; vertical-align: middle;">철강/에너지 수급 집중</td>
+</tr>
+<tr>
+<td style="padding: 11px 10px; border-bottom: 1px solid #f1f5f9; text-align: left; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 700; color: #0f172a; white-space: nowrap; font-size: 14px; letter-spacing: -0.4px;">KB금융</span> <span style="color: #64748b; font-size: 12px; font-weight: 500; white-space: nowrap;">(105560)</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 600; color: #334155; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 13.5px;">177,900원</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 700; color: #e11d48; font-size: 13px;">+5.20%</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 700; color: #e11d48; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 13.5px;">186,795원</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 600; color: #2563eb; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 13.5px;">172,172원</span></td>
+<td style="padding: 11px 12px 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: left; color: #475569; font-size: 13px; line-height: 1.45; word-break: keep-all; vertical-align: middle;">밸류업/금융주 강세</td>
+</tr>
+<tr>
+<td style="padding: 11px 10px; border-bottom: 1px solid #f1f5f9; text-align: left; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 700; color: #0f172a; white-space: nowrap; font-size: 14px; letter-spacing: -0.4px;">현대제철</span> <span style="color: #64748b; font-size: 12px; font-weight: 500; white-space: nowrap;">(004020)</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 600; color: #334155; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 13.5px;">31,650원</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 700; color: #e11d48; font-size: 13px;">+5.85%</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 700; color: #e11d48; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 13.5px;">33,232원</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 600; color: #2563eb; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 13.5px;">29,818원</span></td>
+<td style="padding: 11px 12px 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: left; color: #475569; font-size: 13px; line-height: 1.45; word-break: keep-all; vertical-align: middle;">철강 섹터 모멘텀</td>
+</tr>
+<tr>
+<td style="padding: 11px 10px; border-bottom: 1px solid #f1f5f9; text-align: left; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 700; color: #0f172a; white-space: nowrap; font-size: 14px; letter-spacing: -0.4px;">삼성화재</span> <span style="color: #64748b; font-size: 12px; font-weight: 500; white-space: nowrap;">(00810)</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 600; color: #334155; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 13.5px;">702,000원</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 700; color: #e11d48; font-size: 13px;">+6.85%</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 700; color: #e11d48; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 13.5px;">737,100원</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 600; color: #2563eb; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 13.5px;">670,358원</span></td>
+<td style="padding: 11px 12px 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: left; color: #475569; font-size: 13px; line-height: 1.45; word-break: keep-all; vertical-align: middle;">금융/밸류업 수급</td>
+</tr>
+<tr>
+<td style="padding: 11px 10px; border-bottom: 1px solid #f1f5f9; text-align: left; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 700; color: #0f172a; white-space: nowrap; font-size: 14px; letter-spacing: -0.4px;">파인엠텍</span> <span style="color: #64748b; font-size: 12px; font-weight: 500; white-space: nowrap;">(441270)</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 600; color: #334155; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 13.5px;">9,220원</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 700; color: #e11d48; font-size: 13px;">+18.81%</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 700; color: #e11d48; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 13.5px;">9,681원</span></td>
+<td style="padding: 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: right; vertical-align: middle; white-space: nowrap;"><span style="font-weight: 600; color: #2563eb; font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 13.5px;">7,400원</span></td>
+<td style="padding: 11px 12px 11px 8px; border-bottom: 1px solid #f1f5f9; text-align: left; color: #475569; font-size: 13px; line-height: 1.45; word-break: keep-all; vertical-align: middle;">우량주 모멘텀</td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr/>
+<h2 style="font-size: 20px; font-weight: 800; color: #0f172a; border-left: 6px solid #0284c7; background: linear-gradient(90deg, rgba(2, 132, 199, 0.08) 0%, rgba(2, 132, 199, 0) 100%); padding: 12px 16px; margin: 38px 0 18px 0; border-radius: 0 10px 10px 0; letter-spacing: -0.4px; word-break: keep-all;">🔍 3. 주도주 심층 퀀트 팩트체크 (Deep-Dive Analysis)</h2>
+<div style="background: #ffffff; border: 1.5px solid #e2e8f0; border-left: 6px solid #2563eb; padding: 22px 24px; border-radius: 12px; margin: 24px 0; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);">
+<h3 style="margin: 0 0 16px 0; color: #0f172a; font-size: 18px; font-weight: 800; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; display: flex; align-items: center; gap: 6px;">📌 포스코인터내셔널 (047050)</h3>
+<div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; line-height: 1.75; font-size: 15px; color: #334155;">
+<span style="color: #0284c7; font-weight: 800; margin-top: 1px;">•</span>
+<div style="flex: 1; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">🏢 기업 개요</strong>: 에너지 및 철강 트레이딩 중심의 종합상사로, 최근 글로벌 인프라 수요 증가의 직접적 수혜를 받고 있습니다.</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; line-height: 1.75; font-size: 15px; color: #334155;">
+<span style="color: #0284c7; font-weight: 800; margin-top: 1px;">•</span>
+<div style="flex: 1; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">📊 스마트 머니 수급</strong>: 거래량이 평소 대비 31.53배 급증하며 기관의 강력한 매집이 확인되었습니다.</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; line-height: 1.75; font-size: 15px; color: #334155;">
+<span style="color: #0284c7; font-weight: 800; margin-top: 1px;">•</span>
+<div style="flex: 1; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">📈 기술적 지표</strong>: 정배열 상태에서 MACD 골든크로스 발생, RSI 57로 추가 상승 여력이 충분합니다.</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; line-height: 1.75; font-size: 15px; color: #334155;">
+<span style="color: #0284c7; font-weight: 800; margin-top: 1px;">•</span>
+<div style="flex: 1; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">🎯 매매 시나리오</strong>: 55,500원 부근 분할 진입, 58,275원 도달 시 50% 익절, 49,214원 이탈 시 즉시 손절.</div>
+</div>
+</div>
+<div style="background: #ffffff; border: 1.5px solid #e2e8f0; border-left: 6px solid #2563eb; padding: 22px 24px; border-radius: 12px; margin: 24px 0; box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);">
+<h3 style="margin: 0 0 16px 0; color: #0f172a; font-size: 18px; font-weight: 800; border-bottom: 2px solid #f1f5f9; padding-bottom: 10px; display: flex; align-items: center; gap: 6px;">📌 KB금융 (105560)</h3>
+<div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; line-height: 1.75; font-size: 15px; color: #334155;">
+<span style="color: #0284c7; font-weight: 800; margin-top: 1px;">•</span>
+<div style="flex: 1; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">🏢 기업 개요</strong>: 국내 대표 금융지주사로, 정부의 밸류업 프로그램에 따른 주주환원 정책 강화가 주가 상승의 핵심입니다.</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; line-height: 1.75; font-size: 15px; color: #334155;">
+<span style="color: #0284c7; font-weight: 800; margin-top: 1px;">•</span>
+<div style="flex: 1; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">📊 스마트 머니 수급</strong>: 외국인과 기관의 동반 순매수가 지속되며 이동평균선 정배열을 견고히 유지 중입니다.</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; line-height: 1.75; font-size: 15px; color: #334155;">
+<span style="color: #0284c7; font-weight: 800; margin-top: 1px;">•</span>
+<div style="flex: 1; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">📈 기술적 지표</strong>: MACD 플러스권 유지, 안정적인 우상향 추세로 변동성이 낮아 스윙 투자에 적합합니다.</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; line-height: 1.75; font-size: 15px; color: #334155;">
+<span style="color: #0284c7; font-weight: 800; margin-top: 1px;">•</span>
+<div style="flex: 1; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">🎯 매매 시나리오</strong>: 177,900원 부근 분할 매수, 186,795원 1차 목표가 설정, 172,172원 하향 이탈 시 리스크 관리.</div>
+</div>
+</div>
+<hr/>
+<h2 style="font-size: 20px; font-weight: 800; color: #0f172a; border-left: 6px solid #0284c7; background: linear-gradient(90deg, rgba(2, 132, 199, 0.08) 0%, rgba(2, 132, 199, 0) 100%); padding: 12px 16px; margin: 38px 0 18px 0; border-radius: 0 10px 10px 0; letter-spacing: -0.4px; word-break: keep-all;">🧭 4. 오늘 장 섹터별 자금 이동(Sector Rotation) 지도</h2>
+<div style="background: #f0fdf4; border: 1.5px solid #bbf7d0; border-left: 5px solid #16a34a; color: #166534; padding: 14px 18px; border-radius: 8px; margin-bottom: 12px; font-size: 15px; line-height: 1.7; word-break: keep-all;">
+<strong style="color: #0f172a; font-weight: 700;">🟢 비중 확대 (Overweight)</strong>: <strong style="color: #0f172a; font-weight: 700;">금융/지주/밸류업</strong>, <strong style="color: #0f172a; font-weight: 700;">철강/비철금속</strong>. 금리 상승기와 원자재 가격 강세가 맞물려 기관 수급이 가장 강력하게 유입되는 구간입니다.
+</div>
+<div style="background: #fefce8; border: 1.5px solid #fef08a; border-left: 5px solid #ca8a04; color: #854d0e; padding: 14px 18px; border-radius: 8px; margin-bottom: 12px; font-size: 15px; line-height: 1.7; word-break: keep-all;">
+<strong style="color: #0f172a; font-weight: 700;">🟡 중립 관망 (Neutral)</strong>: <strong style="color: #0f172a; font-weight: 700;">반도체</strong>. 필라델피아 반도체 지수 상승에도 불구하고 국내 증시의 차익 실현 매물이 출회될 가능성이 있어 기술적 지지선 확인이 필요합니다.
+</div>
+<div style="background: #fff1f2; border: 1.5px solid #fecdd3; border-left: 5px solid #e11d48; color: #9f1239; padding: 14px 18px; border-radius: 8px; margin-bottom: 12px; font-size: 15px; line-height: 1.7; word-break: keep-all;">
+<strong style="color: #0f172a; font-weight: 700;">🔴 비중 축소 (Underweight)</strong>: <strong style="color: #0f172a; font-weight: 700;">과매수 구간 급등주(라온피플, TPC로보틱스 등)</strong>. RSI 70 이상 과열권 진입으로 단기 조정 및 휩쏘 발생 위험이 매우 높습니다.
+</div>
+<hr/>
+<h2 style="font-size: 20px; font-weight: 800; color: #0f172a; border-left: 6px solid #0284c7; background: linear-gradient(90deg, rgba(2, 132, 199, 0.08) 0%, rgba(2, 132, 199, 0) 100%); padding: 12px 16px; margin: 38px 0 18px 0; border-radius: 0 10px 10px 0; letter-spacing: -0.4px; word-break: keep-all;">🛡️ 5. 오로라 AI 5단계 실전 매매 &amp; 리스크 관리 가이드</h2>
+<div style="background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%); border: 1.5px solid #e2e8f0; padding: 22px 24px; border-radius: 14px; margin: 24px 0;">
+<div style="display: flex; align-items: flex-start; gap: 14px; background: #ffffff; border: 1px solid #e2e8f0; padding: 14px 18px; border-radius: 10px; margin-bottom: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.02);">
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; background-color: #334155; color: #ffffff; font-weight: 800; font-size: 12.5px; border-radius: 6px; margin-top: 2px;">1</span>
+<div style="flex: 1; font-size: 15px; line-height: 1.75; color: #334155; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">09:00~09:15</strong>: 시초가 갭 상승 종목은 추격 매수를 지양하고, 15분봉 기준 지지선 확인 후 진입하십시오.</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 14px; background: #ffffff; border: 1px solid #e2e8f0; padding: 14px 18px; border-radius: 10px; margin-bottom: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.02);">
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; background-color: #334155; color: #ffffff; font-weight: 800; font-size: 12.5px; border-radius: 6px; margin-top: 2px;">2</span>
+<div style="flex: 1; font-size: 15px; line-height: 1.75; color: #334155; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">장중 분할 매수</strong>: 계획된 비중의 30%를 먼저 진입하고, 눌림목 발생 시 40%를 추가 매수하는 분할 전략을 고수하십시오.</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 14px; background: #ffffff; border: 1px solid #e2e8f0; padding: 14px 18px; border-radius: 10px; margin-bottom: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.02);">
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; background-color: #334155; color: #ffffff; font-weight: 800; font-size: 12.5px; border-radius: 6px; margin-top: 2px;">3</span>
+<div style="flex: 1; font-size: 15px; line-height: 1.75; color: #334155; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">1차 목표가 달성</strong>: +5% 수익 구간 도달 시 반드시 보유 물량의 절반을 익절하여 수익을 확정하십시오.</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 14px; background: #ffffff; border: 1px solid #e2e8f0; padding: 14px 18px; border-radius: 10px; margin-bottom: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.02);">
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; background-color: #334155; color: #ffffff; font-weight: 800; font-size: 12.5px; border-radius: 6px; margin-top: 2px;">4</span>
+<div style="flex: 1; font-size: 15px; line-height: 1.75; color: #334155; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">원금 방어 손절</strong>: ATR(14) 기반 손절가를 기계적으로 준수하여, 시장 변동성 확대 시에도 손실을 최소화하십시오.</div>
+</div>
+<div style="display: flex; align-items: flex-start; gap: 14px; background: #ffffff; border: 1px solid #e2e8f0; padding: 14px 18px; border-radius: 10px; margin-bottom: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.02);">
+<span style="flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; background-color: #334155; color: #ffffff; font-weight: 800; font-size: 12.5px; border-radius: 6px; margin-top: 2px;">5</span>
+<div style="flex: 1; font-size: 15px; line-height: 1.75; color: #334155; word-break: keep-all;"><strong style="color: #0f172a; font-weight: 700;">장 마감 관리</strong>: 익일 불확실성을 대비해 현금 비중을 40% 이상 확보하고, 당일 주도주 위주로 포트폴리오를 재편하십시오.</div>
+</div>
+</div>
+<hr/>
+<h2 style="font-size: 20px; font-weight: 800; color: #0f172a; border-left: 6px solid #0284c7; background: linear-gradient(90deg, rgba(2, 132, 199, 0.08) 0%, rgba(2, 132, 199, 0) 100%); padding: 12px 16px; margin: 38px 0 18px 0; border-radius: 0 10px 10px 0; letter-spacing: -0.4px; word-break: keep-all;">⚖️ 투자자 유의사항 및 법적 면책 조항 (Disclaimer)</h2>
+<p style="font-size: 16px; line-height: 1.85; color: #334155; margin-bottom: 16px; word-break: keep-all;">본 리포트는 Aurora AI 퀀트 알고리즘이 분석한 빅데이터에 기반한 시장 분석 자료이며, 특정 종목에 대한 매수/매도 추천이나 법적 투자 자문이 아닙니다. 모든 투자의 최종 판단과 손익의 책임은 투자자 본인에게 귀속됩니다.</p>
+
+<!-- [Aurora AI Global Compliance Footer] -->
+<footer class="aurora-global-footer" style="margin-top: 25px; padding: 18px 20px; background: #f8fafc; border-radius: 10px; border: 1px solid #e2e8f0; text-align: center; font-size: 12.5px; color: #64748b; line-height: 1.6; font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Noto Sans KR', sans-serif;">
+<div style="margin-bottom: 8px; font-weight: 700; color: #1e293b; font-size: 13.5px;">오로라 AI 주식 퀀트 리서치 센터 (Aurora Quant Research Hub)</div>
+<div style="display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-bottom: 10px;">
+<a href="https://aurora-stock-quant.blogspot.com/" style="color: #475569; text-decoration: none; font-weight: 600;">홈(Home)</a> |
+        <a href="https://aurora-stock-quant.blogspot.com/p/about-us.html" style="color: #2563eb; text-decoration: none; font-weight: 600;">회사 소개</a> |
+        <a href="https://aurora-stock-quant.blogspot.com/p/privacy-policy.html" style="color: #2563eb; text-decoration: none; font-weight: 600;">개인정보처리방침</a> |
+        <a href="https://aurora-stock-quant.blogspot.com/p/terms-of-service.html" style="color: #2563eb; text-decoration: none; font-weight: 600;">서비스 이용약관</a> |
+        <a href="https://aurora-stock-quant.blogspot.com/p/disclaimer.html" style="color: #2563eb; text-decoration: none; font-weight: 600;">투자 유의사항</a> |
+        <a href="https://aurora-stock-quant.blogspot.com/p/contact-us.html" style="color: #2563eb; text-decoration: none; font-weight: 600;">고객지원/문의</a>
+</div>
+<div style="font-size: 11px; color: #94a3b8;">© 2026 Aurora AI. All rights reserved. 본 웹사이트는 구글 애드센스 프로그램 정책 및 전자상거래소비자보호법을 준수합니다.</div>
+</footer>
+</div>
